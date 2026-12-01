@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<products generated_at="2026-11-30T10:54:09Z" count="810" duplicates_skipped="0">
+<products generated_at="2026-12-01T18:25:48Z" count="810" duplicates_skipped="0">
   <product>
     <source_vendor_id>0006303338471</source_vendor_id>
     <source_group_id>0006303337959</source_group_id>
@@ -217,7 +217,9 @@
     <articlekindUid>0006303364914</articlekindUid>
     <available>на склад</available>
     <catalog_num>10508_BEU</catalog_num>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидност до 31.12.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125105082</ean_barcode>
     <characteristics>
       <characteristic>
@@ -266,13 +268,13 @@
     <model>Beurer LA 45 GP Aroma diffuser; Micro-fine ultrasonic atomization; Two-level atomisation; Dimmable LED light in 9 colours; Quiet; Tank capacity: 140 ml; Rooms up to 20 m?; Energy-saving</model>
     <name>Ароматизатор</name>
     <picture_name>0006307344863</picture_name>
-    <price>48.03704</price>
-    <price_dds>57.644448</price_dds>
-    <realPrice_BGL>43.233336</realPrice_BGL>
-    <realPrice_BGL_dds>51.8800032</realPrice_BGL_dds>
+    <price>38.43</price>
+    <price_dds>46.116</price_dds>
+    <realPrice_BGL>38.43</realPrice_BGL>
+    <realPrice_BGL_dds>46.116</realPrice_BGL_dds>
     <kkprice_BGL>59.99167</kkprice_BGL>
     <kkprice_BGL_dds>71.990004</kkprice_BGL_dds>
-    <realPrice>43.233336</realPrice>
+    <realPrice>38.43</realPrice>
     <small_picture>/poly/image/0006307344863</small_picture>
     <stokaType>1</stokaType>
     <taxCode>85098000</taxCode>
@@ -789,8 +791,9 @@
     <articlekindUid>0006302560952</articlekindUid>
     <available>oграничено количество</available>
     <catalog_num>74860_BEU</catalog_num>
-    <code>PRS</code>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидност до 31.12.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125748609</ean_barcode>
     <characteristics>
       <characteristic>
@@ -859,11 +862,9 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Кухненски везни</articlekind>
     <articlekindUid>0006302561058</articlekindUid>
-    <available>на склад</available>
+    <available>очаква се</available>
     <catalog_num>70905_BEU</catalog_num>
-    <code>PRM</code>
     <currency>EUR</currency>
-    <description>Специална цена Черен петък. Валидност до 30.11.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125709051</ean_barcode>
     <characteristics>
       <characteristic>
@@ -908,13 +909,13 @@
     <model>Beurer DS 61 nutritional analysis scale; Nutritional and energy values for 950 saved foods (kcal, kJ, fat, bread units, protein, carbohydrates and cholesterol) and space for 50 customisablememory spaces; 5 kg / 1 g</model>
     <name>Везна</name>
     <picture_name>0006303339132</picture_name>
-    <price>22.5789</price>
-    <price_dds>27.09468</price_dds>
-    <realPrice_BGL>22.5789</realPrice_BGL>
-    <realPrice_BGL_dds>27.09468</realPrice_BGL_dds>
+    <price>30.93</price>
+    <price_dds>37.116</price_dds>
+    <realPrice_BGL>27.837</realPrice_BGL>
+    <realPrice_BGL_dds>33.4044</realPrice_BGL_dds>
     <kkprice_BGL>39.15833</kkprice_BGL>
     <kkprice_BGL_dds>46.989996</kkprice_BGL_dds>
-    <realPrice>22.5789</realPrice>
+    <realPrice>27.837</realPrice>
     <small_picture>/poly/image/0006303339132</small_picture>
     <stokaType>1</stokaType>
     <taxCode>84231010</taxCode>
@@ -1289,9 +1290,8 @@
     <articlekindUid>0006302561058</articlekindUid>
     <available>на склад</available>
     <catalog_num>70406_BEU</catalog_num>
-    <code>PRM</code>
+    <code>PRS</code>
     <currency>EUR</currency>
-    <description>Специална цена Черен петък. Валидност до 30.11.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125704063</ean_barcode>
     <characteristics>
       <characteristic>
@@ -1336,13 +1336,13 @@
     <model>Beurer KS 19 fresh kitchen scale; 5 kg / 1 g</model>
     <name>Везна</name>
     <picture_name>0006303339117</picture_name>
-    <price>9.373</price>
-    <price_dds>11.2476</price_dds>
-    <realPrice_BGL>9.373</realPrice_BGL>
-    <realPrice_BGL_dds>11.2476</realPrice_BGL_dds>
+    <price>13.3857</price>
+    <price_dds>16.06284</price_dds>
+    <realPrice_BGL>12.04713</realPrice_BGL>
+    <realPrice_BGL_dds>14.456556</realPrice_BGL_dds>
     <kkprice_BGL>16.65833</kkprice_BGL>
     <kkprice_BGL_dds>19.989996</kkprice_BGL_dds>
-    <realPrice>9.373</realPrice>
+    <realPrice>12.04713</realPrice>
     <small_picture>/poly/image/0006303339117</small_picture>
     <stokaType>1</stokaType>
     <taxCode>84231010</taxCode>
@@ -1849,7 +1849,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Електронни кантари</articlekind>
     <articlekindUid>0006302560952</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>73210_BEU</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>4211125732103</ean_barcode>
@@ -2064,7 +2064,9 @@
     <articlekindUid>0006303338358</articlekindUid>
     <available>на склад</available>
     <catalog_num>61612_BEU</catalog_num>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидност до 31.12.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125616120</ean_barcode>
     <characteristics>
       <characteristic>
@@ -2101,13 +2103,13 @@
     <model>Beurer IL 35 infrared lamp, For colds and muscle tension, 5 angle settings, Pressed glass bulb, 3-level electronic timer</model>
     <name>Инфрачервена лампа</name>
     <picture_name>0006303615364</picture_name>
-    <price>61.92486</price>
-    <price_dds>74.309832</price_dds>
-    <realPrice_BGL>55.732374</realPrice_BGL>
-    <realPrice_BGL_dds>66.8788488</realPrice_BGL_dds>
+    <price>49.54</price>
+    <price_dds>59.448</price_dds>
+    <realPrice_BGL>49.54</realPrice_BGL>
+    <realPrice_BGL_dds>59.448</realPrice_BGL_dds>
     <kkprice_BGL>77.49167</kkprice_BGL>
     <kkprice_BGL_dds>92.990004</kkprice_BGL_dds>
-    <realPrice>55.732374</realPrice>
+    <realPrice>49.54</realPrice>
     <small_picture>/poly/image/0006303615364</small_picture>
     <stokaType>1</stokaType>
     <taxCode>90182000</taxCode>
@@ -2385,7 +2387,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Масажори</articlekind>
     <articlekindUid>0006303338359</articlekindUid>
-    <available>на склад</available>
+    <available>очаква се</available>
     <catalog_num>10502_BEU</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>4211125105020</ean_barcode>
@@ -3087,7 +3089,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Масажори</articlekind>
     <articlekindUid>0006303338359</articlekindUid>
-    <available>на склад</available>
+    <available>очаква се</available>
     <catalog_num>64310_BEU</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>4211125643102</ean_barcode>
@@ -3160,9 +3162,7 @@
     <articlekindUid>0006303338359</articlekindUid>
     <available>на склад</available>
     <catalog_num>10420_BEU</catalog_num>
-    <code>PRM</code>
     <currency>EUR</currency>
-    <description>Специална цена Черен петък. Валидност до 30.11.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125104207</ean_barcode>
     <characteristics>
       <characteristic>
@@ -3207,13 +3207,13 @@
     <model>Beurer MG 154 4D Battery-Powered Neck Massager, 4 massage heads + 2 massage fingers;  2 speed; Hands-free; Automatic switch-off; Heat function; Washable removable cover</model>
     <name>Масажор</name>
     <picture_name>0006307032207</picture_name>
-    <price>49.8212</price>
-    <price_dds>59.78544</price_dds>
-    <realPrice_BGL>49.8212</realPrice_BGL>
-    <realPrice_BGL_dds>59.78544</realPrice_BGL_dds>
+    <price>69.67829</price>
+    <price_dds>83.613948</price_dds>
+    <realPrice_BGL>62.710461</realPrice_BGL>
+    <realPrice_BGL_dds>75.2525532</realPrice_BGL_dds>
     <kkprice_BGL>87.49167</kkprice_BGL>
     <kkprice_BGL_dds>104.990004</kkprice_BGL_dds>
-    <realPrice>49.8212</realPrice>
+    <realPrice>62.710461</realPrice>
     <small_picture>/poly/image/0006307032207</small_picture>
     <stokaType>1</stokaType>
     <taxCode>85437090</taxCode>
@@ -3726,7 +3726,9 @@
     <articlekindUid>0006303338359</articlekindUid>
     <available>на склад</available>
     <catalog_num>10695_BEU</catalog_num>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидност до 31.12.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125106959</ean_barcode>
     <characteristics>
       <characteristic>
@@ -3771,13 +3773,13 @@
     <model>Beurer FM 42 Foot and calf massager; 2-in-1: Foot and calf massager; Soothing Shiatsu foot massage; Optional heat function; up to EU shoe size 48; 3 intensity levels</model>
     <name>Масажор</name>
     <picture_name>0006307308481</picture_name>
-    <price>52.28</price>
-    <price_dds>62.736</price_dds>
-    <realPrice_BGL>47.052</realPrice_BGL>
-    <realPrice_BGL_dds>56.4624</realPrice_BGL_dds>
+    <price>41.82</price>
+    <price_dds>50.184</price_dds>
+    <realPrice_BGL>41.82</realPrice_BGL>
+    <realPrice_BGL_dds>50.184</realPrice_BGL_dds>
     <kkprice_BGL>66.65833</kkprice_BGL>
     <kkprice_BGL_dds>79.989996</kkprice_BGL_dds>
-    <realPrice>47.052</realPrice>
+    <realPrice>41.82</realPrice>
     <small_picture>/poly/image/0006307308481</small_picture>
     <stokaType>1</stokaType>
     <taxCode>90191090</taxCode>
@@ -3797,7 +3799,9 @@
     <articlekindUid>0006303338359</articlekindUid>
     <available>на склад</available>
     <catalog_num>10556_BEU</catalog_num>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидност до 31.12.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125105563</ean_barcode>
     <characteristics>
       <characteristic>
@@ -3842,13 +3846,13 @@
     <model>Beurer FM 28 Compact foot massager 2 in 1: Vibration massager and foot warmer; 3 programs; Operation via USB-C cable; up to size 43; auto switch-off after 20 min</model>
     <name>Масажор</name>
     <picture_name>0006307179669</picture_name>
-    <price>32.4852</price>
-    <price_dds>38.98224</price_dds>
-    <realPrice_BGL>29.23668</realPrice_BGL>
-    <realPrice_BGL_dds>35.084016</realPrice_BGL_dds>
+    <price>25.99</price>
+    <price_dds>31.188</price_dds>
+    <realPrice_BGL>25.99</realPrice_BGL>
+    <realPrice_BGL_dds>31.188</realPrice_BGL_dds>
     <kkprice_BGL>41.65833</kkprice_BGL>
     <kkprice_BGL_dds>49.989996</kkprice_BGL_dds>
-    <realPrice>29.23668</realPrice>
+    <realPrice>25.99</realPrice>
     <small_picture>/poly/image/0006307179669</small_picture>
     <stokaType>1</stokaType>
     <taxCode>90191090</taxCode>
@@ -3939,7 +3943,9 @@
     <articlekindUid>0006303338359</articlekindUid>
     <available>oграничено количество</available>
     <catalog_num>64506_BEU</catalog_num>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидност до 31.12.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125645069</ean_barcode>
     <characteristics>
       <characteristic>
@@ -3984,13 +3990,13 @@
     <model>Beurer FM 90 Shiatsu foot massager;Shiatsu and air pressure massage; Heat function; 3 massage programmes; 3 intensity levels of air compression massage; shoe size 46; washable and removable cover</model>
     <name>Масажор</name>
     <picture_name>0006303339221</picture_name>
-    <price>152.07502</price>
-    <price_dds>182.490024</price_dds>
-    <realPrice_BGL>136.867518</realPrice_BGL>
-    <realPrice_BGL_dds>164.2410216</realPrice_BGL_dds>
+    <price>121.66</price>
+    <price_dds>145.992</price_dds>
+    <realPrice_BGL>121.66</realPrice_BGL>
+    <realPrice_BGL_dds>145.992</realPrice_BGL_dds>
     <kkprice_BGL>190.83333</kkprice_BGL>
     <kkprice_BGL_dds>228.999996</kkprice_BGL_dds>
-    <realPrice>136.867518</realPrice>
+    <realPrice>121.66</realPrice>
     <small_picture>/poly/image/0006303339221</small_picture>
     <stokaType>1</stokaType>
     <taxCode>90191090</taxCode>
@@ -4010,7 +4016,9 @@
     <articlekindUid>0006303338359</articlekindUid>
     <available>oграничено количество</available>
     <catalog_num>10029_BEU</catalog_num>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидност до 31.12.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125100308</ean_barcode>
     <characteristics>
       <characteristic>
@@ -4055,13 +4063,13 @@
     <model>Beurer FM 120 Shiatsu foot massager + modern stool; Shiatsu and air pressure massage; Heat function; 3 massage programmes; 3 intensity levels of air compression massage; shoe size 46; washable and removable cover; wireless control</model>
     <name>Масажор</name>
     <picture_name>0006306058331</picture_name>
-    <price>213.80453</price>
-    <price_dds>256.565436</price_dds>
-    <realPrice_BGL>192.424077</realPrice_BGL>
-    <realPrice_BGL_dds>230.9088924</realPrice_BGL_dds>
+    <price>171.04</price>
+    <price_dds>205.248</price_dds>
+    <realPrice_BGL>171.04</realPrice_BGL>
+    <realPrice_BGL_dds>205.248</realPrice_BGL_dds>
     <kkprice_BGL>266.65833</kkprice_BGL>
     <kkprice_BGL_dds>319.989996</kkprice_BGL_dds>
-    <realPrice>192.424077</realPrice>
+    <realPrice>171.04</realPrice>
     <small_picture>/poly/image/0006306058331</small_picture>
     <stokaType>1</stokaType>
     <taxCode>90191010</taxCode>
@@ -4361,7 +4369,9 @@
     <articlekindUid>0006303332178</articlekindUid>
     <available>oграничено количество</available>
     <catalog_num>68113_BEU</catalog_num>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидност до 31.12.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125681135</ean_barcode>
     <characteristics>
       <characteristic>
@@ -4430,13 +4440,13 @@
     <model>Beurer LB 37 air humidifier white; ultrasound humidification technology; 15 aroma pads; clianing brush; 20 watts; max. 20m2</model>
     <name>Овлажнител на въздух</name>
     <picture_name>0006303340940</picture_name>
-    <price>51.17337</price>
-    <price_dds>61.408044</price_dds>
-    <realPrice_BGL>46.056033</realPrice_BGL>
-    <realPrice_BGL_dds>55.2672396</realPrice_BGL_dds>
+    <price>40.94</price>
+    <price_dds>49.128</price_dds>
+    <realPrice_BGL>40.94</realPrice_BGL>
+    <realPrice_BGL_dds>49.128</realPrice_BGL_dds>
     <kkprice_BGL>64.15833</kkprice_BGL>
     <kkprice_BGL_dds>76.989996</kkprice_BGL_dds>
-    <realPrice>46.056033</realPrice>
+    <realPrice>40.94</realPrice>
     <small_picture>/poly/image/0006303340940</small_picture>
     <stokaType>1</stokaType>
     <taxCode>85098000</taxCode>
@@ -4456,7 +4466,9 @@
     <articlekindUid>0006303332178</articlekindUid>
     <available>oграничено количество</available>
     <catalog_num>10683_BEU</catalog_num>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидност до 31.12.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125106836</ean_barcode>
     <characteristics>
       <characteristic>
@@ -4522,16 +4534,16 @@
     </characteristics>
     <id>0006307344870</id>
     <kkprice>83.325</kkprice>
-    <model>Beurer LB 100 Air humidifier; Hygienic humidification; Silent mode; With filter drying function; Timer; Output up to 250 ml/h1;  Rooms up to 35 m?; Water tank: 2.0 l</model>
+    <model>Beurer LB 100 Air humidifier; Hygienic humidification; Silent mode; With filter drying function; Timer; Output up to 250 ml/h1;  Rooms up to 35 m2; Water tank: 2.0 l</model>
     <name>Овлажнител на въздух</name>
     <picture_name>0006307344870</picture_name>
-    <price>64.73201</price>
-    <price_dds>77.678412</price_dds>
-    <realPrice_BGL>58.258809</realPrice_BGL>
-    <realPrice_BGL_dds>69.9105708</realPrice_BGL_dds>
+    <price>51.78</price>
+    <price_dds>62.136</price_dds>
+    <realPrice_BGL>51.78</realPrice_BGL>
+    <realPrice_BGL_dds>62.136</realPrice_BGL_dds>
     <kkprice_BGL>83.325</kkprice_BGL>
     <kkprice_BGL_dds>99.99</kkprice_BGL_dds>
-    <realPrice>58.258809</realPrice>
+    <realPrice>51.78</realPrice>
     <small_picture>/poly/image/0006307344870</small_picture>
     <stokaType>1</stokaType>
     <taxCode>85098000</taxCode>
@@ -4725,7 +4737,9 @@
     <articlekindUid>0006303332065</articlekindUid>
     <available>oграничено количество</available>
     <catalog_num>69307_BEU</catalog_num>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидност до 31.12.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125693077</ean_barcode>
     <characteristics>
       <characteristic>
@@ -4774,13 +4788,13 @@
     <model>Beurer LR 400 WIFI / BT Air purifier white- App-controlled  "beurer FreshHome" app; CADR  approx. 266 m3/h; Smart Sensor PM 2.5 2g / m2; three-layered filter system; 4 levels + Turbo; Timer; Colored indoor air quality indicator; 69m2</model>
     <name>Пречиствател на въздух</name>
     <picture_name>0006307207850</picture_name>
-    <price>216.18547</price>
-    <price_dds>259.422564</price_dds>
-    <realPrice_BGL>194.566923</realPrice_BGL>
-    <realPrice_BGL_dds>233.4803076</realPrice_BGL_dds>
+    <price>162.14</price>
+    <price_dds>194.568</price_dds>
+    <realPrice_BGL>162.14</realPrice_BGL>
+    <realPrice_BGL_dds>194.568</realPrice_BGL_dds>
     <kkprice_BGL>270.83333</kkprice_BGL>
     <kkprice_BGL_dds>324.999996</kkprice_BGL_dds>
-    <realPrice>194.566923</realPrice>
+    <realPrice>162.14</realPrice>
     <small_picture>/poly/image/0006307207850</small_picture>
     <stokaType>1</stokaType>
     <taxCode>#85098000</taxCode>
@@ -4800,7 +4814,9 @@
     <articlekindUid>0006303332065</articlekindUid>
     <available>очаква се</available>
     <catalog_num>10846_BEU</catalog_num>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидност до 31.12.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125108465</ean_barcode>
     <expectedDelivery>05.12.2026</expectedDelivery>
     <characteristics>
@@ -4850,13 +4866,13 @@
     <model>Beurer LR 215 Compact Air purifier; HEPA H13 filter; Small size, big impact; Rooms up to 32m?; Night mode; Timer; With aroma oil compartment</model>
     <name>Пречиствател на въздух</name>
     <picture_name>0006307344877</picture_name>
-    <price>79</price>
-    <price_dds>94.8</price_dds>
-    <realPrice_BGL>71.1</realPrice_BGL>
-    <realPrice_BGL_dds>85.32</realPrice_BGL_dds>
+    <price>63.2</price>
+    <price_dds>75.84</price_dds>
+    <realPrice_BGL>63.2</realPrice_BGL>
+    <realPrice_BGL_dds>75.84</realPrice_BGL_dds>
     <kkprice_BGL>99.16667</kkprice_BGL>
     <kkprice_BGL_dds>119.000004</kkprice_BGL_dds>
-    <realPrice>71.1</realPrice>
+    <realPrice>63.2</realPrice>
     <small_picture>/poly/image/0006307344877</small_picture>
     <stokaType>1</stokaType>
     <taxCode>#85098000</taxCode>
@@ -4967,7 +4983,9 @@
     <articlekindUid>0006303332239</articlekindUid>
     <available>oграничено количество</available>
     <catalog_num>10316_BEU</catalog_num>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидност до 31.12.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125103163</ean_barcode>
     <characteristics>
       <characteristic>
@@ -5032,13 +5050,13 @@
     <model>Beurer LE 150 Air Dehumidifier, up to 12 litre/day; rooms  30 m2 (72 m3); Laundry drying function; Removable tank: 2.0 l; Automatic mode; Night mode; Timer;  2 fan levels; Environmentally refrigerant R290</model>
     <name>Влагоабсорбатор</name>
     <picture_name>0006307022847</picture_name>
-    <price>186.73067</price>
-    <price_dds>224.076804</price_dds>
-    <realPrice_BGL>168.057603</realPrice_BGL>
-    <realPrice_BGL_dds>201.6691236</realPrice_BGL_dds>
+    <price>149.38</price>
+    <price_dds>179.256</price_dds>
+    <realPrice_BGL>149.38</realPrice_BGL>
+    <realPrice_BGL_dds>179.256</realPrice_BGL_dds>
     <kkprice_BGL>233.325</kkprice_BGL>
     <kkprice_BGL_dds>279.99</kkprice_BGL_dds>
-    <realPrice>168.057603</realPrice>
+    <realPrice>149.38</realPrice>
     <small_picture>/poly/image/0006307022847</small_picture>
     <stokaType>1</stokaType>
     <taxCode>#85098000</taxCode>
@@ -5058,7 +5076,9 @@
     <articlekindUid>0006303338355</articlekindUid>
     <available>очаква се</available>
     <catalog_num>53106_BEU</catalog_num>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидност до 31.12.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125531065</ean_barcode>
     <characteristics>
       <characteristic>
@@ -5099,13 +5119,13 @@
     <model>Beurer FW 20 Cosy foot warmer; Fast heating; 3 temperature settings; BSS; OEKO-TEX; Washable lining; 100 Watts; 32(L)x26(B)x26(H)</model>
     <name>Термоподложка</name>
     <picture_name>0006303934462</picture_name>
-    <price>51.14227</price>
-    <price_dds>61.370724</price_dds>
-    <realPrice_BGL>46.028043</realPrice_BGL>
-    <realPrice_BGL_dds>55.2336516</realPrice_BGL_dds>
+    <price>40.91</price>
+    <price_dds>49.092</price_dds>
+    <realPrice_BGL>40.91</realPrice_BGL>
+    <realPrice_BGL_dds>49.092</realPrice_BGL_dds>
     <kkprice_BGL>64.15833</kkprice_BGL>
     <kkprice_BGL_dds>76.989996</kkprice_BGL_dds>
-    <realPrice>46.028043</realPrice>
+    <realPrice>40.91</realPrice>
     <small_picture>/poly/image/0006303934462</small_picture>
     <stokaType>1</stokaType>
     <taxCode>94049090</taxCode>
@@ -5125,7 +5145,9 @@
     <articlekindUid>0006303338355</articlekindUid>
     <available>очаква се</available>
     <catalog_num>50024_BEU</catalog_num>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидност до 31.12.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125500245</ean_barcode>
     <characteristics>
       <characteristic>
@@ -5166,13 +5188,13 @@
     <model>Beurer FW 30 Comfy Feet Foot Warmer; Breathable and soft fleece; 3 temperature settings; Machine-washable</model>
     <name>Термоподложка</name>
     <picture_name>0006307330682</picture_name>
-    <price>38.95474</price>
-    <price_dds>46.745688</price_dds>
-    <realPrice_BGL>35.059266</realPrice_BGL>
-    <realPrice_BGL_dds>42.0711192</realPrice_BGL_dds>
+    <price>31.16</price>
+    <price_dds>37.392</price_dds>
+    <realPrice_BGL>31.16</realPrice_BGL>
+    <realPrice_BGL_dds>37.392</realPrice_BGL_dds>
     <kkprice_BGL>49.15833</kkprice_BGL>
     <kkprice_BGL_dds>58.989996</kkprice_BGL_dds>
-    <realPrice>35.059266</realPrice>
+    <realPrice>31.16</realPrice>
     <small_picture>/poly/image/0006307330682</small_picture>
     <stokaType>1</stokaType>
     <taxCode>94049090</taxCode>
@@ -5192,7 +5214,9 @@
     <articlekindUid>0006303338355</articlekindUid>
     <available>на склад</available>
     <catalog_num>20041_BEU</catalog_num>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидност до 31.12.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125200411</ean_barcode>
     <characteristics>
       <characteristic>
@@ -5233,13 +5257,13 @@
     <model>Beurer HK 26 Heat Pad; 3 Illuminated temperature settings; Auto switch-off after 90 min;Cotton cover washable on 40°; BSS;40(L)x30(W) cm; white-grey</model>
     <name>Термоподложка</name>
     <picture_name>0006307179425</picture_name>
-    <price>28.54999</price>
-    <price_dds>34.259988</price_dds>
-    <realPrice_BGL>25.694991</realPrice_BGL>
-    <realPrice_BGL_dds>30.8339892</realPrice_BGL_dds>
+    <price>22.84</price>
+    <price_dds>27.408</price_dds>
+    <realPrice_BGL>22.84</realPrice_BGL>
+    <realPrice_BGL_dds>27.408</realPrice_BGL_dds>
     <kkprice_BGL>35.825</kkprice_BGL>
     <kkprice_BGL_dds>42.99</kkprice_BGL_dds>
-    <realPrice>25.694991</realPrice>
+    <realPrice>22.84</realPrice>
     <small_picture>/poly/image/0006307179425</small_picture>
     <stokaType>1</stokaType>
     <taxCode>94049090</taxCode>
@@ -5259,7 +5283,9 @@
     <articlekindUid>0006303338355</articlekindUid>
     <available>на склад</available>
     <catalog_num>26002_BEU</catalog_num>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидност до 31.12.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125260026</ean_barcode>
     <characteristics>
       <characteristic>
@@ -5300,13 +5326,13 @@
     <model>Beurer HK 35 heat pad; 3 temperature settings; automatic switch off after 90 min;cotton cover; washable on 40°; 40(L)x30(W)</model>
     <name>Термоподложка</name>
     <picture_name>0006303462931</picture_name>
-    <price>32.3033</price>
-    <price_dds>38.76396</price_dds>
-    <realPrice_BGL>29.07297</realPrice_BGL>
-    <realPrice_BGL_dds>34.887564</realPrice_BGL_dds>
+    <price>24.23</price>
+    <price_dds>29.076</price_dds>
+    <realPrice_BGL>24.23</realPrice_BGL>
+    <realPrice_BGL_dds>29.076</realPrice_BGL_dds>
     <kkprice_BGL>40.825</kkprice_BGL>
     <kkprice_BGL_dds>48.99</kkprice_BGL_dds>
-    <realPrice>29.07297</realPrice>
+    <realPrice>24.23</realPrice>
     <small_picture>/poly/image/0006303462931</small_picture>
     <stokaType>1</stokaType>
     <taxCode>94049090</taxCode>
@@ -5326,7 +5352,9 @@
     <articlekindUid>0006303338355</articlekindUid>
     <available>на склад</available>
     <catalog_num>20043_BEU</catalog_num>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидност до 31.12.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125200435</ean_barcode>
     <characteristics>
       <characteristic>
@@ -5367,13 +5395,13 @@
     <model>Beurer HK 43 Super Cosy heat pad with super soft surface;3 Illuminated temperature settings;Fast heating;Automatic switch off after 90 min;Cotton cover washable on 30°; BSS; 44(L)x33(W)</model>
     <name>Термоподложка</name>
     <picture_name>0006307179446</picture_name>
-    <price>28.67724</price>
-    <price_dds>34.412688</price_dds>
-    <realPrice_BGL>25.809516</realPrice_BGL>
-    <realPrice_BGL_dds>30.9714192</realPrice_BGL_dds>
+    <price>22.94</price>
+    <price_dds>27.528</price_dds>
+    <realPrice_BGL>22.94</realPrice_BGL>
+    <realPrice_BGL_dds>27.528</realPrice_BGL_dds>
     <kkprice_BGL>35.825</kkprice_BGL>
     <kkprice_BGL_dds>42.99</kkprice_BGL_dds>
-    <realPrice>25.809516</realPrice>
+    <realPrice>22.94</realPrice>
     <small_picture>/poly/image/0006307179446</small_picture>
     <stokaType>1</stokaType>
     <taxCode>94049090</taxCode>
@@ -5391,9 +5419,11 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Термоподложки</articlekind>
     <articlekindUid>0006303338355</articlekindUid>
-    <available>oграничено количество</available>
+    <available>очаква се</available>
     <catalog_num>27501_BEU</catalog_num>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидност до 31.12.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125275013</ean_barcode>
     <characteristics>
       <characteristic>
@@ -5434,13 +5464,13 @@
     <model>Beurer HK 48 Cosy Heat Pad; 3 temperature settings; auto switch-off after 90 min; washable on 30°; reversable cushion; with inner pad; removable switch; fleece fibre; 40(L)x30(W) cm</model>
     <name>Термоподложка</name>
     <picture_name>0006303440234</picture_name>
-    <price>40.8896</price>
-    <price_dds>49.06752</price_dds>
-    <realPrice_BGL>36.80064</realPrice_BGL>
-    <realPrice_BGL_dds>44.160768</realPrice_BGL_dds>
+    <price>32.71</price>
+    <price_dds>39.252</price_dds>
+    <realPrice_BGL>32.71</realPrice_BGL>
+    <realPrice_BGL_dds>39.252</realPrice_BGL_dds>
     <kkprice_BGL>50.825</kkprice_BGL>
     <kkprice_BGL_dds>60.99</kkprice_BGL_dds>
-    <realPrice>36.80064</realPrice>
+    <realPrice>32.71</realPrice>
     <small_picture>/poly/image/0006303440234</small_picture>
     <stokaType>1</stokaType>
     <taxCode>94049090</taxCode>
@@ -5460,7 +5490,9 @@
     <articlekindUid>0006303338355</articlekindUid>
     <available>на склад</available>
     <catalog_num>20045_BEU</catalog_num>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидност до 31.12.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125200459</ean_barcode>
     <characteristics>
       <characteristic>
@@ -5501,13 +5533,13 @@
     <model>Beurer HK 60 Cosy Grey Abdominal &amp; Back Heat Pad; 3 temperature settings; auto switch-off after 90 min; washable on 30°;Fast heating; Fleece fibre;BSS;69(L)x28(W) cm: Max waist 102sm</model>
     <name>Термоподложка</name>
     <picture_name>0006307186232</picture_name>
-    <price>45.41417</price>
-    <price_dds>54.497004</price_dds>
-    <realPrice_BGL>40.872753</realPrice_BGL>
-    <realPrice_BGL_dds>49.0473036</realPrice_BGL_dds>
+    <price>36.33</price>
+    <price_dds>43.596</price_dds>
+    <realPrice_BGL>36.33</realPrice_BGL>
+    <realPrice_BGL_dds>43.596</realPrice_BGL_dds>
     <kkprice_BGL>56.65833</kkprice_BGL>
     <kkprice_BGL_dds>67.989996</kkprice_BGL_dds>
-    <realPrice>40.872753</realPrice>
+    <realPrice>36.33</realPrice>
     <small_picture>/poly/image/0006307186232</small_picture>
     <stokaType>1</stokaType>
     <taxCode>94049090</taxCode>
@@ -5594,7 +5626,9 @@
     <articlekindUid>0006303338355</articlekindUid>
     <available>на склад</available>
     <catalog_num>20046_BEU</catalog_num>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидност до 31.12.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125200466</ean_barcode>
     <characteristics>
       <characteristic>
@@ -5635,13 +5669,13 @@
     <model>Beurer HK 64 Back &amp; neck heat pad; Soft, cosy material; Automatic switch-off; BSS; Machine-washable at 30°C; Fast heating; 3 Illuminated temperature settings</model>
     <name>Термоподложка</name>
     <picture_name>0006307179487</picture_name>
-    <price>43.51216</price>
-    <price_dds>52.214592</price_dds>
-    <realPrice_BGL>39.160944</realPrice_BGL>
-    <realPrice_BGL_dds>46.9931328</realPrice_BGL_dds>
+    <price>34.81</price>
+    <price_dds>41.772</price_dds>
+    <realPrice_BGL>34.81</realPrice_BGL>
+    <realPrice_BGL_dds>41.772</realPrice_BGL_dds>
     <kkprice_BGL>54.15833</kkprice_BGL>
     <kkprice_BGL_dds>64.989996</kkprice_BGL_dds>
-    <realPrice>39.160944</realPrice>
+    <realPrice>34.81</realPrice>
     <small_picture>/poly/image/0006307179487</small_picture>
     <stokaType>1</stokaType>
     <taxCode>94049090</taxCode>
@@ -5795,7 +5829,9 @@
     <articlekindUid>0006303338355</articlekindUid>
     <available>oграничено количество</available>
     <catalog_num>20080_BEU</catalog_num>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидност до 31.12.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125200800</ean_barcode>
     <characteristics>
       <characteristic>
@@ -5836,13 +5872,13 @@
     <model>Beurer HK 77 Heaty obsidian-blue; lithium-ion battery; Soft velvet cushion cover machine-washable at 30°C; 3 temperature settings; Fast heating; BSS; 45(L)x45(W) cm</model>
     <name>Термоподложка</name>
     <picture_name>0006307179655</picture_name>
-    <price>69.0043</price>
-    <price_dds>82.80516</price_dds>
-    <realPrice_BGL>62.10387</realPrice_BGL>
-    <realPrice_BGL_dds>74.524644</realPrice_BGL_dds>
+    <price>51.75</price>
+    <price_dds>62.1</price_dds>
+    <realPrice_BGL>51.75</realPrice_BGL>
+    <realPrice_BGL_dds>62.1</realPrice_BGL_dds>
     <kkprice_BGL>85.825</kkprice_BGL>
     <kkprice_BGL_dds>102.99</kkprice_BGL_dds>
-    <realPrice>62.10387</realPrice>
+    <realPrice>51.75</realPrice>
     <small_picture>/poly/image/0006307179655</small_picture>
     <stokaType>1</stokaType>
     <taxCode>94049090</taxCode>
@@ -5929,7 +5965,9 @@
     <articlekindUid>0006303338355</articlekindUid>
     <available>очаква се</available>
     <catalog_num>20113_BEU</catalog_num>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидност до 31.12.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125201135</ean_barcode>
     <characteristics>
       <characteristic>
@@ -5970,13 +6008,13 @@
     <model>Beurer HK 165 Huggy Taupe Shoulder heat pad; Soft &amp; cosy material; lithium-ion battery; Soothing heat for up to 4 h; Machine-washable at 30°C; 3 temp. settings</model>
     <name>Термоподложка</name>
     <picture_name>0006307323694</picture_name>
-    <price>59.9252</price>
-    <price_dds>71.91024</price_dds>
-    <realPrice_BGL>53.93268</realPrice_BGL>
-    <realPrice_BGL_dds>64.719216</realPrice_BGL_dds>
+    <price>47.94</price>
+    <price_dds>57.528</price_dds>
+    <realPrice_BGL>47.94</realPrice_BGL>
+    <realPrice_BGL_dds>57.528</realPrice_BGL_dds>
     <kkprice_BGL>74.99167</kkprice_BGL>
     <kkprice_BGL_dds>89.990004</kkprice_BGL_dds>
-    <realPrice>53.93268</realPrice>
+    <realPrice>47.94</realPrice>
     <small_picture>/poly/image/0006307323694</small_picture>
     <stokaType>1</stokaType>
     <taxCode>94049090</taxCode>
@@ -6063,7 +6101,9 @@
     <articlekindUid>0006303338355</articlekindUid>
     <available>на склад</available>
     <catalog_num>20049_BEU</catalog_num>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидност до 31.12.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125200497</ean_barcode>
     <characteristics>
       <characteristic>
@@ -6104,13 +6144,13 @@
     <model>Beurer HK SE Cosy and soft heat pad;  3 temperature settings, automatic switch off after 90 min; washable on 30°; Gray</model>
     <name>Термоподложка</name>
     <picture_name>0006307241978</picture_name>
-    <price>26.06544</price>
-    <price_dds>31.278528</price_dds>
-    <realPrice_BGL>23.458896</realPrice_BGL>
-    <realPrice_BGL_dds>28.1506752</realPrice_BGL_dds>
+    <price>20.86</price>
+    <price_dds>25.032</price_dds>
+    <realPrice_BGL>20.86</realPrice_BGL>
+    <realPrice_BGL_dds>25.032</realPrice_BGL_dds>
     <kkprice_BGL>33.325</kkprice_BGL>
     <kkprice_BGL_dds>39.99</kkprice_BGL_dds>
-    <realPrice>23.458896</realPrice>
+    <realPrice>20.86</realPrice>
     <small_picture>/poly/image/0006307241978</small_picture>
     <stokaType>1</stokaType>
     <taxCode>94049090</taxCode>
@@ -6130,7 +6170,9 @@
     <articlekindUid>0006303338355</articlekindUid>
     <available>на склад</available>
     <catalog_num>42400_BEU</catalog_num>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидност до 31.12.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125424008</ean_barcode>
     <characteristics>
       <characteristic>
@@ -6171,13 +6213,13 @@
     <model>Beurer HD 75 Cosy Taupe Heated Overblanket; 6 temperature;auto switch-off 3 hours; removable switch; washable at 30°, Oko-Tex 100; 180(L)x130(W)cm</model>
     <name>Термоподложка</name>
     <picture_name>0006303440357</picture_name>
-    <price>60.56238</price>
-    <price_dds>72.674856</price_dds>
-    <realPrice_BGL>54.506142</realPrice_BGL>
-    <realPrice_BGL_dds>65.4073704</realPrice_BGL_dds>
+    <price>48.45</price>
+    <price_dds>58.14</price_dds>
+    <realPrice_BGL>48.45</realPrice_BGL>
+    <realPrice_BGL_dds>58.14</realPrice_BGL_dds>
     <kkprice_BGL>75.825</kkprice_BGL>
     <kkprice_BGL_dds>90.99</kkprice_BGL_dds>
-    <realPrice>54.506142</realPrice>
+    <realPrice>48.45</realPrice>
     <small_picture>/poly/image/0006303440357</small_picture>
     <stokaType>1</stokaType>
     <taxCode>94049090</taxCode>
@@ -6197,7 +6239,9 @@
     <articlekindUid>0006303338355</articlekindUid>
     <available>oграничено количество</available>
     <catalog_num>40069_BEU</catalog_num>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидност до 31.12.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125400699</ean_barcode>
     <characteristics>
       <characteristic>
@@ -6238,13 +6282,13 @@
     <model>Beurer HD 72 Waffle Sage Green Heated overblanket; Soft and cuddly surface; Machine-washable at 30°C; 3 temp. settings; 1.7kg. Lightweight blanket</model>
     <name>Термоподложка</name>
     <picture_name>0006307323717</picture_name>
-    <price>58.2674</price>
-    <price_dds>69.92088</price_dds>
-    <realPrice_BGL>52.44066</realPrice_BGL>
-    <realPrice_BGL_dds>62.928792</realPrice_BGL_dds>
+    <price>46.62</price>
+    <price_dds>55.944</price_dds>
+    <realPrice_BGL>46.62</realPrice_BGL>
+    <realPrice_BGL_dds>55.944</realPrice_BGL_dds>
     <kkprice_BGL>73.325</kkprice_BGL>
     <kkprice_BGL_dds>87.99</kkprice_BGL_dds>
-    <realPrice>52.44066</realPrice>
+    <realPrice>46.62</realPrice>
     <small_picture>/poly/image/0006307323717</small_picture>
     <stokaType>1</stokaType>
     <taxCode>94049090</taxCode>
@@ -6264,7 +6308,9 @@
     <articlekindUid>0006303338355</articlekindUid>
     <available>oграничено количество</available>
     <catalog_num>40053_BEU</catalog_num>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидност до 31.12.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125400538</ean_barcode>
     <characteristics>
       <characteristic>
@@ -6305,13 +6351,13 @@
     <model>Beurer HD 65 Dark Grey Heated Overblanket; Soft and cuddly surface; 3 temperature;auto switch-off 3 hours; removable switch; washable at 30°, Oko-Tex 100; 180(L)x130(W)cm</model>
     <name>Термоподложка</name>
     <picture_name>0006307179662</picture_name>
-    <price>43.76777</price>
-    <price_dds>52.521324</price_dds>
-    <realPrice_BGL>39.390993</realPrice_BGL>
-    <realPrice_BGL_dds>47.2691916</realPrice_BGL_dds>
+    <price>35.02</price>
+    <price_dds>42.024</price_dds>
+    <realPrice_BGL>35.02</realPrice_BGL>
+    <realPrice_BGL_dds>42.024</realPrice_BGL_dds>
     <kkprice_BGL>54.99167</kkprice_BGL>
     <kkprice_BGL_dds>65.990004</kkprice_BGL_dds>
-    <realPrice>39.390993</realPrice>
+    <realPrice>35.02</realPrice>
     <small_picture>/poly/image/0006307179662</small_picture>
     <stokaType>1</stokaType>
     <taxCode>94049090</taxCode>
@@ -6331,7 +6377,9 @@
     <articlekindUid>0006303338355</articlekindUid>
     <available>на склад</available>
     <catalog_num>30083_BEU</catalog_num>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидност до 31.12.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125300838</ean_barcode>
     <characteristics>
       <characteristic>
@@ -6372,13 +6420,13 @@
     <model>Beurer TS 17 Heated Underblanket ; Attachemnt to the mattress; Breathable; 3 temperature settings;washable on 30°;150(L)x80(W) cm</model>
     <name>Термоподложка</name>
     <picture_name>0006306230536</picture_name>
-    <price>30.02046</price>
-    <price_dds>36.024552</price_dds>
-    <realPrice_BGL>27.018414</realPrice_BGL>
-    <realPrice_BGL_dds>32.4220968</realPrice_BGL_dds>
+    <price>24.02</price>
+    <price_dds>28.824</price_dds>
+    <realPrice_BGL>24.02</realPrice_BGL>
+    <realPrice_BGL_dds>28.824</realPrice_BGL_dds>
     <kkprice_BGL>37.49167</kkprice_BGL>
     <kkprice_BGL_dds>44.990004</kkprice_BGL_dds>
-    <realPrice>27.018414</realPrice>
+    <realPrice>24.02</realPrice>
     <small_picture>/poly/image/0006306230536</small_picture>
     <stokaType>1</stokaType>
     <taxCode>94049090</taxCode>
@@ -6512,9 +6560,7 @@
     <articlekindUid>0006302421216</articlekindUid>
     <available>oграничено количество</available>
     <catalog_num>68007_BEU</catalog_num>
-    <code>PRM</code>
     <currency>EUR</currency>
-    <description>Специална цена Черен петък. Валидност до 30.11.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125680077</ean_barcode>
     <characteristics>
       <characteristic>
@@ -6535,13 +6581,13 @@
     <model>Beurer LR 220 Filter-set, HEPA filter</model>
     <name>Филтър</name>
     <picture_name>0006303901676</picture_name>
-    <price>18.403</price>
-    <price_dds>22.0836</price_dds>
-    <realPrice_BGL>18.403</realPrice_BGL>
-    <realPrice_BGL_dds>22.0836</realPrice_BGL_dds>
+    <price>26.28772</price>
+    <price_dds>31.545264</price_dds>
+    <realPrice_BGL>23.658948</realPrice_BGL>
+    <realPrice_BGL_dds>28.3907376</realPrice_BGL_dds>
     <kkprice_BGL>32.90833</kkprice_BGL>
     <kkprice_BGL_dds>39.489996</kkprice_BGL_dds>
-    <realPrice>18.403</realPrice>
+    <realPrice>23.658948</realPrice>
     <small_picture>/poly/image/0006303901676</small_picture>
     <stokaType>1</stokaType>
     <taxCode>59119099</taxCode>
@@ -6934,9 +6980,7 @@
     <articlekindUid>0006303338359</articlekindUid>
     <available>на склад</available>
     <catalog_num>10524_BEU</catalog_num>
-    <code>PRM</code>
     <currency>EUR</currency>
-    <description>Специална цена Черен петък. Валидност до 30.11.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125105242</ean_barcode>
     <characteristics>
       <characteristic>
@@ -6981,13 +7025,13 @@
     <model>Beurer PP 410 Buddy Massager; Gentle kneading massage - specially developed for pets;Safe to use;Particularly quiet</model>
     <name>Масажор</name>
     <picture_name>0006307179749</picture_name>
-    <price>23.7834</price>
-    <price_dds>28.54008</price_dds>
-    <realPrice_BGL>23.7834</realPrice_BGL>
-    <realPrice_BGL_dds>28.54008</realPrice_BGL_dds>
+    <price>32.57934</price>
+    <price_dds>39.095208</price_dds>
+    <realPrice_BGL>29.321406</realPrice_BGL>
+    <realPrice_BGL_dds>35.1856872</realPrice_BGL_dds>
     <kkprice_BGL>41.65833</kkprice_BGL>
     <kkprice_BGL_dds>49.989996</kkprice_BGL_dds>
-    <realPrice>23.7834</realPrice>
+    <realPrice>29.321406</realPrice>
     <small_picture>/poly/image/0006307179749</small_picture>
     <stokaType>1</stokaType>
     <taxCode>90191090</taxCode>
@@ -7076,7 +7120,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Термоподложки</articlekind>
     <articlekindUid>0006303338355</articlekindUid>
-    <available>oграничено количество</available>
+    <available>очаква се</available>
     <catalog_num>10549_BEU</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>4211125105495</ean_barcode>
@@ -7210,11 +7254,9 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Термоподложки</articlekind>
     <articlekindUid>0006303338355</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>10544_BEU</catalog_num>
-    <code>PRM</code>
     <currency>EUR</currency>
-    <description>Специална цена Черен петък. Валидност до 30.11.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125105440</ean_barcode>
     <characteristics>
       <characteristic>
@@ -7255,13 +7297,13 @@
     <model>Beurer PP 220 Sammy Large heating mat for dogs and cats; Proven safety; Integrated bite protection on the power cable&amp;protected heating element; Machine-washable cover and waterproof heating element</model>
     <name>Термоподложка</name>
     <picture_name>0006307185859</picture_name>
-    <price>35.0619</price>
-    <price_dds>42.07428</price_dds>
-    <realPrice_BGL>35.0619</realPrice_BGL>
-    <realPrice_BGL_dds>42.07428</realPrice_BGL_dds>
+    <price>48.03051</price>
+    <price_dds>57.636612</price_dds>
+    <realPrice_BGL>43.227459</realPrice_BGL>
+    <realPrice_BGL_dds>51.8729508</realPrice_BGL_dds>
     <kkprice_BGL>60.825</kkprice_BGL>
     <kkprice_BGL_dds>72.99</kkprice_BGL_dds>
-    <realPrice>35.0619</realPrice>
+    <realPrice>43.227459</realPrice>
     <small_picture>/poly/image/0006307185859</small_picture>
     <stokaType>1</stokaType>
     <taxCode>63079010</taxCode>
@@ -8781,7 +8823,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Електрически четки за коса</articlekind>
     <articlekindUid>0006302441140</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>10404_BEU</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>4211125104047</ean_barcode>
@@ -8860,7 +8902,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Електрически четки за коса</articlekind>
     <articlekindUid>0006302441140</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>10685_BEU</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>4211125106850</ean_barcode>
@@ -9467,9 +9509,7 @@
     <articlekindUid>0006302420553</articlekindUid>
     <available>на склад</available>
     <catalog_num>57612_BEU</catalog_num>
-    <code>PRM</code>
     <currency>EUR</currency>
-    <description>Специална цена Черен петък. Валидност до 30.11.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125576127</ean_barcode>
     <characteristics>
       <characteristic>
@@ -9518,13 +9558,13 @@
     <model>Beurer HL 16, facial hair remover</model>
     <name>Епилатор</name>
     <picture_name>0006303793868</picture_name>
-    <price>10.773</price>
-    <price_dds>12.9276</price_dds>
-    <realPrice_BGL>10.773</realPrice_BGL>
-    <realPrice_BGL_dds>12.9276</realPrice_BGL_dds>
+    <price>15.38986</price>
+    <price_dds>18.467832</price_dds>
+    <realPrice_BGL>13.850874</realPrice_BGL>
+    <realPrice_BGL_dds>16.6210488</realPrice_BGL_dds>
     <kkprice_BGL>19.15833</kkprice_BGL>
     <kkprice_BGL_dds>22.989996</kkprice_BGL_dds>
-    <realPrice>10.773</realPrice>
+    <realPrice>13.850874</realPrice>
     <small_picture>/poly/image/0006303793868</small_picture>
     <stokaType>1</stokaType>
     <taxCode>85103000</taxCode>
@@ -9544,9 +9584,7 @@
     <articlekindUid>0006302420553</articlekindUid>
     <available>очаква се</available>
     <catalog_num>57614_BEU</catalog_num>
-    <code>PRM</code>
     <currency>EUR</currency>
-    <description>Специална цена Черен петък. Валидност до 30.11.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125576141</ean_barcode>
     <characteristics>
       <characteristic>
@@ -9599,13 +9637,13 @@
     <model>Beurer HL 76 4-in-1 Epilator wet &amp; dry , 42 tweezers, Extra-bright LED light, 2 speed settings, 2x epilator attachments (glide &amp; precision attachment) &amp; 2x shaver attachments (shaving &amp; trimming attachment), Cordless, Powerful lithium-ion battery, Operat</model>
     <name>Епилатор</name>
     <picture_name>0006303902565</picture_name>
-    <price>37.506</price>
-    <price_dds>45.0072</price_dds>
-    <realPrice_BGL>37.506</realPrice_BGL>
-    <realPrice_BGL_dds>45.0072</realPrice_BGL_dds>
+    <price>53.57734</price>
+    <price_dds>64.292808</price_dds>
+    <realPrice_BGL>48.219606</realPrice_BGL>
+    <realPrice_BGL_dds>57.8635272</realPrice_BGL_dds>
     <kkprice_BGL>66.65833</kkprice_BGL>
     <kkprice_BGL_dds>79.989996</kkprice_BGL_dds>
-    <realPrice>37.506</realPrice>
+    <realPrice>48.219606</realPrice>
     <small_picture>/poly/image/0006303902565</small_picture>
     <stokaType>1</stokaType>
     <taxCode>85103000</taxCode>
@@ -10430,10 +10468,11 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Уреди за маникюр и педикюр</articlekind>
     <articlekindUid>0006303338368</articlekindUid>
-    <available>на склад</available>
+    <available>очаква се</available>
     <catalog_num>57116_BEU</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>4211125571160</ean_barcode>
+    <expectedDelivery>20.01.2027</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>Manicure/Pedicure</description>
@@ -10580,7 +10619,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Уреди за маникюр и педикюр</articlekind>
     <articlekindUid>0006303338368</articlekindUid>
-    <available>oграничено количество</available>
+    <available>очаква се</available>
     <catalog_num>57002_BEU</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>4211125570026</ean_barcode>
@@ -10870,9 +10909,8 @@
     <articlekindUid>0006302420817</articlekindUid>
     <available>на склад</available>
     <catalog_num>10194_BEU</catalog_num>
-    <code>PRM</code>
+    <code>PRS</code>
     <currency>EUR</currency>
-    <description>Специална цена Черен петък. Валидност до 30.11.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125101947</ean_barcode>
     <characteristics>
       <characteristic>
@@ -10925,13 +10963,13 @@
     <model>Beurer HT 75 Automatic Hair Curler, 4-way ion outlet, 3 temperature settings: 170, 190, 210°C, Ceramic and tourmaline-coated, Smart timer</model>
     <name>Маша</name>
     <picture_name>0006306101391</picture_name>
-    <price>36.575</price>
-    <price_dds>43.89</price_dds>
-    <realPrice_BGL>36.575</realPrice_BGL>
-    <realPrice_BGL_dds>43.89</realPrice_BGL_dds>
+    <price>52.25</price>
+    <price_dds>62.7</price_dds>
+    <realPrice_BGL>47.025</realPrice_BGL>
+    <realPrice_BGL_dds>56.43</realPrice_BGL_dds>
     <kkprice_BGL>65.825</kkprice_BGL>
     <kkprice_BGL_dds>78.99</kkprice_BGL_dds>
-    <realPrice>36.575</realPrice>
+    <realPrice>47.025</realPrice>
     <small_picture>/poly/image/0006306101391</small_picture>
     <stokaType>1</stokaType>
     <taxCode>L85163200</taxCode>
@@ -11485,9 +11523,7 @@
     <articlekindUid>0006302417788</articlekindUid>
     <available>на склад</available>
     <catalog_num>10072_BEU</catalog_num>
-    <code>PRM</code>
     <currency>EUR</currency>
-    <description>Специална цена Черен петък. Валидност до 30.11.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125100728</ean_barcode>
     <characteristics>
       <characteristic>
@@ -11532,13 +11568,13 @@
     <model>Beurer HC 17 Hair dryer, 1 300 W, ergonomic folding handle, 2 heat settings, 2 blower settings, slim professional nozzle, overheating protection</model>
     <name>Сешоар</name>
     <picture_name>0006306015381</picture_name>
-    <price>10.0083</price>
-    <price_dds>12.00996</price_dds>
-    <realPrice_BGL>10.0083</realPrice_BGL>
-    <realPrice_BGL_dds>12.00996</realPrice_BGL_dds>
+    <price>13.70698</price>
+    <price_dds>16.448376</price_dds>
+    <realPrice_BGL>12.336282</realPrice_BGL>
+    <realPrice_BGL_dds>14.8035384</realPrice_BGL_dds>
     <kkprice_BGL>17.49167</kkprice_BGL>
     <kkprice_BGL_dds>20.990004</kkprice_BGL_dds>
-    <realPrice>10.0083</realPrice>
+    <realPrice>12.336282</realPrice>
     <small_picture>/poly/image/0006306015381</small_picture>
     <stokaType>1</stokaType>
     <taxCode>85163100</taxCode>
@@ -11917,9 +11953,8 @@
     <articlekindUid>0006302417788</articlekindUid>
     <available>на склад</available>
     <catalog_num>10083_BEU</catalog_num>
-    <code>PRM</code>
+    <code>PRS</code>
     <currency>EUR</currency>
-    <description>Специална цена Черен петък. Валидност до 30.11.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125100834</ean_barcode>
     <characteristics>
       <characteristic>
@@ -11968,13 +12003,13 @@
     <model>Beurer HC 100 Excellence Hair dryer, ECO technology, lightweight and ergonomic, Slim, magnetic nozzle and diffuser, Ion function, 4 temperature and blower settings, Integrated memory function</model>
     <name>Сешоар</name>
     <picture_name>0006306084911</picture_name>
-    <price>89.054</price>
-    <price_dds>106.8648</price_dds>
-    <realPrice_BGL>89.054</realPrice_BGL>
-    <realPrice_BGL_dds>106.8648</realPrice_BGL_dds>
+    <price>127.22</price>
+    <price_dds>152.664</price_dds>
+    <realPrice_BGL>114.498</realPrice_BGL>
+    <realPrice_BGL_dds>137.3976</realPrice_BGL_dds>
     <kkprice_BGL>158.325</kkprice_BGL>
     <kkprice_BGL_dds>189.99</kkprice_BGL_dds>
-    <realPrice>89.054</realPrice>
+    <realPrice>114.498</realPrice>
     <small_picture>/poly/image/0006306084911</small_picture>
     <stokaType>1</stokaType>
     <taxCode>85163100</taxCode>
@@ -12070,9 +12105,7 @@
     <articlekindUid>0006303338370</articlekindUid>
     <available>на склад</available>
     <catalog_num>58417_BEU</catalog_num>
-    <code>PRM</code>
     <currency>EUR</currency>
-    <description>Специална цена Черен петък. Валидност до 30.11.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125584177</ean_barcode>
     <characteristics>
       <characteristic>
@@ -12121,13 +12154,13 @@
     <model>Beurer FC 41 Deep pore cleanser, vacuum technology, LCD display, 3 attachments, 5 speed levels, for all skin types</model>
     <name>Уред за лице</name>
     <picture_name>0006303683056</picture_name>
-    <price>16.457</price>
-    <price_dds>19.7484</price_dds>
-    <realPrice_BGL>16.457</realPrice_BGL>
-    <realPrice_BGL_dds>19.7484</realPrice_BGL_dds>
+    <price>23.50525</price>
+    <price_dds>28.2063</price_dds>
+    <realPrice_BGL>21.154725</realPrice_BGL>
+    <realPrice_BGL_dds>25.38567</realPrice_BGL_dds>
     <kkprice_BGL>29.575</kkprice_BGL>
     <kkprice_BGL_dds>35.49</kkprice_BGL_dds>
-    <realPrice>16.457</realPrice>
+    <realPrice>21.154725</realPrice>
     <small_picture>/poly/image/0006303683056</small_picture>
     <stokaType>1</stokaType>
     <taxCode>85098000</taxCode>
@@ -12147,9 +12180,8 @@
     <articlekindUid>0006303338370</articlekindUid>
     <available>на склад</available>
     <catalog_num>60550_BEU</catalog_num>
-    <code>PRM</code>
+    <code>PRS</code>
     <currency>EUR</currency>
-    <description>Специална цена Черен петък. Валидност до 30.11.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125605506</ean_barcode>
     <characteristics>
       <characteristic>
@@ -12190,13 +12222,13 @@
     <model>Beurer FC 45 Facial brush,1 attachments, 2 speeds,water-resistant,Lithium-ion battery,For daily use</model>
     <name>Уред за лице</name>
     <picture_name>0006303339372</picture_name>
-    <price>10.493</price>
-    <price_dds>12.5916</price_dds>
-    <realPrice_BGL>10.493</realPrice_BGL>
-    <realPrice_BGL_dds>12.5916</realPrice_BGL_dds>
+    <price>14.9907</price>
+    <price_dds>17.98884</price_dds>
+    <realPrice_BGL>13.49163</realPrice_BGL>
+    <realPrice_BGL_dds>16.189956</realPrice_BGL_dds>
     <kkprice_BGL>18.74167</kkprice_BGL>
     <kkprice_BGL_dds>22.490004</kkprice_BGL_dds>
-    <realPrice>10.493</realPrice>
+    <realPrice>13.49163</realPrice>
     <small_picture>/poly/image/0006303339372</small_picture>
     <stokaType>1</stokaType>
     <taxCode>85098000</taxCode>
@@ -12216,9 +12248,7 @@
     <articlekindUid>0006303338370</articlekindUid>
     <available>очаква се</available>
     <catalog_num>10019_BEU</catalog_num>
-    <code>PRM</code>
     <currency>EUR</currency>
-    <description>Специална цена Черен петък. Валидност до 30.11.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125100193</ean_barcode>
     <characteristics>
       <characteristic>
@@ -12275,13 +12305,13 @@
     <model>Beurer FC 52 Laguna silicone facial brush, 2-in-1 function - deep-pore cleansing &amp; gently massage, Vibration technology, 15 intensities, Water-resistant, USB-C charging cable</model>
     <name>Уред за лице</name>
     <picture_name>0006304027751</picture_name>
-    <price>17.542</price>
-    <price_dds>21.0504</price_dds>
-    <realPrice_BGL>17.542</realPrice_BGL>
-    <realPrice_BGL_dds>21.0504</realPrice_BGL_dds>
+    <price>25.06261</price>
+    <price_dds>30.075132</price_dds>
+    <realPrice_BGL>22.556349</realPrice_BGL>
+    <realPrice_BGL_dds>27.0676188</realPrice_BGL_dds>
     <kkprice_BGL>31.65833</kkprice_BGL>
     <kkprice_BGL_dds>37.989996</kkprice_BGL_dds>
-    <realPrice>17.542</realPrice>
+    <realPrice>22.556349</realPrice>
     <small_picture>/poly/image/0006304027751</small_picture>
     <stokaType>1</stokaType>
     <taxCode>90191090</taxCode>
@@ -12577,9 +12607,7 @@
     <articlekindUid>0006302420553</articlekindUid>
     <available>с поръчка</available>
     <catalog_num>57500_BEU</catalog_num>
-    <code>PRM</code>
     <currency>EUR</currency>
-    <description>Специална цена Черен петък. Валидност до 30.11.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125575007</ean_barcode>
     <characteristics>
       <characteristic>
@@ -12628,13 +12656,13 @@
     <model>Beurer IPL 5800 PureSkin Pro Hair-remover, Auto flash, 3.1 cm2, 600 000 pulses, safe skin sensor, UV filter, 3 energy levels, black</model>
     <name>Фотоепилатор</name>
     <picture_name>0006303615413</picture_name>
-    <price>83.44</price>
-    <price_dds>100.128</price_dds>
-    <realPrice_BGL>83.44</realPrice_BGL>
-    <realPrice_BGL_dds>100.128</realPrice_BGL_dds>
+    <price>119.19738</price>
+    <price_dds>143.036856</price_dds>
+    <realPrice_BGL>107.277642</realPrice_BGL>
+    <realPrice_BGL_dds>128.7331704</realPrice_BGL_dds>
     <kkprice_BGL>149.16667</kkprice_BGL>
     <kkprice_BGL_dds>179.000004</kkprice_BGL_dds>
-    <realPrice>83.44</realPrice>
+    <realPrice>107.277642</realPrice>
     <small_picture>/poly/image/0006303615413</small_picture>
     <stokaType>1</stokaType>
     <taxCode>85437090</taxCode>
@@ -12654,9 +12682,7 @@
     <articlekindUid>0006303338370</articlekindUid>
     <available>oграничено количество</available>
     <catalog_num>60512_BEU</catalog_num>
-    <code>PRM</code>
     <currency>EUR</currency>
-    <description>Специална цена Черен петък. Валидност до 30.11.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125605124</ean_barcode>
     <characteristics>
       <characteristic>
@@ -12713,13 +12739,13 @@
     <model>Beurer FC 55 Powered body brush,2 attachments, 2 speeds,water-resistant,Lithium-ion battery,removable handle</model>
     <name>Четка за тяло</name>
     <picture_name>0006303339369</picture_name>
-    <price>29.718</price>
-    <price_dds>35.6616</price_dds>
-    <realPrice_BGL>29.718</realPrice_BGL>
-    <realPrice_BGL_dds>35.6616</realPrice_BGL_dds>
+    <price>45.71839</price>
+    <price_dds>54.862068</price_dds>
+    <realPrice_BGL>41.146551</realPrice_BGL>
+    <realPrice_BGL_dds>49.3758612</realPrice_BGL_dds>
     <kkprice_BGL>57.49167</kkprice_BGL>
     <kkprice_BGL_dds>68.990004</kkprice_BGL_dds>
-    <realPrice>29.718</realPrice>
+    <realPrice>41.146551</realPrice>
     <small_picture>/poly/image/0006303339369</small_picture>
     <stokaType>1</stokaType>
     <taxCode>85098000</taxCode>
@@ -12780,11 +12806,9 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Принадлежности за лице и тяло</articlekind>
     <articlekindUid>0006303743678</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>60558_BEU</catalog_num>
-    <code>PRM</code>
     <currency>EUR</currency>
-    <description>Специална цена Черен петък. Валидност до 30.11.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125605582</ean_barcode>
     <characteristics>
       <characteristic>
@@ -12801,13 +12825,13 @@
     <model>Beurer FC 95 Brush attachments - Exfoliation 2 pcs</model>
     <name>Аксесоар</name>
     <picture_name>0006303462569</picture_name>
-    <price>4.732</price>
-    <price_dds>5.6784</price_dds>
-    <realPrice_BGL>4.732</realPrice_BGL>
-    <realPrice_BGL_dds>5.6784</realPrice_BGL_dds>
+    <price>7.28455</price>
+    <price_dds>8.74146</price_dds>
+    <realPrice_BGL>6.556095</realPrice_BGL>
+    <realPrice_BGL_dds>7.867314</realPrice_BGL_dds>
     <kkprice_BGL>9.15833</kkprice_BGL>
     <kkprice_BGL_dds>10.989996</kkprice_BGL_dds>
-    <realPrice>4.732</realPrice>
+    <realPrice>6.556095</realPrice>
     <small_picture>/poly/image/0006303462569</small_picture>
     <stokaType>1</stokaType>
     <taxCode>96032980</taxCode>
@@ -12870,9 +12894,7 @@
     <articlekindUid>0006303743678</articlekindUid>
     <available>с поръчка</available>
     <catalog_num>60551_BEU</catalog_num>
-    <code>PRM</code>
     <currency>EUR</currency>
-    <description>Специална цена Черен петък. Валидност до 30.11.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125605513</ean_barcode>
     <characteristics>
       <characteristic>
@@ -12889,13 +12911,13 @@
     <model>Beurer FC 45 Replacement set 1 pc brush</model>
     <name>Аксесоар</name>
     <picture_name>0006303462573</picture_name>
-    <price>2.873</price>
-    <price_dds>3.4476</price_dds>
-    <realPrice_BGL>2.873</realPrice_BGL>
-    <realPrice_BGL_dds>3.4476</realPrice_BGL_dds>
+    <price>4.41824</price>
+    <price_dds>5.301888</price_dds>
+    <realPrice_BGL>3.976416</realPrice_BGL>
+    <realPrice_BGL_dds>4.7716992</realPrice_BGL_dds>
     <kkprice_BGL>5.825</kkprice_BGL>
     <kkprice_BGL_dds>6.99</kkprice_BGL_dds>
-    <realPrice>2.873</realPrice>
+    <realPrice>3.976416</realPrice>
     <small_picture>/poly/image/0006303462573</small_picture>
     <stokaType>1</stokaType>
     <taxCode>96032980</taxCode>
@@ -16651,7 +16673,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Кафемашини</articlekind>
     <articlekindUid>0006302209440</articlekindUid>
-    <available>с поръчка</available>
+    <available>oграничено количество</available>
     <catalog_num>KP1A3AF0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>-</ean_barcode>
@@ -16965,7 +16987,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Кафемашини</articlekind>
     <articlekindUid>0006302209440</articlekindUid>
-    <available>с поръчка</available>
+    <available>на склад</available>
     <catalog_num>KP143BF0</catalog_num>
     <code>PRS</code>
     <currency>EUR</currency>
@@ -17502,7 +17524,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Кафемелачки</articlekind>
     <articlekindUid>0006302561099</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>GVX242</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3045388132308</ean_barcode>
@@ -19942,7 +19964,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Маши за коса</articlekind>
     <articlekindUid>0006302420817</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>CF4620E0</catalog_num>
     <code>PRS</code>
     <currency>EUR</currency>
@@ -20251,7 +20273,6 @@
     <articlekindUid>0006302420817</articlekindUid>
     <available>с поръчка</available>
     <catalog_num>CF324LF0</catalog_num>
-    <code>PRS</code>
     <currency>EUR</currency>
     <ean_barcode>3121040085202</ean_barcode>
     <characteristics>
@@ -23523,7 +23544,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Сешоари</articlekind>
     <articlekindUid>0006302417788</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>CV1830F0</catalog_num>
     <code>PRS</code>
     <currency>EUR</currency>
@@ -24689,7 +24710,6 @@
     <articlekindUid>0006302441038</articlekindUid>
     <available>с поръчка</available>
     <catalog_num>TN8934E0</catalog_num>
-    <code>PRS</code>
     <currency>EUR</currency>
     <ean_barcode>3121040092880</ean_barcode>
     <characteristics>
@@ -32954,7 +32974,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Прахосмукачки</articlekind>
     <articlekindUid>0006302021254</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>RO3721EA</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3221616129719</ean_barcode>
@@ -37065,7 +37085,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Кухненски прибори</articlekind>
     <articlekindUid>0006302418414</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>K1994034</catalog_num>
     <code>PRS</code>
     <currency>EUR</currency>
@@ -37117,7 +37137,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Кухненски прибори</articlekind>
     <articlekindUid>0006302418414</articlekindUid>
-    <available>oграничено количество</available>
+    <available>на склад</available>
     <catalog_num>K2219255</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3168430323223</ean_barcode>
@@ -39508,7 +39528,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Кухненски прибори</articlekind>
     <articlekindUid>0006302418414</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>K2320914</catalog_num>
     <code>PRS</code>
     <currency>EUR</currency>
@@ -41221,7 +41241,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Кухненски прибори</articlekind>
     <articlekindUid>0006302418414</articlekindUid>
-    <available>на склад</available>
+    <available>с поръчка</available>
     <catalog_num>2744912</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3168430081277, 3168430081277</ean_barcode>
@@ -41374,7 +41394,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Кухненски прибори</articlekind>
     <articlekindUid>0006302418414</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>2745312</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3168430081291</ean_barcode>
@@ -42720,7 +42740,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Съдове за готвене</articlekind>
     <articlekindUid>0006302418156</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>G3284653</catalog_num>
     <code>PRS</code>
     <currency>EUR</currency>
@@ -43455,7 +43475,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Съдове за готвене</articlekind>
     <articlekindUid>0006302418156</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>B5673253</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3168430313446, 3168430313446</ean_barcode>
@@ -45226,7 +45246,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Съдове за готвене</articlekind>
     <articlekindUid>0006302418156</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>B5694053</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3168430316515</ean_barcode>
@@ -45755,7 +45775,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Съдове за готвене</articlekind>
     <articlekindUid>0006302418156</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>J5549702</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3168430254282</ean_barcode>
@@ -48042,7 +48062,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Кани</articlekind>
     <articlekindUid>0006302419867</articlekindUid>
-    <available>с поръчка</available>
+    <available>oграничено количество</available>
     <catalog_num>KO2G08E0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3045387210120</ean_barcode>
@@ -53555,7 +53575,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Уреди за гладене с пара</articlekind>
     <articlekindUid>0006302573679</articlekindUid>
-    <available>с поръчка</available>
+    <available>oграничено количество</available>
     <catalog_num>DT1034E1</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040089828</ean_barcode>
@@ -54177,7 +54197,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Ютии</articlekind>
     <articlekindUid>0006302419835</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>FV9844E0</catalog_num>
     <code>PRS</code>
     <currency>EUR</currency>
@@ -55211,7 +55231,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Ютии</articlekind>
     <articlekindUid>0006302419835</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>FV6675E0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040094143</ean_barcode>
@@ -58480,7 +58500,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Мултикукъри</articlekind>
     <articlekindUid>0006302497169</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>CY505EE0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3045387294984</ean_barcode>
@@ -59171,7 +59191,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Сандвич мейкъри</articlekind>
     <articlekindUid>0006302560889</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>SM155212</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3168430114074</ean_barcode>
@@ -60450,7 +60470,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Уреди за здравословно готвене</articlekind>
     <articlekindUid>0006303765245</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>EY7568E0</catalog_num>
     <code>PRS</code>
     <currency>EUR</currency>
