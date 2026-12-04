@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<products generated_at="2026-12-02T23:40:54Z" count="810" duplicates_skipped="0">
+<products generated_at="2026-12-04T02:45:59Z" count="811" duplicates_skipped="0">
   <product>
     <source_vendor_id>0006303338471</source_vendor_id>
     <source_group_id>0006303337959</source_group_id>
@@ -2955,7 +2955,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Масажори</articlekind>
     <articlekindUid>0006303338359</articlekindUid>
-    <available>oграничено количество</available>
+    <available>очаква се</available>
     <catalog_num>64413_BEU</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>-</ean_barcode>
@@ -6306,7 +6306,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Термоподложки</articlekind>
     <articlekindUid>0006303338355</articlekindUid>
-    <available>oграничено количество</available>
+    <available>очаква се</available>
     <catalog_num>40053_BEU</catalog_num>
     <code>PRM</code>
     <currency>EUR</currency>
@@ -13363,10 +13363,11 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Кафемашини</articlekind>
     <articlekindUid>0006302209440</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>EA897B10</catalog_num>
-    <code>PRS</code>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидна само за 03.12.2026г.</description>
     <ean_barcode>3016661164156</ean_barcode>
     <characteristics>
       <characteristic>
@@ -13447,13 +13448,13 @@
     <model>Krups EA897B10, Evidence Design</model>
     <name>Кафеавтомат</name>
     <picture_name>0006306042727</picture_name>
-    <price>410.93228</price>
-    <price_dds>493.118736</price_dds>
-    <realPrice_BGL>369.839052</realPrice_BGL>
-    <realPrice_BGL_dds>443.8068624</realPrice_BGL_dds>
+    <price>199.99</price>
+    <price_dds>239.988</price_dds>
+    <realPrice_BGL>199.99</realPrice_BGL>
+    <realPrice_BGL_dds>239.988</realPrice_BGL_dds>
     <kkprice_BGL>545.08333</kkprice_BGL>
     <kkprice_BGL_dds>654.099996</kkprice_BGL_dds>
-    <realPrice>369.839052</realPrice>
+    <realPrice>199.99</realPrice>
     <small_picture>/poly/image/0006306042727</small_picture>
     <stokaType>1</stokaType>
     <taxCode>85167100</taxCode>
@@ -14438,8 +14439,9 @@
     <articlekindUid>0006302209440</articlekindUid>
     <available>на склад</available>
     <catalog_num>EA890810</catalog_num>
-    <code>PRS</code>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидна само за 03.12.2026г.</description>
     <ean_barcode>0010942223399</ean_barcode>
     <characteristics>
       <characteristic>
@@ -14512,17 +14514,17 @@
       </characteristic>
     </characteristics>
     <id>0006302790635</id>
-    <kkprice>494.16667</kkprice>
+    <kkprice>290.83333</kkprice>
     <model>Krups EA890810, Evidence Fully Auto Espresso Machine, 1450W, Led display, 2.3l water tank, black/chrome</model>
     <name>Кафеавтомат</name>
     <picture_name>0006302790635</picture_name>
-    <price>484.64595</price>
-    <price_dds>581.57514</price_dds>
-    <realPrice_BGL>436.181355</realPrice_BGL>
-    <realPrice_BGL_dds>523.417626</realPrice_BGL_dds>
-    <kkprice_BGL>494.16667</kkprice_BGL>
-    <kkprice_BGL_dds>593.000004</kkprice_BGL_dds>
-    <realPrice>436.181355</realPrice>
+    <price>188.51</price>
+    <price_dds>226.212</price_dds>
+    <realPrice_BGL>188.51</realPrice_BGL>
+    <realPrice_BGL_dds>226.212</realPrice_BGL_dds>
+    <kkprice_BGL>290.83333</kkprice_BGL>
+    <kkprice_BGL_dds>348.999996</kkprice_BGL_dds>
+    <realPrice>188.51</realPrice>
     <small_picture>/poly/image/0006302790635</small_picture>
     <stokaType>1</stokaType>
     <taxCode>85167100</taxCode>
@@ -25487,8 +25489,9 @@
     <articlekindUid>0006302920330</articlekindUid>
     <available>oграничено количество</available>
     <catalog_num>RY8561WH</catalog_num>
-    <code>PRS</code>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидна само за 03.12.2026г.</description>
     <ean_barcode>3221614004988</ean_barcode>
     <characteristics>
       <characteristic>
@@ -25537,13 +25540,13 @@
     <model>Rowenta RY8561WH, CLEAN &amp; STEAM ALL FLOORS, cyclonic technology, 1700 W, up to 30 min. staem running time, 30 sec.heating time, Dual Clean &amp; Steam suction head, dust container/bag 0.5 L, water tank 0.4 L, additional cleaning accessories; White, Dark Blue</model>
     <name>Парочистачка</name>
     <picture_name>0006303517568</picture_name>
-    <price>237.46524</price>
-    <price_dds>284.958288</price_dds>
-    <realPrice_BGL>213.718716</realPrice_BGL>
-    <realPrice_BGL_dds>256.4624592</realPrice_BGL_dds>
+    <price>176.25</price>
+    <price_dds>211.5</price_dds>
+    <realPrice_BGL>176.25</realPrice_BGL>
+    <realPrice_BGL_dds>211.5</realPrice_BGL_dds>
     <kkprice_BGL>239</kkprice_BGL>
     <kkprice_BGL_dds>286.8</kkprice_BGL_dds>
-    <realPrice>213.718716</realPrice>
+    <realPrice>176.25</realPrice>
     <small_picture>/poly/image/0006303517568</small_picture>
     <stokaType>1</stokaType>
     <taxCode>84243001</taxCode>
@@ -25563,8 +25566,9 @@
     <articlekindUid>0006302920330</articlekindUid>
     <available>oграничено количество</available>
     <catalog_num>RY7777WH</catalog_num>
-    <code>PRS</code>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидна само за 03.12.2026г.</description>
     <ean_barcode>3221614007408</ean_barcode>
     <characteristics>
       <characteristic>
@@ -25617,17 +25621,17 @@
       </characteristic>
     </characteristics>
     <id>0006306039672</id>
-    <kkprice>218.33333</kkprice>
+    <kkprice>212.91667</kkprice>
     <model>ROWENTA RY7777WH CLEAN&amp;STEAM, Microfiber pads 2 'All floors' &amp; 2 'Hard Spot', Water filtration cartridge x3, Essential oilchips x20, Carpetglider</model>
     <name>Парочистачка</name>
     <picture_name>0006306039672</picture_name>
-    <price>214.37219</price>
-    <price_dds>257.246628</price_dds>
-    <realPrice_BGL>192.934971</realPrice_BGL>
-    <realPrice_BGL_dds>231.5219652</realPrice_BGL_dds>
-    <kkprice_BGL>218.33333</kkprice_BGL>
-    <kkprice_BGL_dds>261.999996</kkprice_BGL_dds>
-    <realPrice>192.934971</realPrice>
+    <price>130.63</price>
+    <price_dds>156.756</price_dds>
+    <realPrice_BGL>130.63</realPrice_BGL>
+    <realPrice_BGL_dds>156.756</realPrice_BGL_dds>
+    <kkprice_BGL>212.91667</kkprice_BGL>
+    <kkprice_BGL_dds>255.500004</kkprice_BGL_dds>
+    <realPrice>130.63</realPrice>
     <small_picture>/poly/image/0006306039672</small_picture>
     <stokaType>1</stokaType>
     <taxCode>84243001</taxCode>
@@ -26073,7 +26077,9 @@
     <articlekindUid>0006302021254</articlekindUid>
     <available>на склад</available>
     <catalog_num>RR8567WH</catalog_num>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидна само за 03.12.2026г.</description>
     <ean_barcode>3221616043312</ean_barcode>
     <characteristics>
       <characteristic>
@@ -26190,13 +26196,13 @@
     <model>Rowenta RR8567WH X-PLORER SERIE 75 S</model>
     <name>Прахосмукачка</name>
     <picture_name>0006306124562</picture_name>
-    <price>218.54216</price>
-    <price_dds>262.250592</price_dds>
-    <realPrice_BGL>196.687944</realPrice_BGL>
-    <realPrice_BGL_dds>236.0255328</realPrice_BGL_dds>
+    <price>110</price>
+    <price_dds>132</price_dds>
+    <realPrice_BGL>110</realPrice_BGL>
+    <realPrice_BGL_dds>132</realPrice_BGL_dds>
     <kkprice_BGL>249.16667</kkprice_BGL>
     <kkprice_BGL_dds>299.000004</kkprice_BGL_dds>
-    <realPrice>196.687944</realPrice>
+    <realPrice>110</realPrice>
     <small_picture>/poly/image/0006306124562</small_picture>
     <stokaType>1</stokaType>
     <taxCode>85081100</taxCode>
@@ -26653,7 +26659,9 @@
     <articlekindUid>0006302021254</articlekindUid>
     <available>на склад</available>
     <catalog_num>RH98A7WO</catalog_num>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидна само за 03.12.2026г.</description>
     <ean_barcode>3221616048584</ean_barcode>
     <characteristics>
       <characteristic>
@@ -26774,13 +26782,13 @@
     <model>Rowenta RH98A7WO X-Force Flex 12.60 Animal Care</model>
     <name>Прахосмукачка</name>
     <picture_name>0006307174891</picture_name>
-    <price>201.31053</price>
-    <price_dds>241.572636</price_dds>
-    <realPrice_BGL>181.179477</realPrice_BGL>
-    <realPrice_BGL_dds>217.4153724</realPrice_BGL_dds>
+    <price>167.89</price>
+    <price_dds>201.468</price_dds>
+    <realPrice_BGL>167.89</realPrice_BGL>
+    <realPrice_BGL_dds>201.468</realPrice_BGL_dds>
     <kkprice_BGL>425.49167</kkprice_BGL>
     <kkprice_BGL_dds>510.590004</kkprice_BGL_dds>
-    <realPrice>181.179477</realPrice>
+    <realPrice>167.89</realPrice>
     <small_picture>/poly/image/0006307174891</small_picture>
     <stokaType>1</stokaType>
     <taxCode>#85081100</taxCode>
@@ -26800,8 +26808,9 @@
     <articlekindUid>0006302021254</articlekindUid>
     <available>на склад</available>
     <catalog_num>RH9A73WO</catalog_num>
-    <code>PRS</code>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидна само за 03.12.2026г.</description>
     <ean_barcode>3221616111622</ean_barcode>
     <characteristics>
       <characteristic>
@@ -26918,13 +26927,13 @@
     <model>Rowenta RH9A73WO VERSATILE X-FORCE FLEX 13.60 AN</model>
     <name>Прахосмукачка</name>
     <picture_name>0006306176076</picture_name>
-    <price>321.58354</price>
-    <price_dds>385.900248</price_dds>
-    <realPrice_BGL>289.425186</realPrice_BGL>
-    <realPrice_BGL_dds>347.3102232</realPrice_BGL_dds>
+    <price>260</price>
+    <price_dds>312</price_dds>
+    <realPrice_BGL>260</realPrice_BGL>
+    <realPrice_BGL_dds>312</realPrice_BGL_dds>
     <kkprice_BGL>340.83333</kkprice_BGL>
     <kkprice_BGL_dds>408.999996</kkprice_BGL_dds>
-    <realPrice>289.425186</realPrice>
+    <realPrice>260</realPrice>
     <small_picture>/poly/image/0006306176076</small_picture>
     <stokaType>1</stokaType>
     <taxCode>#85081100</taxCode>
@@ -27233,9 +27242,11 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Прахосмукачки</articlekind>
     <articlekindUid>0006302021254</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>RH9A55E0</catalog_num>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидна само за 03.12.2026г.</description>
     <ean_barcode>3221616159969</ean_barcode>
     <characteristics>
       <characteristic>
@@ -27356,13 +27367,13 @@
     <model>Rowenta RH9A55E0 Versatile X-Force 13.60 Allergy Complete</model>
     <name>Прахосмукачка</name>
     <picture_name>0006307254928</picture_name>
-    <price>315.4484</price>
-    <price_dds>378.53808</price_dds>
-    <realPrice_BGL>283.90356</realPrice_BGL>
-    <realPrice_BGL_dds>340.684272</realPrice_BGL_dds>
+    <price>199.38</price>
+    <price_dds>239.256</price_dds>
+    <realPrice_BGL>199.38</realPrice_BGL>
+    <realPrice_BGL_dds>239.256</realPrice_BGL_dds>
     <kkprice_BGL>340.38333</kkprice_BGL>
     <kkprice_BGL_dds>408.459996</kkprice_BGL_dds>
-    <realPrice>283.90356</realPrice>
+    <realPrice>199.38</realPrice>
     <small_picture>/poly/image/0006307254928</small_picture>
     <stokaType>1</stokaType>
     <taxCode>#85081100</taxCode>
@@ -28983,7 +28994,9 @@
     <articlekindUid>0006302021254</articlekindUid>
     <available>с поръчка</available>
     <catalog_num>RH6A73WO</catalog_num>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидна само за 03.12.2026г.</description>
     <ean_barcode>3221616113442</ean_barcode>
     <characteristics>
       <characteristic>
@@ -29100,13 +29113,13 @@
     <model>Rowenta RH6A73WO Hvc Versatile X-Pert 7.60</model>
     <name>Прахосмукачка</name>
     <picture_name>0006307286064</picture_name>
-    <price>181.43316</price>
-    <price_dds>217.719792</price_dds>
-    <realPrice_BGL>163.289844</realPrice_BGL>
-    <realPrice_BGL_dds>195.9478128</realPrice_BGL_dds>
+    <price>129.99</price>
+    <price_dds>155.988</price_dds>
+    <realPrice_BGL>129.99</realPrice_BGL>
+    <realPrice_BGL_dds>155.988</realPrice_BGL_dds>
     <kkprice_BGL>191.66667</kkprice_BGL>
     <kkprice_BGL_dds>230.000004</kkprice_BGL_dds>
-    <realPrice>163.289844</realPrice>
+    <realPrice>129.99</realPrice>
     <small_picture>/poly/image/0006307286064</small_picture>
     <stokaType>1</stokaType>
     <taxCode>#85081100</taxCode>
@@ -29563,7 +29576,9 @@
     <articlekindUid>0006302021254</articlekindUid>
     <available>oграничено количество</available>
     <catalog_num>RH9B74WO</catalog_num>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидна само за 03.12.2026г.</description>
     <ean_barcode>3221616128613</ean_barcode>
     <characteristics>
       <characteristic>
@@ -29684,13 +29699,13 @@
     <model>Rowenta RH9B74WO Versatile X-Force Flex 14.80 An</model>
     <name>Прахосмукачка</name>
     <picture_name>0006307267592</picture_name>
-    <price>321.08881</price>
-    <price_dds>385.306572</price_dds>
-    <realPrice_BGL>288.979929</realPrice_BGL>
-    <realPrice_BGL_dds>346.7759148</realPrice_BGL_dds>
+    <price>267.78</price>
+    <price_dds>321.336</price_dds>
+    <realPrice_BGL>267.78</realPrice_BGL>
+    <realPrice_BGL_dds>321.336</realPrice_BGL_dds>
     <kkprice_BGL>349.99167</kkprice_BGL>
     <kkprice_BGL_dds>419.990004</kkprice_BGL_dds>
-    <realPrice>288.979929</realPrice>
+    <realPrice>267.78</realPrice>
     <small_picture>/poly/image/0006307267592</small_picture>
     <stokaType>1</stokaType>
     <taxCode>#85081100</taxCode>
@@ -31141,7 +31156,7 @@
     </characteristics>
     <id>0006304020095</id>
     <kkprice>160</kkprice>
-    <model>Rowenta  RO6164EA, CANISTER BAGGED GREEN FORCE MAX SILENCE 900W CAR</model>
+    <model>Rowenta  RO6164EA, CANISTER BAGGED, MAX SILENCE 900W CAR</model>
     <name>Прахосмукачка</name>
     <picture_name>0006304020095</picture_name>
     <price>157.05373</price>
@@ -36115,6 +36130,42 @@
     <vendorName>ROWENTA</vendorName>
     <picture_url>https://polycomp.bg/poly/image/0006307194920?scale=false</picture_url>
     <document_url>https://polycomp.bg/poly/document/0006307194920</document_url>
+  </product>
+  <product>
+    <source_vendor_id>0006302412452</source_vendor_id>
+    <source_group_id>0006302412388</source_group_id>
+    <source_group_name>ROWENTA дребна електродомакинска техника</source_group_name>
+    <source_subgroup_id>0006303332133</source_subgroup_id>
+    <source_subgroup_name>Въздух и аромат</source_subgroup_name>
+    <articleMainkind>Уреди за дома</articleMainkind>
+    <articleMainkindUid>SDA</articleMainkindUid>
+    <articlekind>Пречистватели на въздух</articlekind>
+    <articlekindUid>0006303332065</articlekindUid>
+    <available>oграничено количество</available>
+    <catalog_num>PU2840F0</catalog_num>
+    <code>PRM</code>
+    <currency>EUR</currency>
+    <description>Специална цена. Валидна само за 03.12.2026г.</description>
+    <ean_barcode>3121040087299</ean_barcode>
+    <characteristics/>
+    <id>0006307174917</id>
+    <kkprice>274.66667</kkprice>
+    <model>Rowenta PU2840F0 Pure Air City</model>
+    <name>Пречиствател на въздух</name>
+    <picture_name>0006307174917</picture_name>
+    <price>179.25</price>
+    <price_dds>215.1</price_dds>
+    <realPrice_BGL>179.25</realPrice_BGL>
+    <realPrice_BGL_dds>215.1</realPrice_BGL_dds>
+    <kkprice_BGL>274.66667</kkprice_BGL>
+    <kkprice_BGL_dds>329.600004</kkprice_BGL_dds>
+    <realPrice>179.25</realPrice>
+    <small_picture>/poly/image/0006307174917</small_picture>
+    <stokaType>1</stokaType>
+    <taxCode>84213925</taxCode>
+    <vendorName>ROWENTA</vendorName>
+    <picture_url>https://polycomp.bg/poly/image/0006307174917?scale=false</picture_url>
+    <document_url>https://polycomp.bg/poly/document/0006307174917</document_url>
   </product>
   <product>
     <source_vendor_id>0006302412452</source_vendor_id>
@@ -42088,7 +42139,9 @@
     <articlekindUid>0006302418156</articlekindUid>
     <available>на склад</available>
     <catalog_num>C4279132</catalog_num>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидна само за 03.12.2026г.</description>
     <ean_barcode>3168430347908</ean_barcode>
     <characteristics>
       <characteristic>
@@ -42117,13 +42170,13 @@
     <model>Tefal C4279132 SET 3FP CER RENEW ON HIPPO IRON</model>
     <name>Комплект тигани и тенджери</name>
     <picture_name>0006306125016</picture_name>
-    <price>89.78141</price>
-    <price_dds>107.737692</price_dds>
-    <realPrice_BGL>80.803269</realPrice_BGL>
-    <realPrice_BGL_dds>96.9639228</realPrice_BGL_dds>
+    <price>32</price>
+    <price_dds>38.4</price_dds>
+    <realPrice_BGL>32</realPrice_BGL>
+    <realPrice_BGL_dds>38.4</realPrice_BGL_dds>
     <kkprice_BGL>108.5</kkprice_BGL>
     <kkprice_BGL_dds>130.2</kkprice_BGL_dds>
-    <realPrice>80.803269</realPrice>
+    <realPrice>32</realPrice>
     <small_picture>/poly/image/0006306125016</small_picture>
     <stokaType>1</stokaType>
     <taxCode>76151080</taxCode>
@@ -43783,8 +43836,9 @@
     <articlekindUid>0006302418156</articlekindUid>
     <available>на склад</available>
     <catalog_num>G3303202</catalog_num>
-    <code>PRS</code>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидна само за 03.12.2026г.</description>
     <ean_barcode>-</ean_barcode>
     <characteristics>
       <characteristic>
@@ -43817,13 +43871,13 @@
     <model>Tefal G3303202 St24Ld B Inr6 Space+ Excellence</model>
     <name>Тиган</name>
     <picture_name>0006307263272</picture_name>
-    <price>53.66374</price>
-    <price_dds>64.396488</price_dds>
-    <realPrice_BGL>48.297366</realPrice_BGL>
-    <realPrice_BGL_dds>57.9568392</realPrice_BGL_dds>
+    <price>37.45</price>
+    <price_dds>44.94</price_dds>
+    <realPrice_BGL>37.45</realPrice_BGL>
+    <realPrice_BGL_dds>44.94</realPrice_BGL_dds>
     <kkprice_BGL>64.91667</kkprice_BGL>
     <kkprice_BGL_dds>77.900004</kkprice_BGL_dds>
-    <realPrice>48.297366</realPrice>
+    <realPrice>37.45</realPrice>
     <small_picture>/poly/image/0006307263272</small_picture>
     <stokaType>1</stokaType>
     <taxCode>76151080</taxCode>
@@ -44666,7 +44720,9 @@
     <articlekindUid>0006302418156</articlekindUid>
     <available>на склад</available>
     <catalog_num>C4271932</catalog_num>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидна само за 03.12.2026г.</description>
     <ean_barcode>3168430347779</ean_barcode>
     <characteristics>
       <characteristic>
@@ -44699,13 +44755,13 @@
     <model>Tefal C4271932 WP28 M PAVOT CER RENEW ON HIPPO</model>
     <name>Тиган</name>
     <picture_name>0006306124955</picture_name>
-    <price>35.90694</price>
-    <price_dds>43.088328</price_dds>
-    <realPrice_BGL>32.316246</realPrice_BGL>
-    <realPrice_BGL_dds>38.7794952</realPrice_BGL_dds>
+    <price>15.5</price>
+    <price_dds>18.6</price_dds>
+    <realPrice_BGL>15.5</realPrice_BGL>
+    <realPrice_BGL_dds>18.6</realPrice_BGL_dds>
     <kkprice_BGL>51.05833</kkprice_BGL>
     <kkprice_BGL_dds>61.269996</kkprice_BGL_dds>
-    <realPrice>32.316246</realPrice>
+    <realPrice>15.5</realPrice>
     <small_picture>/poly/image/0006306124955</small_picture>
     <stokaType>1</stokaType>
     <taxCode>76151080</taxCode>
@@ -44725,7 +44781,9 @@
     <articlekindUid>0006302418156</articlekindUid>
     <available>на склад</available>
     <catalog_num>C4270632</catalog_num>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидна само за 03.12.2026г.</description>
     <ean_barcode>3168430347854</ean_barcode>
     <characteristics>
       <characteristic>
@@ -44754,13 +44812,13 @@
     <model>Tefal C4270632 FP28 ML LOTUS CER RENEW ON HIPP</model>
     <name>Тиган</name>
     <picture_name>0006306124985</picture_name>
-    <price>33.82782</price>
-    <price_dds>40.593384</price_dds>
-    <realPrice_BGL>30.445038</realPrice_BGL>
-    <realPrice_BGL_dds>36.5340456</realPrice_BGL_dds>
+    <price>13</price>
+    <price_dds>15.6</price_dds>
+    <realPrice_BGL>13</realPrice_BGL>
+    <realPrice_BGL_dds>15.6</realPrice_BGL_dds>
     <kkprice_BGL>40.41667</kkprice_BGL>
     <kkprice_BGL_dds>48.500004</kkprice_BGL_dds>
-    <realPrice>30.445038</realPrice>
+    <realPrice>13</realPrice>
     <small_picture>/poly/image/0006306124985</small_picture>
     <stokaType>1</stokaType>
     <taxCode>76151080</taxCode>
@@ -44780,7 +44838,9 @@
     <articlekindUid>0006302418156</articlekindUid>
     <available>на склад</available>
     <catalog_num>C4270832</catalog_num>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидна само за 03.12.2026г.</description>
     <ean_barcode>3168430347878</ean_barcode>
     <characteristics>
       <characteristic>
@@ -44813,13 +44873,13 @@
     <model>Tefal C4270832 FP32 S UNI CER RENEW ON HIPPO I</model>
     <name>Тиган</name>
     <picture_name>0006306124988</picture_name>
-    <price>47.10328</price>
-    <price_dds>56.523936</price_dds>
-    <realPrice_BGL>42.392952</realPrice_BGL>
-    <realPrice_BGL_dds>50.8715424</realPrice_BGL_dds>
+    <price>16.2</price>
+    <price_dds>19.44</price_dds>
+    <realPrice_BGL>16.2</realPrice_BGL>
+    <realPrice_BGL_dds>19.44</realPrice_BGL_dds>
     <kkprice_BGL>50</kkprice_BGL>
     <kkprice_BGL_dds>60</kkprice_BGL_dds>
-    <realPrice>42.392952</realPrice>
+    <realPrice>16.2</realPrice>
     <small_picture>/poly/image/0006306124988</small_picture>
     <stokaType>1</stokaType>
     <taxCode>76151080</taxCode>
@@ -45009,8 +45069,9 @@
     <articlekindUid>0006302418156</articlekindUid>
     <available>на склад</available>
     <catalog_num>C3111953</catalog_num>
-    <code>PRS</code>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидна само за 03.12.2026г.</description>
     <ean_barcode>-</ean_barcode>
     <characteristics>
       <characteristic>
@@ -45043,13 +45104,13 @@
     <model>Tefal C3111953 WP28 B PAV ILC FORCE RECYCLED B</model>
     <name>Тиган</name>
     <picture_name>0006307086797</picture_name>
-    <price>35.1343</price>
-    <price_dds>42.16116</price_dds>
-    <realPrice_BGL>31.62087</realPrice_BGL>
-    <realPrice_BGL_dds>37.945044</realPrice_BGL_dds>
+    <price>25.45</price>
+    <price_dds>30.54</price_dds>
+    <realPrice_BGL>25.45</realPrice_BGL>
+    <realPrice_BGL_dds>30.54</realPrice_BGL_dds>
     <kkprice_BGL>39.83333</kkprice_BGL>
     <kkprice_BGL_dds>47.799996</kkprice_BGL_dds>
-    <realPrice>31.62087</realPrice>
+    <realPrice>25.45</realPrice>
     <small_picture>/poly/image/0006307086797</small_picture>
     <stokaType>1</stokaType>
     <taxCode>76151080</taxCode>
@@ -46912,7 +46973,9 @@
     <articlekindUid>0006302419961</articlekindUid>
     <available>на склад</available>
     <catalog_num>BL2C0130</catalog_num>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидна само за 03.12.2026г.</description>
     <ean_barcode>3016667243114</ean_barcode>
     <characteristics>
       <characteristic>
@@ -46953,17 +47016,17 @@
       </characteristic>
     </characteristics>
     <id>0006303880765</id>
-    <kkprice>34.08186</kkprice>
+    <kkprice>35.41667</kkprice>
     <model>Tefal BL2C0130, Blendeo+, 450W, 2 speeds, 4 blades, 1.25 LU plastic jar, white</model>
     <name>Блендер</name>
     <picture_name>0006303880765</picture_name>
-    <price>27.50115</price>
-    <price_dds>33.00138</price_dds>
-    <realPrice_BGL>24.751035</realPrice_BGL>
-    <realPrice_BGL_dds>29.701242</realPrice_BGL_dds>
-    <kkprice_BGL>34.08186</kkprice_BGL>
-    <kkprice_BGL_dds>40.898232</kkprice_BGL_dds>
-    <realPrice>24.751035</realPrice>
+    <price>18.13</price>
+    <price_dds>21.756</price_dds>
+    <realPrice_BGL>18.13</realPrice_BGL>
+    <realPrice_BGL_dds>21.756</realPrice_BGL_dds>
+    <kkprice_BGL>35.41667</kkprice_BGL>
+    <kkprice_BGL_dds>42.500004</kkprice_BGL_dds>
+    <realPrice>18.13</realPrice>
     <small_picture>/poly/image/0006303880765</small_picture>
     <stokaType>1</stokaType>
     <taxCode>85094000</taxCode>
@@ -47487,8 +47550,9 @@
     <articlekindUid>0006302561058</articlekindUid>
     <available>на склад</available>
     <catalog_num>BC50U3V0</catalog_num>
-    <code>PRS</code>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидна само за 03.12.2026г.</description>
     <ean_barcode>3121040092415</ean_barcode>
     <characteristics>
       <characteristic>
@@ -47533,13 +47597,13 @@
     <model>Tefal BC50U3V0 Ks Optiss Raspberry</model>
     <name>Везна</name>
     <picture_name>0006307072963</picture_name>
-    <price>19.51962</price>
-    <price_dds>23.423544</price_dds>
-    <realPrice_BGL>17.567658</realPrice_BGL>
-    <realPrice_BGL_dds>21.0811896</realPrice_BGL_dds>
+    <price>12.71</price>
+    <price_dds>15.252</price_dds>
+    <realPrice_BGL>12.71</realPrice_BGL>
+    <realPrice_BGL_dds>15.252</realPrice_BGL_dds>
     <kkprice_BGL>22</kkprice_BGL>
     <kkprice_BGL_dds>26.4</kkprice_BGL_dds>
-    <realPrice>17.567658</realPrice>
+    <realPrice>12.71</realPrice>
     <small_picture>/poly/image/0006307072963</small_picture>
     <stokaType>1</stokaType>
     <taxCode>84231010</taxCode>
@@ -47701,7 +47765,9 @@
     <articlekindUid>0006302419867</articlekindUid>
     <available>на склад</available>
     <catalog_num>KO120130</catalog_num>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидна само за 03.12.2026г.</description>
     <ean_barcode>3045386368266</ean_barcode>
     <characteristics>
       <characteristic>
@@ -47734,13 +47800,13 @@
     <model>Tefal KO120130 TRAVEL CITY2 0.5L white &amp; grey, 2 cups, travel bag, spoon</model>
     <name>Електрическа кана</name>
     <picture_name>0006303353014</picture_name>
-    <price>26.64406</price>
-    <price_dds>31.972872</price_dds>
-    <realPrice_BGL>23.979654</realPrice_BGL>
-    <realPrice_BGL_dds>28.7755848</realPrice_BGL_dds>
+    <price>22.22</price>
+    <price_dds>26.664</price_dds>
+    <realPrice_BGL>22.22</realPrice_BGL>
+    <realPrice_BGL_dds>26.664</realPrice_BGL_dds>
     <kkprice_BGL>30.3</kkprice_BGL>
     <kkprice_BGL_dds>36.36</kkprice_BGL_dds>
-    <realPrice>23.979654</realPrice>
+    <realPrice>22.22</realPrice>
     <small_picture>/poly/image/0006303353014</small_picture>
     <stokaType>1</stokaType>
     <taxCode>85167970</taxCode>
@@ -48595,7 +48661,9 @@
     <articlekindUid>0006302561099</articlekindUid>
     <available>на склад</available>
     <catalog_num>GT110838</catalog_num>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидна само за 03.12.2026г.</description>
     <ean_barcode>3045380010345</ean_barcode>
     <characteristics>
       <characteristic>
@@ -48616,17 +48684,17 @@
       </characteristic>
     </characteristics>
     <id>0006302412746</id>
-    <kkprice>25.5</kkprice>
+    <kkprice>26.41667</kkprice>
     <model>Tefal GT110838, Mini-Choppers, Coffee grinder, Black</model>
     <name>Кафемелачка</name>
     <picture_name>0006302412746</picture_name>
-    <price>17.41084</price>
-    <price_dds>20.893008</price_dds>
-    <realPrice_BGL>15.669756</realPrice_BGL>
-    <realPrice_BGL_dds>18.8037072</realPrice_BGL_dds>
-    <kkprice_BGL>25.5</kkprice_BGL>
-    <kkprice_BGL_dds>30.6</kkprice_BGL_dds>
-    <realPrice>15.669756</realPrice>
+    <price>14.52</price>
+    <price_dds>17.424</price_dds>
+    <realPrice_BGL>14.52</realPrice_BGL>
+    <realPrice_BGL_dds>17.424</realPrice_BGL_dds>
+    <kkprice_BGL>26.41667</kkprice_BGL>
+    <kkprice_BGL_dds>31.700004</kkprice_BGL_dds>
+    <realPrice>14.52</realPrice>
     <small_picture>/poly/image/0006302412746</small_picture>
     <stokaType>1</stokaType>
     <taxCode>85094000</taxCode>
@@ -53566,9 +53634,11 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Уреди за гладене с пара</articlekind>
     <articlekindUid>0006302573679</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>DT1034E1</catalog_num>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидна само за 03.12.2026г.</description>
     <ean_barcode>3121040089828</ean_barcode>
     <characteristics>
       <characteristic>
@@ -53637,17 +53707,17 @@
       </characteristic>
     </characteristics>
     <id>0006306158972</id>
-    <kkprice>34.05833</kkprice>
+    <kkprice>35.41667</kkprice>
     <model>Tefal DT1034E1 GARMENT STEAMER ORIGIN TRAVEL</model>
     <name>Уред за гладене с пара</name>
     <picture_name>0006306158972</picture_name>
-    <price>33.65112</price>
-    <price_dds>40.381344</price_dds>
-    <realPrice_BGL>30.286008</realPrice_BGL>
-    <realPrice_BGL_dds>36.3432096</realPrice_BGL_dds>
-    <kkprice_BGL>34.05833</kkprice_BGL>
-    <kkprice_BGL_dds>40.869996</kkprice_BGL_dds>
-    <realPrice>30.286008</realPrice>
+    <price>26.79</price>
+    <price_dds>32.148</price_dds>
+    <realPrice_BGL>26.79</realPrice_BGL>
+    <realPrice_BGL_dds>32.148</realPrice_BGL_dds>
+    <kkprice_BGL>35.41667</kkprice_BGL>
+    <kkprice_BGL_dds>42.500004</kkprice_BGL_dds>
+    <realPrice>26.79</realPrice>
     <small_picture>/poly/image/0006306158972</small_picture>
     <stokaType>1</stokaType>
     <taxCode>85164000</taxCode>
@@ -56341,7 +56411,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Ютии</articlekind>
     <articlekindUid>0006302419835</articlekindUid>
-    <available>на склад</available>
+    <available>с поръчка</available>
     <catalog_num>FV6820E0</catalog_num>
     <code>PRS</code>
     <currency>EUR</currency>
@@ -56437,7 +56507,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Ютии</articlekind>
     <articlekindUid>0006302419835</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>FV8066E0</catalog_num>
     <code>PRS</code>
     <currency>EUR</currency>
@@ -56943,10 +57013,11 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Барбекюта - електрически</articlekind>
     <articlekindUid>0006302560974</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>GC520DE0</catalog_num>
-    <code>PRS</code>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидна само за 03.12.2026г.</description>
     <ean_barcode>3045380028340</ean_barcode>
     <characteristics>
       <characteristic>
@@ -56983,13 +57054,13 @@
     <model>Tefal GC520DE0 Supergrill 3In1 Xl Inox Eu</model>
     <name>Барбекю</name>
     <picture_name>0006307101570</picture_name>
-    <price>120.67003</price>
-    <price_dds>144.804036</price_dds>
-    <realPrice_BGL>108.603027</realPrice_BGL>
-    <realPrice_BGL_dds>130.3236324</realPrice_BGL_dds>
+    <price>86.99</price>
+    <price_dds>104.388</price_dds>
+    <realPrice_BGL>86.99</realPrice_BGL>
+    <realPrice_BGL_dds>104.388</realPrice_BGL_dds>
     <kkprice_BGL>132.91667</kkprice_BGL>
     <kkprice_BGL_dds>159.500004</kkprice_BGL_dds>
-    <realPrice>108.603027</realPrice>
+    <realPrice>86.99</realPrice>
     <small_picture>/poly/image/0006307101570</small_picture>
     <stokaType>1</stokaType>
     <taxCode>85166070</taxCode>
@@ -57503,7 +57574,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Барбекюта - електрически</articlekind>
     <articlekindUid>0006302560974</articlekindUid>
-    <available>с поръчка</available>
+    <available>oграничено количество</available>
     <catalog_num>GC750D30</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3168430296053</ean_barcode>
@@ -58581,8 +58652,9 @@
     <articlekindUid>0006302497169</articlekindUid>
     <available>oграничено количество</available>
     <catalog_num>CY9441F2</catalog_num>
-    <code>PRS</code>
+    <code>PRM</code>
     <currency>EUR</currency>
+    <description>Специална цена. Валидна само за 03.12.2026г.</description>
     <ean_barcode>3045387297015</ean_barcode>
     <characteristics>
       <characteristic>
@@ -58647,13 +58719,13 @@
     <model>Tefal CY9441F2 Cook4me Connect Touch PRO, white (only RO/BG), integrated scale, wifi connection, 250 recipes embeded, 1600W, 15 cooking modes</model>
     <name>Мултикукър</name>
     <picture_name>0006307254335</picture_name>
-    <price>430.53677</price>
-    <price_dds>516.644124</price_dds>
-    <realPrice_BGL>387.483093</realPrice_BGL>
-    <realPrice_BGL_dds>464.9797116</realPrice_BGL_dds>
+    <price>292</price>
+    <price_dds>350.4</price_dds>
+    <realPrice_BGL>292</realPrice_BGL>
+    <realPrice_BGL_dds>350.4</realPrice_BGL_dds>
     <kkprice_BGL>486.66667</kkprice_BGL>
     <kkprice_BGL_dds>584.000004</kkprice_BGL_dds>
-    <realPrice>387.483093</realPrice>
+    <realPrice>292</realPrice>
     <small_picture>/poly/image/0006307254335</small_picture>
     <stokaType>1</stokaType>
     <taxCode>85167970</taxCode>
