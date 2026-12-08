@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<products generated_at="2026-12-07T10:51:18Z" count="755" duplicates_skipped="0">
+<products generated_at="2026-12-08T12:41:32Z" count="753" duplicates_skipped="0">
   <product>
     <source_vendor_id>0006303338471</source_vendor_id>
     <source_group_id>0006303337959</source_group_id>
@@ -293,6 +293,77 @@
     <articlekind>Електронни кантари</articlekind>
     <articlekindUid>0006302560952</articlekindUid>
     <available>на склад</available>
+    <catalog_num>74909_BEU</catalog_num>
+    <currency>EUR</currency>
+    <ean_barcode>4211125749095</ean_barcode>
+    <characteristics>
+      <characteristic>
+        <description>Diagnostic</description>
+        <name>Вид</name>
+      </characteristic>
+      <characteristic>
+        <description>180.0 kg</description>
+        <name>Капацитет, kg</name>
+      </characteristic>
+      <characteristic>
+        <description>100 g</description>
+        <name>Точност, g</name>
+      </characteristic>
+      <characteristic>
+        <description>Blue illuminated LCD display</description>
+        <name>LCD дисплей</name>
+      </characteristic>
+      <characteristic>
+        <description>Quick Start, Automatic switch-off, overload indicator</description>
+        <name>Автоматично включване/изключване</name>
+      </characteristic>
+      <characteristic>
+        <description>Weight, body fat, body water, muscle percentage, bone mass and BMR calorie display</description>
+        <name>Други функции</name>
+      </characteristic>
+      <characteristic>
+        <description>Glass</description>
+        <name>Материал</name>
+      </characteristic>
+      <characteristic>
+        <description>Black</description>
+        <name>Цвят</name>
+      </characteristic>
+      <characteristic>
+        <description>Digit size: 34 mm; 5 activity levels; User memory spaces: 10; 2 x 3 V CR2032 batteries</description>
+        <name>Други</name>
+      </characteristic>
+    </characteristics>
+    <id>0006303934415</id>
+    <kkprice>24.99167</kkprice>
+    <model>Beurer BF 180 diagnostic bathroom scale; Blue illuminated LCD display; Digit size: 34 mm; Weight, body fat, body water, muscle percentage, bone mass and BMR calorie display, With BMI calculation; 180 kg</model>
+    <name>Везна</name>
+    <picture_name>0006303934415</picture_name>
+    <price>20.22</price>
+    <price_dds>24.264</price_dds>
+    <realPrice_BGL>18.198</realPrice_BGL>
+    <realPrice_BGL_dds>21.8376</realPrice_BGL_dds>
+    <kkprice_BGL>24.99167</kkprice_BGL>
+    <kkprice_BGL_dds>29.990004</kkprice_BGL_dds>
+    <realPrice>18.198</realPrice>
+    <small_picture>/poly/image/0006303934415</small_picture>
+    <stokaType>1</stokaType>
+    <taxCode>84231090</taxCode>
+    <vendorName>BEURER</vendorName>
+    <picture_url>https://polycomp.bg/poly/image/0006303934415?scale=false</picture_url>
+    <document_url>https://polycomp.bg/poly/document/0006303934415</document_url>
+  </product>
+  <product>
+    <source_vendor_id>0006303338471</source_vendor_id>
+    <source_group_id>0006303337959</source_group_id>
+    <source_group_name>BEURER уреди за здраве и красота</source_group_name>
+    <source_subgroup_id>0006303337965</source_subgroup_id>
+    <source_subgroup_name>Уреди за дома</source_subgroup_name>
+    <articleMainkind>Уреди за здраве и красота</articleMainkind>
+    <articleMainkindUid>H_B</articleMainkindUid>
+    <articlekind>Електронни кантари</articlekind>
+    <articlekindUid>0006302560952</articlekindUid>
+    <available>на склад</available>
     <catalog_num>10054_BEU</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>4211125100544</ean_barcode>
@@ -352,77 +423,6 @@
     <vendorName>BEURER</vendorName>
     <picture_url>https://polycomp.bg/poly/image/0006306101456?scale=false</picture_url>
     <document_url>https://polycomp.bg/poly/document/0006306101456</document_url>
-  </product>
-  <product>
-    <source_vendor_id>0006303338471</source_vendor_id>
-    <source_group_id>0006303337959</source_group_id>
-    <source_group_name>BEURER уреди за здраве и красота</source_group_name>
-    <source_subgroup_id>0006303337965</source_subgroup_id>
-    <source_subgroup_name>Уреди за дома</source_subgroup_name>
-    <articleMainkind>Уреди за здраве и красота</articleMainkind>
-    <articleMainkindUid>H_B</articleMainkindUid>
-    <articlekind>Електронни кантари</articlekind>
-    <articlekindUid>0006302560952</articlekindUid>
-    <available>на склад</available>
-    <catalog_num>74909_BEU</catalog_num>
-    <currency>EUR</currency>
-    <ean_barcode>4211125749095</ean_barcode>
-    <characteristics>
-      <characteristic>
-        <description>Diagnostic</description>
-        <name>Вид</name>
-      </characteristic>
-      <characteristic>
-        <description>180.0 kg</description>
-        <name>Капацитет, kg</name>
-      </characteristic>
-      <characteristic>
-        <description>100 g</description>
-        <name>Точност, g</name>
-      </characteristic>
-      <characteristic>
-        <description>Blue illuminated LCD display</description>
-        <name>LCD дисплей</name>
-      </characteristic>
-      <characteristic>
-        <description>Quick Start, Automatic switch-off, overload indicator</description>
-        <name>Автоматично включване/изключване</name>
-      </characteristic>
-      <characteristic>
-        <description>Weight, body fat, body water, muscle percentage, bone mass and BMR calorie display</description>
-        <name>Други функции</name>
-      </characteristic>
-      <characteristic>
-        <description>Glass</description>
-        <name>Материал</name>
-      </characteristic>
-      <characteristic>
-        <description>Black</description>
-        <name>Цвят</name>
-      </characteristic>
-      <characteristic>
-        <description>Digit size: 34 mm; 5 activity levels; User memory spaces: 10; 2 x 3 V CR2032 batteries</description>
-        <name>Други</name>
-      </characteristic>
-    </characteristics>
-    <id>0006303934415</id>
-    <kkprice>25.40833</kkprice>
-    <model>Beurer BF 180 diagnostic bathroom scale; Blue illuminated LCD display; Digit size: 34 mm; Weight, body fat, body water, muscle percentage, bone mass and BMR calorie display, With BMI calculation; 180 kg</model>
-    <name>Везна</name>
-    <picture_name>0006303934415</picture_name>
-    <price>20.22</price>
-    <price_dds>24.264</price_dds>
-    <realPrice_BGL>18.198</realPrice_BGL>
-    <realPrice_BGL_dds>21.8376</realPrice_BGL_dds>
-    <kkprice_BGL>25.40833</kkprice_BGL>
-    <kkprice_BGL_dds>30.489996</kkprice_BGL_dds>
-    <realPrice>18.198</realPrice>
-    <small_picture>/poly/image/0006303934415</small_picture>
-    <stokaType>1</stokaType>
-    <taxCode>84231090</taxCode>
-    <vendorName>BEURER</vendorName>
-    <picture_url>https://polycomp.bg/poly/image/0006303934415?scale=false</picture_url>
-    <document_url>https://polycomp.bg/poly/document/0006303934415</document_url>
   </product>
   <product>
     <source_vendor_id>0006303338471</source_vendor_id>
@@ -1047,17 +1047,17 @@
       </characteristic>
     </characteristics>
     <id>0006303500520</id>
-    <kkprice>19.575</kkprice>
+    <kkprice>18.74167</kkprice>
     <model>Beurer GS 10 Glass bathroom scale Gray; Automatic switch-off, overload indicator; 180 kg / 100 g</model>
     <name>Везна</name>
     <picture_name>0006303500520</picture_name>
-    <price>15.56</price>
-    <price_dds>18.672</price_dds>
-    <realPrice_BGL>14.004</realPrice_BGL>
-    <realPrice_BGL_dds>16.8048</realPrice_BGL_dds>
-    <kkprice_BGL>19.575</kkprice_BGL>
-    <kkprice_BGL_dds>23.49</kkprice_BGL_dds>
-    <realPrice>14.004</realPrice>
+    <price>14.83771</price>
+    <price_dds>17.805252</price_dds>
+    <realPrice_BGL>13.353939</realPrice_BGL>
+    <realPrice_BGL_dds>16.0247268</realPrice_BGL_dds>
+    <kkprice_BGL>18.74167</kkprice_BGL>
+    <kkprice_BGL_dds>22.490004</kkprice_BGL_dds>
+    <realPrice>13.353939</realPrice>
     <small_picture>/poly/image/0006303500520</small_picture>
     <stokaType>1</stokaType>
     <taxCode>84231090</taxCode>
@@ -1644,7 +1644,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Кухненски везни</articlekind>
     <articlekindUid>0006302561058</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>70415_BEU</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>4211125704155</ean_barcode>
@@ -2034,17 +2034,17 @@
       </characteristic>
     </characteristics>
     <id>0006303339105</id>
-    <kkprice>35.825</kkprice>
+    <kkprice>33.325</kkprice>
     <model>Beurer PS 240 personal bathroom scale; rubber-coated standing surface; 180 kg / 50 g</model>
     <name>Везна</name>
     <picture_name>0006303339105</picture_name>
-    <price>28.37</price>
-    <price_dds>34.044</price_dds>
-    <realPrice_BGL>25.533</realPrice_BGL>
-    <realPrice_BGL_dds>30.6396</realPrice_BGL_dds>
-    <kkprice_BGL>35.825</kkprice_BGL>
-    <kkprice_BGL_dds>42.99</kkprice_BGL_dds>
-    <realPrice>25.533</realPrice>
+    <price>27.058</price>
+    <price_dds>32.4696</price_dds>
+    <realPrice_BGL>24.3522</realPrice_BGL>
+    <realPrice_BGL_dds>29.22264</realPrice_BGL_dds>
+    <kkprice_BGL>33.325</kkprice_BGL>
+    <kkprice_BGL_dds>39.99</kkprice_BGL_dds>
+    <realPrice>24.3522</realPrice>
     <small_picture>/poly/image/0006303339105</small_picture>
     <stokaType>1</stokaType>
     <taxCode>84231090</taxCode>
@@ -2316,7 +2316,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Масажори</articlekind>
     <articlekindUid>0006303338359</articlekindUid>
-    <available>oграничено количество</available>
+    <available>очаква се</available>
     <catalog_num>10501_BEU</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>4211125105013</ean_barcode>
@@ -2884,77 +2884,6 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Масажори</articlekind>
     <articlekindUid>0006303338359</articlekindUid>
-    <available>с поръчка</available>
-    <catalog_num>64303_BEU</catalog_num>
-    <currency>EUR</currency>
-    <ean_barcode>4211125643034</ean_barcode>
-    <characteristics>
-      <characteristic>
-        <description>Shiatsu massage</description>
-        <name>Тип</name>
-      </characteristic>
-      <characteristic>
-        <description>On the whole body (shoulders, neck, back or legs)</description>
-        <name>Употреба</name>
-      </characteristic>
-      <characteristic>
-        <description>1</description>
-        <name>Регулируем интензитет</name>
-      </characteristic>
-      <characteristic>
-        <description>-</description>
-        <name>Електроди</name>
-      </characteristic>
-      <characteristic>
-        <description>-</description>
-        <name>Таймер</name>
-      </characteristic>
-      <characteristic>
-        <description>-</description>
-        <name>Дисплей</name>
-      </characteristic>
-      <characteristic>
-        <description>yes, Automatic switch-off</description>
-        <name>Автоматично изключване</name>
-      </characteristic>
-      <characteristic>
-        <description>Red/Gray</description>
-        <name>Цвят</name>
-      </characteristic>
-      <characteristic>
-        <description>Light and heat function; 4 Shiatsu massage heads, rotating in pairs; Clockwise/anti-clockwise rotation; Simple and secure attachment using clip buckles</description>
-        <name>Други</name>
-      </characteristic>
-    </characteristics>
-    <id>0006303462777</id>
-    <kkprice>64.15833</kkprice>
-    <model>Beurer MG 149 Shiatsu Massage Cushion; for shoulders, neck, back and legs, removable cover machine washable 30 °, 4 massage heads rotating in pairs, light and heat</model>
-    <name>Масажор</name>
-    <picture_name>0006303462777</picture_name>
-    <price>51.10718</price>
-    <price_dds>61.328616</price_dds>
-    <realPrice_BGL>45.996462</realPrice_BGL>
-    <realPrice_BGL_dds>55.1957544</realPrice_BGL_dds>
-    <kkprice_BGL>64.15833</kkprice_BGL>
-    <kkprice_BGL_dds>76.989996</kkprice_BGL_dds>
-    <realPrice>45.996462</realPrice>
-    <small_picture>/poly/image/0006303462777</small_picture>
-    <stokaType>1</stokaType>
-    <taxCode>90191090</taxCode>
-    <vendorName>BEURER</vendorName>
-    <picture_url>https://polycomp.bg/poly/image/0006303462777?scale=false</picture_url>
-    <document_url>https://polycomp.bg/poly/document/0006303462777</document_url>
-  </product>
-  <product>
-    <source_vendor_id>0006303338471</source_vendor_id>
-    <source_group_id>0006303337959</source_group_id>
-    <source_group_name>BEURER уреди за здраве и красота</source_group_name>
-    <source_subgroup_id>0006303337965</source_subgroup_id>
-    <source_subgroup_name>Уреди за дома</source_subgroup_name>
-    <articleMainkind>Уреди за здраве и красота</articleMainkind>
-    <articleMainkindUid>H_B</articleMainkindUid>
-    <articlekind>Масажори</articlekind>
-    <articlekindUid>0006303338359</articlekindUid>
     <available>очаква се</available>
     <catalog_num>64413_BEU</catalog_num>
     <currency>EUR</currency>
@@ -3160,7 +3089,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Масажори</articlekind>
     <articlekindUid>0006303338359</articlekindUid>
-    <available>oграничено количество</available>
+    <available>очаква се</available>
     <catalog_num>10420_BEU</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>4211125104207</ean_barcode>
@@ -3444,7 +3373,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Масажори</articlekind>
     <articlekindUid>0006303338359</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>64349_BEU</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>4211125643492</ean_barcode>
@@ -3657,7 +3586,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Масажори</articlekind>
     <articlekindUid>0006303338359</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>64502_BEU</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>4211125645021</ean_barcode>
@@ -3941,7 +3870,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Масажори</articlekind>
     <articlekindUid>0006303338359</articlekindUid>
-    <available>oграничено количество</available>
+    <available>очаква се</available>
     <catalog_num>64506_BEU</catalog_num>
     <code>PRM</code>
     <currency>EUR</currency>
@@ -5556,73 +5485,6 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Термоподложки</articlekind>
     <articlekindUid>0006303338355</articlekindUid>
-    <available>с поръчка</available>
-    <catalog_num>20056_BEU</catalog_num>
-    <currency>EUR</currency>
-    <ean_barcode>4211125200565</ean_barcode>
-    <characteristics>
-      <characteristic>
-        <description>Heat pad for Shoulder &amp;amp; Neck</description>
-        <name>Тип</name>
-      </characteristic>
-      <characteristic>
-        <description>3 temperature settings</description>
-        <name>Настройки на температура</name>
-      </characteristic>
-      <characteristic>
-        <description>yes, Fast heating</description>
-        <name>Функция бързо загряване</name>
-      </characteristic>
-      <characteristic>
-        <description>-</description>
-        <name>Функция масаж</name>
-      </characteristic>
-      <characteristic>
-        <description>Safety switch-off after 90 minutes</description>
-        <name>Автоматично изключване</name>
-      </characteristic>
-      <characteristic>
-        <description>Soft, cosy material, Breathable, snuggly and skin-friendly</description>
-        <name>Материал</name>
-      </characteristic>
-      <characteristic>
-        <description>Grey</description>
-        <name>Цвят</name>
-      </characteristic>
-      <characteristic>
-        <description>Cover: machine-washable at 30°C, Illuminated temperature settings, Comfortable to wear – with magnetic fastening, Individually adjustable using press studs, LED button control</description>
-        <name>Други</name>
-      </characteristic>
-    </characteristics>
-    <id>0006307186244</id>
-    <kkprice>59.99167</kkprice>
-    <model>Beurer HK 66 Cosy Grey Shoulder &amp; Neck Heat Pad; 3 temperature settings; auto switch-off after 90 min; washable on 30°; removable switch; fleece fibre;56(L)x52(W) cm</model>
-    <name>Термоподложка</name>
-    <picture_name>0006307186244</picture_name>
-    <price>47.84725</price>
-    <price_dds>57.4167</price_dds>
-    <realPrice_BGL>43.062525</realPrice_BGL>
-    <realPrice_BGL_dds>51.67503</realPrice_BGL_dds>
-    <kkprice_BGL>59.99167</kkprice_BGL>
-    <kkprice_BGL_dds>71.990004</kkprice_BGL_dds>
-    <realPrice>43.062525</realPrice>
-    <small_picture>/poly/image/0006307186244</small_picture>
-    <stokaType>1</stokaType>
-    <taxCode>94049090</taxCode>
-    <vendorName>BEURER</vendorName>
-    <picture_url>https://polycomp.bg/poly/image/0006307186244?scale=false</picture_url>
-    <document_url>https://polycomp.bg/poly/document/0006307186244</document_url>
-  </product>
-  <product>
-    <source_vendor_id>0006303338471</source_vendor_id>
-    <source_group_id>0006303337959</source_group_id>
-    <source_group_name>BEURER уреди за здраве и красота</source_group_name>
-    <source_subgroup_id>0006303337965</source_subgroup_id>
-    <source_subgroup_name>Уреди за дома</source_subgroup_name>
-    <articleMainkind>Уреди за здраве и красота</articleMainkind>
-    <articleMainkindUid>H_B</articleMainkindUid>
-    <articlekind>Термоподложки</articlekind>
-    <articlekindUid>0006303338355</articlekindUid>
     <available>на склад</available>
     <catalog_num>20046_BEU</catalog_num>
     <code>PRM</code>
@@ -6236,7 +6098,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Термоподложки</articlekind>
     <articlekindUid>0006303338355</articlekindUid>
-    <available>oграничено количество</available>
+    <available>очаква се</available>
     <catalog_num>40069_BEU</catalog_num>
     <code>PRM</code>
     <currency>EUR</currency>
@@ -7186,7 +7048,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Термоподложки</articlekind>
     <articlekindUid>0006303338355</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>10545_BEU</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>4211125105457</ean_barcode>
@@ -7798,7 +7660,7 @@
     </characteristics>
     <id>0006307140638</id>
     <kkprice>5.40833</kkprice>
-    <model>Beurer FT 16/1 clinical thermometer, Contact-measurement technology, Display in °C, Result after just 10 sec, Protective cap; Waterproof, white</model>
+    <model>Beurer FT 16/1 clinical thermometer, Contact-measurement technology, Display in °C, Extra Fast &amp; Exrta flexible, Result after just 10 sec, Protective cap; Waterproof, white</model>
     <name>Термометър</name>
     <picture_name>0006307140638</picture_name>
     <price>4.23</price>
@@ -7882,7 +7744,7 @@
     </characteristics>
     <id>0006303339311</id>
     <kkprice>33.325</kkprice>
-    <model>Beurer FT 65 multi functional thermometer, 6-in-1 function: ear, forehead and surface temperature, temperature alarm, date and time, 10 memory spaces, medical device</model>
+    <model>Beurer FT 65 multi functional thermometer, 6-in-1 function: ear, forehead and surface temperature, temperature alarm, date and time, 10 memory spaces</model>
     <name>Термометър</name>
     <picture_name>0006303339311</picture_name>
     <price>26.34</price>
@@ -7965,7 +7827,7 @@
     </characteristics>
     <id>0006307344833</id>
     <kkprice>33.325</kkprice>
-    <model>Beurer FT 93 TouchFree Forehead thermometer; Infrared measurement; Silent mode; 3-colour temperature indicator; For measuring forehead, surface and room temperatures; MDR</model>
+    <model>Beurer FT 93 TouchFree deep black, Infrared, Silent mode, Storage  30 measurements; 3-colour temperature indicator; For forehead, surface and room temperatures; MDR</model>
     <name>Термометър</name>
     <picture_name>0006307344833</picture_name>
     <price>24.9952</price>
@@ -9356,7 +9218,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Електрически четки за зъби</articlekind>
     <articlekindUid>0006306101776</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>10516_BEU</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>4211125105167</ean_barcode>
@@ -10766,73 +10628,6 @@
     <source_subgroup_name>Уреди за красота</source_subgroup_name>
     <articleMainkind>Уреди за здраве и красота</articleMainkind>
     <articleMainkindUid>H_B</articleMainkindUid>
-    <articlekind>LED/UV лампи</articlekind>
-    <articlekindUid>0006303338369</articlekindUid>
-    <available>с поръчка</available>
-    <catalog_num>57101_BEU</catalog_num>
-    <currency>EUR</currency>
-    <ean_barcode>4211125571016</ean_barcode>
-    <characteristics>
-      <characteristic>
-        <description>LED/UV</description>
-        <name>Вид</name>
-      </characteristic>
-      <characteristic>
-        <description>18 LEDs</description>
-        <name>Брой лампи</name>
-      </characteristic>
-      <characteristic>
-        <description>24 W</description>
-        <name>Мощност, W</name>
-      </characteristic>
-      <characteristic>
-        <description>30, 60 and 120 sec</description>
-        <name>Таймер</name>
-      </characteristic>
-      <characteristic>
-        <description>-</description>
-        <name>Вентилатор</name>
-      </characteristic>
-      <characteristic>
-        <description>Mains operation</description>
-        <name>Захранване, тип</name>
-      </characteristic>
-      <characteristic>
-        <description>White/Silver</description>
-        <name>Цвят</name>
-      </characteristic>
-      <characteristic>
-        <description>Operating display; Resistant and easy-care surface</description>
-        <name>Други</name>
-      </characteristic>
-    </characteristics>
-    <id>0006303339351</id>
-    <kkprice>60.825</kkprice>
-    <model>Beurer MP 48 LED/UV nail dryer, Timer, 18 LEDs, fingernails and toenails</model>
-    <name>LED / UV лампа</name>
-    <picture_name>0006303339351</picture_name>
-    <price>48.87874</price>
-    <price_dds>58.654488</price_dds>
-    <realPrice_BGL>43.990866</realPrice_BGL>
-    <realPrice_BGL_dds>52.7890392</realPrice_BGL_dds>
-    <kkprice_BGL>60.825</kkprice_BGL>
-    <kkprice_BGL_dds>72.99</kkprice_BGL_dds>
-    <realPrice>43.990866</realPrice>
-    <small_picture>/poly/image/0006303339351</small_picture>
-    <stokaType>1</stokaType>
-    <taxCode>85163200</taxCode>
-    <vendorName>BEURER</vendorName>
-    <picture_url>https://polycomp.bg/poly/image/0006303339351?scale=false</picture_url>
-    <document_url>https://polycomp.bg/poly/document/0006303339351</document_url>
-  </product>
-  <product>
-    <source_vendor_id>0006303338471</source_vendor_id>
-    <source_group_id>0006303337959</source_group_id>
-    <source_group_name>BEURER уреди за здраве и красота</source_group_name>
-    <source_subgroup_id>0006303337969</source_subgroup_id>
-    <source_subgroup_name>Уреди за красота</source_subgroup_name>
-    <articleMainkind>Уреди за здраве и красота</articleMainkind>
-    <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Масажори</articlekind>
     <articlekindUid>0006303338359</articlekindUid>
     <available>на склад</available>
@@ -11229,7 +11024,6 @@
     <articlekindUid>0006302420567</articlekindUid>
     <available>с поръчка</available>
     <catalog_num>59400_BEU</catalog_num>
-    <code>PRS</code>
     <currency>EUR</currency>
     <ean_barcode>4211125594008</ean_barcode>
     <characteristics>
@@ -11275,13 +11069,13 @@
     <model>Beurer HS 50 Ocean Hair straightener, LED display, Ceramic keratin coating, Variable temperature control (120-220 °), Spring-mounted hot plates, Button lock, Operation status display, Automatic switch-off after 30 minutes, Transport lock</model>
     <name>Преса</name>
     <picture_name>0006303902372</picture_name>
-    <price>29.34</price>
-    <price_dds>35.208</price_dds>
-    <realPrice_BGL>26.406</realPrice_BGL>
-    <realPrice_BGL_dds>31.6872</realPrice_BGL_dds>
+    <price>29.33867</price>
+    <price_dds>35.206404</price_dds>
+    <realPrice_BGL>26.404803</realPrice_BGL>
+    <realPrice_BGL_dds>31.6857636</realPrice_BGL_dds>
     <kkprice_BGL>36.65833</kkprice_BGL>
     <kkprice_BGL_dds>43.989996</kkprice_BGL_dds>
-    <realPrice>26.406</realPrice>
+    <realPrice>26.404803</realPrice>
     <small_picture>/poly/image/0006303902372</small_picture>
     <stokaType>1</stokaType>
     <taxCode>85163200</taxCode>
@@ -12602,81 +12396,6 @@
     <source_subgroup_name>Уреди за красота</source_subgroup_name>
     <articleMainkind>Уреди за здраве и красота</articleMainkind>
     <articleMainkindUid>H_B</articleMainkindUid>
-    <articlekind>Епилатори</articlekind>
-    <articlekindUid>0006302420553</articlekindUid>
-    <available>с поръчка</available>
-    <catalog_num>57500_BEU</catalog_num>
-    <currency>EUR</currency>
-    <ean_barcode>4211125575007</ean_barcode>
-    <characteristics>
-      <characteristic>
-        <description>IPL (intense pulsed light) - Up to 600 000 light pulses</description>
-        <name>Тип</name>
-      </characteristic>
-      <characteristic>
-        <description>3 energy levels</description>
-        <name>Скорости</name>
-      </characteristic>
-      <characteristic>
-        <description>-</description>
-        <name>Осветление</name>
-      </characteristic>
-      <characteristic>
-        <description>-</description>
-        <name>Бръснеща глава</name>
-      </characteristic>
-      <characteristic>
-        <description>-</description>
-        <name>Приставка за деликатни зони</name>
-      </characteristic>
-      <characteristic>
-        <description>-</description>
-        <name>Работа на батерия</name>
-      </characteristic>
-      <characteristic>
-        <description>-</description>
-        <name>Работа под течаща вода</name>
-      </characteristic>
-      <characteristic>
-        <description>-</description>
-        <name>Дължина на кабела, m</name>
-      </characteristic>
-      <characteristic>
-        <description>Black</description>
-        <name>Цвят</name>
-      </characteristic>
-      <characteristic>
-        <description>Integrated UV filter; Around just 20 minutes to treat the entire body; Light area 3,1cm2 </description>
-        <name>Други</name>
-      </characteristic>
-    </characteristics>
-    <id>0006303615413</id>
-    <kkprice>149.16667</kkprice>
-    <model>Beurer IPL 5800 PureSkin Pro Hair-remover, Auto flash, 3.1 cm2, 600 000 pulses, safe skin sensor, UV filter, 3 energy levels, black</model>
-    <name>Фотоепилатор</name>
-    <picture_name>0006303615413</picture_name>
-    <price>119.19738</price>
-    <price_dds>143.036856</price_dds>
-    <realPrice_BGL>107.277642</realPrice_BGL>
-    <realPrice_BGL_dds>128.7331704</realPrice_BGL_dds>
-    <kkprice_BGL>149.16667</kkprice_BGL>
-    <kkprice_BGL_dds>179.000004</kkprice_BGL_dds>
-    <realPrice>107.277642</realPrice>
-    <small_picture>/poly/image/0006303615413</small_picture>
-    <stokaType>1</stokaType>
-    <taxCode>85437090</taxCode>
-    <vendorName>BEURER</vendorName>
-    <picture_url>https://polycomp.bg/poly/image/0006303615413?scale=false</picture_url>
-    <document_url>https://polycomp.bg/poly/document/0006303615413</document_url>
-  </product>
-  <product>
-    <source_vendor_id>0006303338471</source_vendor_id>
-    <source_group_id>0006303337959</source_group_id>
-    <source_group_name>BEURER уреди за здраве и красота</source_group_name>
-    <source_subgroup_id>0006303337969</source_subgroup_id>
-    <source_subgroup_name>Уреди за красота</source_subgroup_name>
-    <articleMainkind>Уреди за здраве и красота</articleMainkind>
-    <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Уреди за лице и тяло</articlekind>
     <articlekindUid>0006303338370</articlekindUid>
     <available>oграничено количество</available>
@@ -13901,6 +13620,7 @@
     <catalog_num>EA918GE0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3016661180309</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>Automat</description>
@@ -15076,6 +14796,7 @@
     <catalog_num>XP499EE0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3016661180293</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>Espresso</description>
@@ -15394,6 +15115,7 @@
     <catalog_num>XP350AE0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>-</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>Espresso</description>
@@ -15713,7 +15435,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Кафемашини</articlekind>
     <articlekindUid>0006302209440</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>KP440E10</catalog_num>
     <code>PRS</code>
     <currency>EUR</currency>
@@ -15932,6 +15654,7 @@
     <catalog_num>KP340810</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3700342444988</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>Capsules</description>
@@ -17315,6 +17038,7 @@
     <catalog_num>KP340510</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>-</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>Capsules</description>
@@ -17422,6 +17146,7 @@
     <catalog_num>GVX242</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3045388132308</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>100 W</description>
@@ -18189,6 +17914,7 @@
     <catalog_num>CF9840F0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040091685</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>1200 W</description>
@@ -18960,7 +18686,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Електрически четки за коса</articlekind>
     <articlekindUid>0006302441140</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>UB9820E0</catalog_num>
     <code>PRS</code>
     <currency>EUR</currency>
@@ -19044,7 +18770,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Електрически четки за коса</articlekind>
     <articlekindUid>0006302441140</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>UB9540F0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040092514</ean_barcode>
@@ -19364,7 +19090,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Епилатори</articlekind>
     <articlekindUid>0006302420553</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>EP4920F0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040076217</ean_barcode>
@@ -19992,6 +19718,7 @@
     <catalog_num>CF324LF0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040085202</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>120° C- 200° C</description>
@@ -20626,6 +20353,7 @@
     <catalog_num>TN1603F0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040067550</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>-</description>
@@ -20875,6 +20603,7 @@
     <catalog_num>SF1810F0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040081846</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>200° C</description>
@@ -21211,7 +20940,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Преси за коса</articlekind>
     <articlekindUid>0006302420567</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>SF321LF0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040084922</ean_barcode>
@@ -21555,7 +21284,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Преси за коса</articlekind>
     <articlekindUid>0006302420567</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>SF3320F0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040091401</ean_barcode>
@@ -22272,6 +22001,7 @@
     <catalog_num>CV888LF0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040085332</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>2200 W</description>
@@ -23233,6 +22963,7 @@
     <catalog_num>HY8310F0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040092590</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>1700 W</description>
@@ -23304,7 +23035,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Сешоари</articlekind>
     <articlekindUid>0006302417788</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>HY8530E0</catalog_num>
     <code>PRS</code>
     <currency>EUR</currency>
@@ -23593,6 +23324,7 @@
     <catalog_num>TN3804E0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040092897</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>Stainless steel</description>
@@ -23926,7 +23658,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Тримери</articlekind>
     <articlekindUid>0006302441038</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>TN3011F0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040082188</ean_barcode>
@@ -23997,6 +23729,7 @@
     <catalog_num>TN3720E0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>-</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>Stainless steel</description>
@@ -25692,6 +25425,7 @@
     <catalog_num>RH9AD1WO</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3221616111592</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>Handheld</description>
@@ -26129,6 +25863,7 @@
     <catalog_num>RH20C7WO</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3221616093959</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>Handheld</description>
@@ -26566,6 +26301,7 @@
     <catalog_num>RH2098WO</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3221616135260</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>Handheld</description>
@@ -28016,6 +27752,7 @@
     <catalog_num>GZ5436E0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3221616184893</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>Handheld</description>
@@ -30838,6 +30575,7 @@
     <catalog_num>RO3721EA</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3221616129719</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>Standard</description>
@@ -33860,6 +33598,7 @@
     <catalog_num>XD3520E0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040095607</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>Original GentleBald blade unit for a close and gentle shave</description>
@@ -37561,6 +37300,7 @@
     <catalog_num>K1224105</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3168430288393</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>Kitchen scissors</description>
@@ -38265,6 +38005,7 @@
     <catalog_num>2744912</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3168430081277, 3168430081277</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>Pancake spatula</description>
@@ -39348,7 +39089,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Съдове за готвене</articlekind>
     <articlekindUid>0006302418156</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>VZ700AE0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3045387251789</ean_barcode>
@@ -39468,7 +39209,6 @@
     <articlekindUid>0006302418156</articlekindUid>
     <available>с поръчка</available>
     <catalog_num>P2584401</catalog_num>
-    <code>PRS</code>
     <currency>EUR</currency>
     <ean_barcode>3045384363447</ean_barcode>
     <characteristics>
@@ -40811,6 +40551,7 @@
     <catalog_num>G3300602</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3168430376397</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>Frying pan</description>
@@ -42264,6 +42005,7 @@
     <catalog_num>B9210455</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3168430353091</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>Frypan</description>
@@ -42363,6 +42105,62 @@
     <vendorName>TEFAL</vendorName>
     <picture_url>https://polycomp.bg/poly/image/0006307346955?scale=false</picture_url>
     <document_url>https://polycomp.bg/poly/document/0006307346955</document_url>
+  </product>
+  <product>
+    <source_vendor_id>0006302412449</source_vendor_id>
+    <source_group_id>0006302412404</source_group_id>
+    <source_group_name>TEFAL домакински прибори и съдове</source_group_name>
+    <source_subgroup_id>0006302412408</source_subgroup_id>
+    <source_subgroup_name>Съдове за готвене</source_subgroup_name>
+    <articleMainkind>Уреди за дома</articleMainkind>
+    <articleMainkindUid>SDA</articleMainkindUid>
+    <articlekind>Съдове за готвене</articlekind>
+    <articlekindUid>0006302418156</articlekindUid>
+    <available>очаква се</available>
+    <catalog_num>E2793945</catalog_num>
+    <currency>EUR</currency>
+    <ean_barcode>3168430393738</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
+    <characteristics>
+      <characteristic>
+        <description>Grillpan 26 cm</description>
+        <name>Вид</name>
+      </characteristic>
+      <characteristic>
+        <description>100% non-stick surface (lead-free, cadmium-free)</description>
+        <name>Х-ка 1</name>
+      </characteristic>
+      <characteristic>
+        <description>Material: Aluminum</description>
+        <name>Х-ка 2</name>
+      </characteristic>
+      <characteristic>
+        <description>Temperature indicator Thermo-Spot</description>
+        <name>Х-ка 3</name>
+      </characteristic>
+      <characteristic>
+        <description>Heating source: Induction, gas, electric, ceramic</description>
+        <name>Х-ка 4</name>
+      </characteristic>
+    </characteristics>
+    <id>0006307352011</id>
+    <kkprice>41.66667</kkprice>
+    <model>Tefal E2793945 Pgril26 Rde Becv G7 Expertise N</model>
+    <name>Тиган</name>
+    <picture_name>0006307352011</picture_name>
+    <price>34.97977</price>
+    <price_dds>41.975724</price_dds>
+    <realPrice_BGL>31.481793</realPrice_BGL>
+    <realPrice_BGL_dds>37.7781516</realPrice_BGL_dds>
+    <kkprice_BGL>41.66667</kkprice_BGL>
+    <kkprice_BGL_dds>50.000004</kkprice_BGL_dds>
+    <realPrice>31.481793</realPrice>
+    <small_picture>/poly/image/0006307352011</small_picture>
+    <stokaType>1</stokaType>
+    <taxCode>76151080</taxCode>
+    <vendorName>TEFAL</vendorName>
+    <picture_url>https://polycomp.bg/poly/image/0006307352011?scale=false</picture_url>
+    <document_url>https://polycomp.bg/poly/document/0006307352011</document_url>
   </product>
   <product>
     <source_vendor_id>0006302412449</source_vendor_id>
@@ -42498,6 +42296,7 @@
     <catalog_num>J5547302</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3168430254244</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>Tray</description>
@@ -43280,7 +43079,6 @@
     <articlekindUid>0006302419961</articlekindUid>
     <available>с поръчка</available>
     <catalog_num>BL435831</catalog_num>
-    <code>PRS</code>
     <currency>EUR</currency>
     <ean_barcode>3016661152610</ean_barcode>
     <characteristics>
@@ -43350,6 +43148,7 @@
     <catalog_num>BL420131</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3016661152184</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>600 W</description>
@@ -45145,6 +44944,85 @@
     <source_subgroup_name>Кухненски уреди</source_subgroup_name>
     <articleMainkind>Уреди за дома</articleMainkind>
     <articleMainkindUid>SDA</articleMainkindUid>
+    <articlekind>Кухненски роботи</articlekind>
+    <articlekindUid>0006302419919</articlekindUid>
+    <available>oграничено количество</available>
+    <catalog_num>QB5458F0</catalog_num>
+    <currency>EUR</currency>
+    <ean_barcode>-</ean_barcode>
+    <characteristics>
+      <characteristic>
+        <description>1100 W</description>
+        <name>Мощност, W</name>
+      </characteristic>
+      <characteristic>
+        <description>4.6 l stainless steel bowl</description>
+        <name>Вместимост на купата, l</name>
+      </characteristic>
+      <characteristic>
+        <description>8 levels of operation + pulse mode</description>
+        <name>Брой скорости</name>
+      </characteristic>
+      <characteristic>
+        <description>yes, 1.25l</description>
+        <name>Блендер</name>
+      </characteristic>
+      <characteristic>
+        <description>Dough hook</description>
+        <name>Приставка за месене на тесто</name>
+      </characteristic>
+      <characteristic>
+        <description>yes</description>
+        <name>Миксер</name>
+      </characteristic>
+      <characteristic>
+        <description>yes, 3 basic metal mixing attachments (Flex Whisk, Pastry Beater, Dough Hook) and Silicone tool for scraping the sides of the bowl</description>
+        <name>Бъркалки</name>
+      </characteristic>
+      <characteristic>
+        <description>3 interchangeable rotary graters (Fine shredder, Coarse shredder, Slicer)</description>
+        <name>Рендета</name>
+      </characteristic>
+      <characteristic>
+        <description>-</description>
+        <name>Сокоизтисвачка</name>
+      </characteristic>
+      <characteristic>
+        <description>yes, fine and coarse grinding</description>
+        <name>Месомелачка</name>
+      </characteristic>
+      <characteristic>
+        <description>Black</description>
+        <name>Цвят</name>
+      </characteristic>
+    </characteristics>
+    <id>0006307286098</id>
+    <kkprice>315.83333</kkprice>
+    <model>Tefal QB5458F0 Km Bake Partner + 5Acc Blk Ee</model>
+    <name>Кухненски робот</name>
+    <picture_name>0006307286098</picture_name>
+    <price>261.97609</price>
+    <price_dds>314.371308</price_dds>
+    <realPrice_BGL>235.778481</realPrice_BGL>
+    <realPrice_BGL_dds>282.9341772</realPrice_BGL_dds>
+    <kkprice_BGL>315.83333</kkprice_BGL>
+    <kkprice_BGL_dds>378.999996</kkprice_BGL_dds>
+    <realPrice>235.778481</realPrice>
+    <small_picture>/poly/image/0006307286098</small_picture>
+    <stokaType>1</stokaType>
+    <taxCode>85094000</taxCode>
+    <vendorName>TEFAL</vendorName>
+    <picture_url>https://polycomp.bg/poly/image/0006307286098?scale=false</picture_url>
+    <document_url>https://polycomp.bg/poly/document/0006307286098</document_url>
+  </product>
+  <product>
+    <source_vendor_id>0006302412449</source_vendor_id>
+    <source_group_id>0006302412410</source_group_id>
+    <source_group_name>TEFAL дребна електродомакинска техника</source_group_name>
+    <source_subgroup_id>0006302412412</source_subgroup_id>
+    <source_subgroup_name>Кухненски уреди</source_subgroup_name>
+    <articleMainkind>Уреди за дома</articleMainkind>
+    <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Кафемелачки</articlekind>
     <articlekindUid>0006302561099</articlekindUid>
     <available>на склад</available>
@@ -45906,6 +45784,7 @@
     <catalog_num>HT312138</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3016661149344</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>300 W</description>
@@ -46108,85 +45987,6 @@
     <vendorName>TEFAL</vendorName>
     <picture_url>https://polycomp.bg/poly/image/0006307298883?scale=false</picture_url>
     <document_url>https://polycomp.bg/poly/document/0006307298883</document_url>
-  </product>
-  <product>
-    <source_vendor_id>0006302412449</source_vendor_id>
-    <source_group_id>0006302412410</source_group_id>
-    <source_group_name>TEFAL дребна електродомакинска техника</source_group_name>
-    <source_subgroup_id>0006302412412</source_subgroup_id>
-    <source_subgroup_name>Кухненски уреди</source_subgroup_name>
-    <articleMainkind>Уреди за дома</articleMainkind>
-    <articleMainkindUid>SDA</articleMainkindUid>
-    <articlekind>Кухненски роботи</articlekind>
-    <articlekindUid>0006302419919</articlekindUid>
-    <available>oграничено количество</available>
-    <catalog_num>QB5458F0</catalog_num>
-    <currency>EUR</currency>
-    <ean_barcode>-</ean_barcode>
-    <characteristics>
-      <characteristic>
-        <description>1100 W</description>
-        <name>Мощност, W</name>
-      </characteristic>
-      <characteristic>
-        <description>4.6 l stainless steel bowl</description>
-        <name>Вместимост на купата, l</name>
-      </characteristic>
-      <characteristic>
-        <description>8 levels of operation + pulse mode</description>
-        <name>Брой скорости</name>
-      </characteristic>
-      <characteristic>
-        <description>yes, 1.25l</description>
-        <name>Блендер</name>
-      </characteristic>
-      <characteristic>
-        <description>Dough hook</description>
-        <name>Приставка за месене на тесто</name>
-      </characteristic>
-      <characteristic>
-        <description>yes</description>
-        <name>Миксер</name>
-      </characteristic>
-      <characteristic>
-        <description>yes, 3 basic metal mixing attachments (Flex Whisk, Pastry Beater, Dough Hook) and Silicone tool for scraping the sides of the bowl</description>
-        <name>Бъркалки</name>
-      </characteristic>
-      <characteristic>
-        <description>3 interchangeable rotary graters (Fine shredder, Coarse shredder, Slicer)</description>
-        <name>Рендета</name>
-      </characteristic>
-      <characteristic>
-        <description>-</description>
-        <name>Сокоизтисвачка</name>
-      </characteristic>
-      <characteristic>
-        <description>yes, fine and coarse grinding</description>
-        <name>Месомелачка</name>
-      </characteristic>
-      <characteristic>
-        <description>Black</description>
-        <name>Цвят</name>
-      </characteristic>
-    </characteristics>
-    <id>0006307286098</id>
-    <kkprice>315.83333</kkprice>
-    <model>Tefal QB5458F0 Km Bake Partner + 5Acc Blk Ee</model>
-    <name>Кухненски робот</name>
-    <picture_name>0006307286098</picture_name>
-    <price>261.97609</price>
-    <price_dds>314.371308</price_dds>
-    <realPrice_BGL>235.778481</realPrice_BGL>
-    <realPrice_BGL_dds>282.9341772</realPrice_BGL_dds>
-    <kkprice_BGL>315.83333</kkprice_BGL>
-    <kkprice_BGL_dds>378.999996</kkprice_BGL_dds>
-    <realPrice>235.778481</realPrice>
-    <small_picture>/poly/image/0006307286098</small_picture>
-    <stokaType>1</stokaType>
-    <taxCode>85094000</taxCode>
-    <vendorName>TEFAL</vendorName>
-    <picture_url>https://polycomp.bg/poly/image/0006307286098?scale=false</picture_url>
-    <document_url>https://polycomp.bg/poly/document/0006307286098</document_url>
   </product>
   <product>
     <source_vendor_id>0006302412449</source_vendor_id>
@@ -46427,6 +46227,7 @@
     <catalog_num>HB121838</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3016661157219</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>350 W</description>
@@ -46502,6 +46303,7 @@
     <catalog_num>ZE370138</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3016661155086</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>350 W</description>
@@ -46704,11 +46506,12 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Сокоизстисквачки</articlekind>
     <articlekindUid>0006302420373</articlekindUid>
-    <available>oграничено количество</available>
+    <available>очаква се</available>
     <catalog_num>ZP300138</catalog_num>
     <code>PRS</code>
     <currency>EUR</currency>
     <ean_barcode>3045386370474</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>25 W</description>
@@ -46995,6 +46798,7 @@
     <catalog_num>MQ740HF0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3045380403536</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>600 W</description>
@@ -47137,6 +46941,7 @@
     <catalog_num>K1320404</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3168430275591</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>-</description>
@@ -49409,7 +49214,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Уреди за гладене с пара</articlekind>
     <articlekindUid>0006302573679</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>DT9920F0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040097885</ean_barcode>
@@ -49512,7 +49317,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Уреди за гладене с пара</articlekind>
     <articlekindUid>0006302573679</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>DT7130E1</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040086933</ean_barcode>
@@ -50252,6 +50057,7 @@
     <catalog_num>FV5718E0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040075692, 3121040075692</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>2500 W</description>
@@ -50434,6 +50240,7 @@
     <catalog_num>FV6812E0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040077184</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>2800 W</description>
@@ -50620,6 +50427,7 @@
     <catalog_num>FV9852E0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040095737</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>3200 W</description>
@@ -50901,6 +50709,7 @@
     <catalog_num>FV2835E0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040082201</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>2400 W</description>
@@ -51471,6 +51280,7 @@
     <catalog_num>FV9845E0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040069271</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>3200 W</description>
@@ -52116,6 +51926,7 @@
     <catalog_num>FV9848E0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040071526</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>3200 W</description>
@@ -52495,7 +52306,6 @@
     <articlekindUid>0006302419835</articlekindUid>
     <available>с поръчка</available>
     <catalog_num>FV6820E0</catalog_num>
-    <code>PRS</code>
     <currency>EUR</currency>
     <ean_barcode>3121040078105</ean_barcode>
     <characteristics>
@@ -52591,7 +52401,6 @@
     <articlekindUid>0006302419835</articlekindUid>
     <available>с поръчка</available>
     <catalog_num>FV8066E0</catalog_num>
-    <code>PRS</code>
     <currency>EUR</currency>
     <ean_barcode>3121040086490</ean_barcode>
     <characteristics>
@@ -53162,6 +52971,7 @@
     <catalog_num>GC270D10</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3045380026377</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>2000 W</description>
@@ -53469,6 +53279,7 @@
     <catalog_num>GC716D12</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3168430281202</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>2000 W</description>
@@ -53532,6 +53343,7 @@
     <catalog_num>GC718D10</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3168437252090</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>2000 W</description>
@@ -53721,6 +53533,7 @@
     <catalog_num>GC706D34</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3016661151071</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>2000 W</description>
@@ -54643,6 +54456,7 @@
     <catalog_num>CY9621F2</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3045387256562</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>1600 W</description>
@@ -55393,6 +55207,7 @@
     <code>PRS</code>
     <currency>EUR</currency>
     <ean_barcode>3016661148170</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>700 W</description>
@@ -55734,6 +55549,91 @@
     <vendorName>TEFAL</vendorName>
     <picture_url>https://polycomp.bg/poly/image/0006303824228?scale=false</picture_url>
     <document_url>https://polycomp.bg/poly/document/0006303824228</document_url>
+  </product>
+  <product>
+    <source_vendor_id>0006302412449</source_vendor_id>
+    <source_group_id>0006302412410</source_group_id>
+    <source_group_name>TEFAL дребна електродомакинска техника</source_group_name>
+    <source_subgroup_id>0006302412416</source_subgroup_id>
+    <source_subgroup_name>Уреди за готвене</source_subgroup_name>
+    <articleMainkind>Уреди за дома</articleMainkind>
+    <articleMainkindUid>SDA</articleMainkindUid>
+    <articlekind>Уреди за здравословно готвене</articlekind>
+    <articlekindUid>0006303765245</articlekindUid>
+    <available>очаква се</available>
+    <catalog_num>EY552DE0</catalog_num>
+    <code>PRS</code>
+    <currency>EUR</currency>
+    <ean_barcode>3045387293703</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
+    <characteristics>
+      <characteristic>
+        <description>1670 W</description>
+        <name>Мощност, W</name>
+      </characteristic>
+      <characteristic>
+        <description>5.0 l for six dishes</description>
+        <name>Вместимост на купата, l</name>
+      </characteristic>
+      <characteristic>
+        <description>1.5 kg</description>
+        <name>Вместимост за храна, kg</name>
+      </characteristic>
+      <characteristic>
+        <description>yes, Touch screen</description>
+        <name>Дисплей</name>
+      </characteristic>
+      <characteristic>
+        <description>yes</description>
+        <name>Автоматично изключване</name>
+      </characteristic>
+      <characteristic>
+        <description>yes</description>
+        <name>Таймер</name>
+      </characteristic>
+      <characteristic>
+        <description>yes</description>
+        <name>Подвижна купа</name>
+      </characteristic>
+      <characteristic>
+        <description>-</description>
+        <name>Технология Actifry</name>
+      </characteristic>
+      <characteristic>
+        <description>28.0 x 39.5 x 35.0 cm</description>
+        <name>Размери (Ш, Д, В), cm</name>
+      </characteristic>
+      <characteristic>
+        <description>4.85 kg</description>
+        <name>Тегло, kg</name>
+      </characteristic>
+      <characteristic>
+        <description>Black</description>
+        <name>Цвят</name>
+      </characteristic>
+      <characteristic>
+        <description>10 automatic programs, Extra-Crisp technology, Dishwasher safe; On/Off function; max temperature: 200°C; </description>
+        <name>Други</name>
+      </characteristic>
+    </characteristics>
+    <id>0006307282112</id>
+    <kkprice>141.66667</kkprice>
+    <model>Tefal EY552DE0 Fry Easy Fry Silence Xl Ss Eu</model>
+    <name>Уред за здравословно готвене</name>
+    <picture_name>0006307282112</picture_name>
+    <price>137.06</price>
+    <price_dds>164.472</price_dds>
+    <realPrice_BGL>123.354</realPrice_BGL>
+    <realPrice_BGL_dds>148.0248</realPrice_BGL_dds>
+    <kkprice_BGL>141.66667</kkprice_BGL>
+    <kkprice_BGL_dds>170.000004</kkprice_BGL_dds>
+    <realPrice>123.354</realPrice>
+    <small_picture>/poly/image/0006307282112</small_picture>
+    <stokaType>1</stokaType>
+    <taxCode>85167970</taxCode>
+    <vendorName>TEFAL</vendorName>
+    <picture_url>https://polycomp.bg/poly/image/0006307282112?scale=false</picture_url>
+    <document_url>https://polycomp.bg/poly/document/0006307282112</document_url>
   </product>
   <product>
     <source_vendor_id>0006302412449</source_vendor_id>
@@ -57791,7 +57691,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Фритюрници</articlekind>
     <articlekindUid>0006302420737</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>FF215D30</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3045386381807</ean_barcode>
@@ -58473,6 +58373,7 @@
     <catalog_num>PF610138</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3045385782995</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>1600 W</description>
@@ -58702,10 +58603,11 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Хлебопекарни</articlekind>
     <articlekindUid>0006302419748</articlekindUid>
-    <available>oграничено количество</available>
+    <available>очаква се</available>
     <catalog_num>PF250135</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3045386379149</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>700 W</description>
@@ -59200,6 +59102,7 @@
     <catalog_num>PP1800V0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040095294</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>Personal</description>
@@ -59334,6 +59237,7 @@
     <catalog_num>PP1330V0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040081532</ean_barcode>
+    <expectedDelivery>09.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>Diagnostic</description>
