@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<products generated_at="2026-12-09T14:02:32Z" count="753" duplicates_skipped="0">
+<products generated_at="2026-12-10T16:13:55Z" count="753" duplicates_skipped="0">
   <product>
     <source_vendor_id>0006303338471</source_vendor_id>
     <source_group_id>0006303337959</source_group_id>
@@ -215,7 +215,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Ароматизатори</articlekind>
     <articlekindUid>0006303364914</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>10508_BEU</catalog_num>
     <code>PRM</code>
     <currency>EUR</currency>
@@ -3653,7 +3653,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Масажори</articlekind>
     <articlekindUid>0006303338359</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>10695_BEU</catalog_num>
     <code>PRM</code>
     <currency>EUR</currency>
@@ -3726,7 +3726,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Масажори</articlekind>
     <articlekindUid>0006303338359</articlekindUid>
-    <available>на склад</available>
+    <available>очаква се</available>
     <catalog_num>10556_BEU</catalog_num>
     <code>PRM</code>
     <currency>EUR</currency>
@@ -3943,7 +3943,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Масажори</articlekind>
     <articlekindUid>0006303338359</articlekindUid>
-    <available>oграничено количество</available>
+    <available>очаква се</available>
     <catalog_num>10029_BEU</catalog_num>
     <code>PRM</code>
     <currency>EUR</currency>
@@ -4296,7 +4296,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Овлажнители на въздух</articlekind>
     <articlekindUid>0006303332178</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>68113_BEU</catalog_num>
     <code>PRM</code>
     <currency>EUR</currency>
@@ -4747,6 +4747,7 @@
     <currency>EUR</currency>
     <description>Специална цена. Валидност до 31.12.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125108465</ean_barcode>
+    <expectedDelivery>12.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>HEPA H13 filter removes up to 99.95% of particles =0.3 µm</description>
@@ -6098,7 +6099,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Термоподложки</articlekind>
     <articlekindUid>0006303338355</articlekindUid>
-    <available>очаква се</available>
+    <available>с поръчка</available>
     <catalog_num>40069_BEU</catalog_num>
     <code>PRM</code>
     <currency>EUR</currency>
@@ -6167,7 +6168,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Термоподложки</articlekind>
     <articlekindUid>0006303338355</articlekindUid>
-    <available>очаква се</available>
+    <available>с поръчка</available>
     <catalog_num>40053_BEU</catalog_num>
     <code>PRM</code>
     <currency>EUR</currency>
@@ -7182,7 +7183,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Масажори</articlekind>
     <articlekindUid>0006303338359</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>64814_BEU</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>-</ean_barcode>
@@ -15432,7 +15433,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Кафемашини</articlekind>
     <articlekindUid>0006302209440</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>KP440E10</catalog_num>
     <code>PRS</code>
     <currency>EUR</currency>
@@ -17308,7 +17309,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Кафемелачки</articlekind>
     <articlekindUid>0006302561099</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>GX204D10</catalog_num>
     <code>PRS</code>
     <currency>EUR</currency>
@@ -38040,7 +38041,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Кухненски прибори</articlekind>
     <articlekindUid>0006302418414</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>2744912</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3168430081277, 3168430081277</ean_barcode>
@@ -54287,7 +54288,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Мултикукъри</articlekind>
     <articlekindUid>0006302497169</articlekindUid>
-    <available>с поръчка</available>
+    <available>очаква се</available>
     <catalog_num>CY505EE0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3045387294984</ean_barcode>
@@ -58224,7 +58225,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Хлебопекарни</articlekind>
     <articlekindUid>0006302419748</articlekindUid>
-    <available>oграничено количество</available>
+    <available>очаква се</available>
     <catalog_num>PF210138</catalog_num>
     <code>PRS</code>
     <currency>EUR</currency>
@@ -59177,7 +59178,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Електронни кантари</articlekind>
     <articlekindUid>0006302560952</articlekindUid>
-    <available>с поръчка</available>
+    <available>очаква се</available>
     <catalog_num>PP1801V0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040095300</ean_barcode>
