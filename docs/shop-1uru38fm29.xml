@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<products generated_at="2026-12-14T16:42:13Z" count="755" duplicates_skipped="0">
+<products generated_at="2026-12-15T21:02:45Z" count="756" duplicates_skipped="0">
   <product>
     <source_vendor_id>0006303338471</source_vendor_id>
     <source_group_id>0006303337959</source_group_id>
@@ -365,9 +365,7 @@
     <articlekindUid>0006302560952</articlekindUid>
     <available>на склад</available>
     <catalog_num>10054_BEU</catalog_num>
-    <code>PRM</code>
     <currency>EUR</currency>
-    <description>Специална цена, валидна само на 14.12.2026 г. и до изчерпване на наличните количества.</description>
     <ean_barcode>4211125100544</ean_barcode>
     <characteristics>
       <characteristic>
@@ -412,13 +410,13 @@
     <model>Beurer BF 183 diagnostic bathroom scale; Extra large LCD display; Weight, body fat, body water, muscle percentage, bone mass, AMR calorie display; 180 kg</model>
     <name>Везна</name>
     <picture_name>0006306101456</picture_name>
-    <price>15</price>
-    <price_dds>18</price_dds>
-    <realPrice_BGL>15</realPrice_BGL>
-    <realPrice_BGL_dds>18</realPrice_BGL_dds>
+    <price>22.55</price>
+    <price_dds>27.06</price_dds>
+    <realPrice_BGL>20.295</realPrice_BGL>
+    <realPrice_BGL_dds>24.354</realPrice_BGL_dds>
     <kkprice_BGL>28.325</kkprice_BGL>
     <kkprice_BGL_dds>33.99</kkprice_BGL_dds>
-    <realPrice>15</realPrice>
+    <realPrice>20.295</realPrice>
     <small_picture>/poly/image/0006306101456</small_picture>
     <stokaType>1</stokaType>
     <taxCode>84231090</taxCode>
@@ -795,7 +793,7 @@
     <catalog_num>74860_BEU</catalog_num>
     <code>PRM</code>
     <currency>EUR</currency>
-    <description>Специална цена, валидна само на 14.12.2026 г. и до изчерпване на наличните количества.</description>
+    <description>Специална цена. Валидност до 31.12.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125748609</ean_barcode>
     <characteristics>
       <characteristic>
@@ -840,13 +838,13 @@
     <model>Beurer BF 1000 Super Precision, diagnostic bathroom scale, Weight, body fat, body water, muscle percentage, bone mass, AMR/BMR calorie display; Bluetooth; 200 kg / 50 g</model>
     <name>Везна</name>
     <picture_name>0006303844074</picture_name>
-    <price>175</price>
-    <price_dds>210</price_dds>
-    <realPrice_BGL>175</realPrice_BGL>
-    <realPrice_BGL_dds>210</realPrice_BGL_dds>
+    <price>199</price>
+    <price_dds>238.8</price_dds>
+    <realPrice_BGL>199</realPrice_BGL>
+    <realPrice_BGL_dds>238.8</realPrice_BGL_dds>
     <kkprice_BGL>357.5</kkprice_BGL>
     <kkprice_BGL_dds>429</kkprice_BGL_dds>
-    <realPrice>175</realPrice>
+    <realPrice>199</realPrice>
     <small_picture>/poly/image/0006303844074</small_picture>
     <stokaType>1</stokaType>
     <taxCode>84231090</taxCode>
@@ -1009,9 +1007,7 @@
     <articlekindUid>0006302560952</articlekindUid>
     <available>на склад</available>
     <catalog_num>75630_BEU</catalog_num>
-    <code>PRM</code>
     <currency>EUR</currency>
-    <description>Специална цена, валидна само на 14.12.2026 г. и до изчерпване на наличните количества.</description>
     <ean_barcode>4211125756307</ean_barcode>
     <characteristics>
       <characteristic>
@@ -1056,13 +1052,13 @@
     <model>Beurer GS 10 Glass bathroom scale Gray; Automatic switch-off, overload indicator; 180 kg / 100 g</model>
     <name>Везна</name>
     <picture_name>0006303500520</picture_name>
-    <price>9.95</price>
-    <price_dds>11.94</price_dds>
-    <realPrice_BGL>9.95</realPrice_BGL>
-    <realPrice_BGL_dds>11.94</realPrice_BGL_dds>
+    <price>14.83771</price>
+    <price_dds>17.805252</price_dds>
+    <realPrice_BGL>13.353939</realPrice_BGL>
+    <realPrice_BGL_dds>16.0247268</realPrice_BGL_dds>
     <kkprice_BGL>18.74167</kkprice_BGL>
     <kkprice_BGL_dds>22.490004</kkprice_BGL_dds>
-    <realPrice>9.95</realPrice>
+    <realPrice>13.353939</realPrice>
     <small_picture>/poly/image/0006303500520</small_picture>
     <stokaType>1</stokaType>
     <taxCode>84231090</taxCode>
@@ -1296,9 +1292,8 @@
     <articlekindUid>0006302561058</articlekindUid>
     <available>на склад</available>
     <catalog_num>70406_BEU</catalog_num>
-    <code>PRM</code>
+    <code>PRS</code>
     <currency>EUR</currency>
-    <description>Специална цена, валидна само на 14.12.2026 г. и до изчерпване на наличните количества.</description>
     <ean_barcode>4211125704063</ean_barcode>
     <characteristics>
       <characteristic>
@@ -1343,13 +1338,13 @@
     <model>Beurer KS 19 fresh kitchen scale; 5 kg / 1 g</model>
     <name>Везна</name>
     <picture_name>0006303339117</picture_name>
-    <price>8.95</price>
-    <price_dds>10.74</price_dds>
-    <realPrice_BGL>8.95</realPrice_BGL>
-    <realPrice_BGL_dds>10.74</realPrice_BGL_dds>
+    <price>13.39</price>
+    <price_dds>16.068</price_dds>
+    <realPrice_BGL>12.051</realPrice_BGL>
+    <realPrice_BGL_dds>14.4612</realPrice_BGL_dds>
     <kkprice_BGL>16.65833</kkprice_BGL>
     <kkprice_BGL_dds>19.989996</kkprice_BGL_dds>
-    <realPrice>8.95</realPrice>
+    <realPrice>12.051</realPrice>
     <small_picture>/poly/image/0006303339117</small_picture>
     <stokaType>1</stokaType>
     <taxCode>84231010</taxCode>
@@ -1582,9 +1577,7 @@
     <articlekindUid>0006302561058</articlekindUid>
     <available>на склад</available>
     <catalog_num>70410_BEU</catalog_num>
-    <code>PRM</code>
     <currency>EUR</currency>
-    <description>Специална цена, валидна само на 14.12.2026 г. и до изчерпване на наличните количества.</description>
     <ean_barcode>4211125704100</ean_barcode>
     <characteristics>
       <characteristic>
@@ -1629,13 +1622,13 @@
     <model>Beurer KS 22 kitchen scale; Stainless steel weighing surface; 3 kg / 1 g</model>
     <name>Везна</name>
     <picture_name>0006303339126</picture_name>
-    <price>9</price>
-    <price_dds>10.8</price_dds>
-    <realPrice_BGL>9</realPrice_BGL>
-    <realPrice_BGL_dds>10.8</realPrice_BGL_dds>
+    <price>13.54145</price>
+    <price_dds>16.24974</price_dds>
+    <realPrice_BGL>12.187305</realPrice_BGL>
+    <realPrice_BGL_dds>14.624766</realPrice_BGL_dds>
     <kkprice_BGL>17.075</kkprice_BGL>
     <kkprice_BGL_dds>20.49</kkprice_BGL_dds>
-    <realPrice>9</realPrice>
+    <realPrice>12.187305</realPrice>
     <small_picture>/poly/image/0006303339126</small_picture>
     <stokaType>1</stokaType>
     <taxCode>84231010</taxCode>
@@ -2002,9 +1995,7 @@
     <articlekindUid>0006302560952</articlekindUid>
     <available>на склад</available>
     <catalog_num>75415_BEU</catalog_num>
-    <code>PRM</code>
     <currency>EUR</currency>
-    <description>Специална цена, валидна само на 14.12.2026 г. и до изчерпване на наличните количества.</description>
     <ean_barcode>4211125754150</ean_barcode>
     <characteristics>
       <characteristic>
@@ -2049,13 +2040,13 @@
     <model>Beurer PS 240 personal bathroom scale; rubber-coated standing surface; 180 kg / 50 g</model>
     <name>Везна</name>
     <picture_name>0006303339105</picture_name>
-    <price>19</price>
-    <price_dds>22.8</price_dds>
-    <realPrice_BGL>19</realPrice_BGL>
-    <realPrice_BGL_dds>22.8</realPrice_BGL_dds>
+    <price>27.05799</price>
+    <price_dds>32.469588</price_dds>
+    <realPrice_BGL>24.352191</realPrice_BGL>
+    <realPrice_BGL_dds>29.2226292</realPrice_BGL_dds>
     <kkprice_BGL>33.325</kkprice_BGL>
     <kkprice_BGL_dds>39.99</kkprice_BGL_dds>
-    <realPrice>19</realPrice>
+    <realPrice>24.352191</realPrice>
     <small_picture>/poly/image/0006303339105</small_picture>
     <stokaType>1</stokaType>
     <taxCode>84231090</taxCode>
@@ -2403,6 +2394,7 @@
     <catalog_num>10502_BEU</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>4211125105020</ean_barcode>
+    <expectedDelivery>16.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>Soothing and relaxing vibration massage, Optional heat function</description>
@@ -2962,7 +2954,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Масажори</articlekind>
     <articlekindUid>0006303338359</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>64308_BEU</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>4211125643089</ean_barcode>
@@ -4251,6 +4243,7 @@
     <catalog_num>63705_BEU</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>4211125637057</ean_barcode>
+    <expectedDelivery>16.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>Vibration massage, bubble massage</description>
@@ -4415,7 +4408,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Овлажнители на въздух</articlekind>
     <articlekindUid>0006303332178</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>10683_BEU</catalog_num>
     <code>PRM</code>
     <currency>EUR</currency>
@@ -4686,11 +4679,11 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Пречистватели на въздух</articlekind>
     <articlekindUid>0006303332065</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>69307_BEU</catalog_num>
     <code>PRM</code>
     <currency>EUR</currency>
-    <description>Специална цена, валидна само на 14.12.2026 г. и до изчерпване на наличните количества.</description>
+    <description>Специална цена. Валидност до 31.12.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125693077</ean_barcode>
     <characteristics>
       <characteristic>
@@ -4739,13 +4732,13 @@
     <model>Beurer LR 400 WIFI / BT Air purifier white- App-controlled  "beurer FreshHome" app; CADR  approx. 266 m3/h; Smart Sensor PM 2.5 2g / m2; three-layered filter system; 4 levels + Turbo; Timer; Colored indoor air quality indicator; 69m2</model>
     <name>Пречиствател на въздух</name>
     <picture_name>0006307207850</picture_name>
-    <price>139.9</price>
-    <price_dds>167.88</price_dds>
-    <realPrice_BGL>139.9</realPrice_BGL>
-    <realPrice_BGL_dds>167.88</realPrice_BGL_dds>
+    <price>162.14</price>
+    <price_dds>194.568</price_dds>
+    <realPrice_BGL>162.14</realPrice_BGL>
+    <realPrice_BGL_dds>194.568</realPrice_BGL_dds>
     <kkprice_BGL>270.83333</kkprice_BGL>
     <kkprice_BGL_dds>324.999996</kkprice_BGL_dds>
-    <realPrice>139.9</realPrice>
+    <realPrice>162.14</realPrice>
     <small_picture>/poly/image/0006307207850</small_picture>
     <stokaType>1</stokaType>
     <taxCode>#85098000</taxCode>
@@ -5164,7 +5157,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Термоподложки</articlekind>
     <articlekindUid>0006303338355</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>20041_BEU</catalog_num>
     <code>PRM</code>
     <currency>EUR</currency>
@@ -5237,7 +5230,7 @@
     <catalog_num>26002_BEU</catalog_num>
     <code>PRM</code>
     <currency>EUR</currency>
-    <description>Специална цена, валидна само на 14.12.2026 г. и до изчерпване на наличните количества.</description>
+    <description>Специална цена. Валидност до 31.12.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125260026</ean_barcode>
     <characteristics>
       <characteristic>
@@ -5278,13 +5271,13 @@
     <model>Beurer HK 35 heat pad; 3 temperature settings; automatic switch off after 90 min;cotton cover; washable on 40°; 40(L)x30(W)</model>
     <name>Термоподложка</name>
     <picture_name>0006303462931</picture_name>
-    <price>19.99</price>
-    <price_dds>23.988</price_dds>
-    <realPrice_BGL>19.99</realPrice_BGL>
-    <realPrice_BGL_dds>23.988</realPrice_BGL_dds>
+    <price>24.23</price>
+    <price_dds>29.076</price_dds>
+    <realPrice_BGL>24.23</realPrice_BGL>
+    <realPrice_BGL_dds>29.076</realPrice_BGL_dds>
     <kkprice_BGL>40.825</kkprice_BGL>
     <kkprice_BGL_dds>48.99</kkprice_BGL_dds>
-    <realPrice>19.99</realPrice>
+    <realPrice>24.23</realPrice>
     <small_picture>/poly/image/0006303462931</small_picture>
     <stokaType>1</stokaType>
     <taxCode>94049090</taxCode>
@@ -5447,6 +5440,7 @@
     <currency>EUR</currency>
     <description>Специална цена. Валидност до 31.12.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125200459</ean_barcode>
+    <expectedDelivery>16.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>Fleece fibre heated pad</description>
@@ -5717,7 +5711,7 @@
     <catalog_num>20080_BEU</catalog_num>
     <code>PRM</code>
     <currency>EUR</currency>
-    <description>Специална цена, валидна само на 14.12.2026 г. и до изчерпване на наличните количества.</description>
+    <description>Специална цена. Валидност до 31.12.2026г. или до изчерпване на складовите наличности.</description>
     <ean_barcode>4211125200800</ean_barcode>
     <characteristics>
       <characteristic>
@@ -5758,13 +5752,13 @@
     <model>Beurer HK 77 Heaty obsidian-blue; lithium-ion battery; Soft velvet cushion cover machine-washable at 30°C; 3 temperature settings; Fast heating; BSS; 45(L)x45(W) cm</model>
     <name>Термоподложка</name>
     <picture_name>0006307179655</picture_name>
-    <price>45</price>
-    <price_dds>54</price_dds>
-    <realPrice_BGL>45</realPrice_BGL>
-    <realPrice_BGL_dds>54</realPrice_BGL_dds>
+    <price>51.75</price>
+    <price_dds>62.1</price_dds>
+    <realPrice_BGL>51.75</realPrice_BGL>
+    <realPrice_BGL_dds>62.1</realPrice_BGL_dds>
     <kkprice_BGL>85.825</kkprice_BGL>
     <kkprice_BGL_dds>102.99</kkprice_BGL_dds>
-    <realPrice>45</realPrice>
+    <realPrice>51.75</realPrice>
     <small_picture>/poly/image/0006307179655</small_picture>
     <stokaType>1</stokaType>
     <taxCode>94049090</taxCode>
@@ -6867,9 +6861,7 @@
     <articlekindUid>0006303338359</articlekindUid>
     <available>на склад</available>
     <catalog_num>10524_BEU</catalog_num>
-    <code>PRM</code>
     <currency>EUR</currency>
-    <description>Специална цена, валидна само на 14.12.2026 г. и до изчерпване на наличните количества.</description>
     <ean_barcode>4211125105242</ean_barcode>
     <characteristics>
       <characteristic>
@@ -6914,13 +6906,13 @@
     <model>Beurer PP 410 Buddy Massager; Gentle kneading massage - specially developed for pets;Safe to use;Particularly quiet</model>
     <name>Масажор</name>
     <picture_name>0006307179749</picture_name>
-    <price>19.99</price>
-    <price_dds>23.988</price_dds>
-    <realPrice_BGL>19.99</realPrice_BGL>
-    <realPrice_BGL_dds>23.988</realPrice_BGL_dds>
+    <price>32.57934</price>
+    <price_dds>39.095208</price_dds>
+    <realPrice_BGL>29.321406</realPrice_BGL>
+    <realPrice_BGL_dds>35.1856872</realPrice_BGL_dds>
     <kkprice_BGL>41.65833</kkprice_BGL>
     <kkprice_BGL_dds>49.989996</kkprice_BGL_dds>
-    <realPrice>19.99</realPrice>
+    <realPrice>29.321406</realPrice>
     <small_picture>/poly/image/0006307179749</small_picture>
     <stokaType>1</stokaType>
     <taxCode>90191090</taxCode>
@@ -7789,6 +7781,89 @@
     <vendorName>BEURER</vendorName>
     <picture_url>https://polycomp.bg/poly/image/0006303339311?scale=false</picture_url>
     <document_url>https://polycomp.bg/poly/document/0006303339311</document_url>
+  </product>
+  <product>
+    <source_vendor_id>0006303338471</source_vendor_id>
+    <source_group_id>0006303337959</source_group_id>
+    <source_group_name>BEURER уреди за здраве и красота</source_group_name>
+    <source_subgroup_id>0006303337967</source_subgroup_id>
+    <source_subgroup_name>Уреди за здравето</source_subgroup_name>
+    <articleMainkind>Уреди за здраве и красота</articleMainkind>
+    <articleMainkindUid>H_B</articleMainkindUid>
+    <articlekind>Термометри</articlekind>
+    <articlekindUid>0006303338366</articlekindUid>
+    <available>очаква се</available>
+    <catalog_num>61031_BEU</catalog_num>
+    <currency>EUR</currency>
+    <ean_barcode>4211125610319</ean_barcode>
+    <characteristics>
+      <characteristic>
+        <description>Contact measurement</description>
+        <name>Вид</name>
+      </characteristic>
+      <characteristic>
+        <description>30 memory spaces</description>
+        <name>Памет</name>
+      </characteristic>
+      <characteristic>
+        <description>Measurement in seconds</description>
+        <name>Време за измерване</name>
+      </characteristic>
+      <characteristic>
+        <description>°C / °F</description>
+        <name>Единица за измерване</name>
+      </characteristic>
+      <characteristic>
+        <description>LED temperature alarm from 38°C and Acoustic signal</description>
+        <name>Сигнализация, тип</name>
+      </characteristic>
+      <characteristic>
+        <description>-</description>
+        <name>Водоустойчивост</name>
+      </characteristic>
+      <characteristic>
+        <description>yes, Inverse display with black backlighting</description>
+        <name>Дисплей</name>
+      </characteristic>
+      <characteristic>
+        <description>-</description>
+        <name>Bluetooth</name>
+      </characteristic>
+      <characteristic>
+        <description>yes</description>
+        <name>Дезинфекция</name>
+      </characteristic>
+      <characteristic>
+        <description>yes</description>
+        <name>Автоматично изключване</name>
+      </characteristic>
+      <characteristic>
+        <description>White</description>
+        <name>Цвят</name>
+      </characteristic>
+      <characteristic>
+        <description>3-in-1 thermometer: Ear, forehead and surface/room temperature measurement, Silent mode: Ideal for measuring the temperature while sleeping, Medical device according to the new Medical Device Regulation (EU) 2017/745 (MDR)</description>
+        <name>Други</name>
+      </characteristic>
+    </characteristics>
+    <id>0006307352281</id>
+    <kkprice>41.65833</kkprice>
+    <model>Beurer FT 66 MultiSense pure white</model>
+    <name>Термометър</name>
+    <picture_name>0006307352281</picture_name>
+    <price>29.1468</price>
+    <price_dds>34.97616</price_dds>
+    <realPrice_BGL>26.23212</realPrice_BGL>
+    <realPrice_BGL_dds>31.478544</realPrice_BGL_dds>
+    <kkprice_BGL>41.65833</kkprice_BGL>
+    <kkprice_BGL_dds>49.989996</kkprice_BGL_dds>
+    <realPrice>26.23212</realPrice>
+    <small_picture>/poly/image/0006307352281</small_picture>
+    <stokaType>1</stokaType>
+    <taxCode>90251900</taxCode>
+    <vendorName>BEURER</vendorName>
+    <picture_url>https://polycomp.bg/poly/image/0006307352281?scale=false</picture_url>
+    <document_url>https://polycomp.bg/poly/document/0006307352281</document_url>
   </product>
   <product>
     <source_vendor_id>0006303338471</source_vendor_id>
@@ -8717,9 +8792,7 @@
     <articlekindUid>0006302441140</articlekindUid>
     <available>с поръчка</available>
     <catalog_num>10404_BEU</catalog_num>
-    <code>PRM</code>
     <currency>EUR</currency>
-    <description>Специална цена, валидна само на 14.12.2026 г. и до изчерпване на наличните количества.</description>
     <ean_barcode>4211125104047</ean_barcode>
     <characteristics>
       <characteristic>
@@ -8772,13 +8845,13 @@
     <model>Beurer HT 85 Rotaiting  hot air brush, ionic function, caremic coating, 2 interchangeable attachments: Heated brush and curling brush, 2 heat settings &amp; cold air setting</model>
     <name>Електрическа четка за коса</name>
     <picture_name>0006307241988</picture_name>
-    <price>21.99</price>
-    <price_dds>26.388</price_dds>
-    <realPrice_BGL>21.99</realPrice_BGL>
-    <realPrice_BGL_dds>26.388</realPrice_BGL_dds>
+    <price>32.75025</price>
+    <price_dds>39.3003</price_dds>
+    <realPrice_BGL>29.475225</realPrice_BGL>
+    <realPrice_BGL_dds>35.37027</realPrice_BGL_dds>
     <kkprice_BGL>41.65833</kkprice_BGL>
     <kkprice_BGL_dds>49.989996</kkprice_BGL_dds>
-    <realPrice>21.99</realPrice>
+    <realPrice>29.475225</realPrice>
     <small_picture>/poly/image/0006307241988</small_picture>
     <stokaType>1</stokaType>
     <taxCode>85163100</taxCode>
@@ -9105,9 +9178,7 @@
     <articlekindUid>0006306101776</articlekindUid>
     <available>на склад</available>
     <catalog_num>10490_BEU</catalog_num>
-    <code>PRM</code>
     <currency>EUR</currency>
-    <description>Специална цена, валидна само на 14.12.2026 г. и до изчерпване на наличните количества.</description>
     <ean_barcode>4211125104900</ean_barcode>
     <characteristics>
       <characteristic>
@@ -9156,13 +9227,13 @@
     <model>Beurer SC 50 midnight ink, Electric Sonic Toothbrush, up to 80,000 mov/min, 5 cleaning programs: Clean, Sensitive, Polish, Gum Care, Whiten, Pressure sensor , 2-min. timer, Incl. 2 toothbrush heads and magnetic charging plate, 22 days of battery life</model>
     <name>Електрическа четка за зъби</name>
     <picture_name>0006307141318</picture_name>
-    <price>28.99</price>
-    <price_dds>34.788</price_dds>
-    <realPrice_BGL>28.99</realPrice_BGL>
-    <realPrice_BGL_dds>34.788</realPrice_BGL_dds>
+    <price>41.17353</price>
+    <price_dds>49.408236</price_dds>
+    <realPrice_BGL>37.056177</realPrice_BGL>
+    <realPrice_BGL_dds>44.4674124</realPrice_BGL_dds>
     <kkprice_BGL>51.65833</kkprice_BGL>
     <kkprice_BGL_dds>61.989996</kkprice_BGL_dds>
-    <realPrice>28.99</realPrice>
+    <realPrice>37.056177</realPrice>
     <small_picture>/poly/image/0006307141318</small_picture>
     <stokaType>1</stokaType>
     <taxCode>96032100</taxCode>
@@ -9182,9 +9253,7 @@
     <articlekindUid>0006306101776</articlekindUid>
     <available>на склад</available>
     <catalog_num>10515_BEU</catalog_num>
-    <code>PRM</code>
     <currency>EUR</currency>
-    <description>Специална цена, валидна само на 14.12.2026 г. и до изчерпване на наличните количества.</description>
     <ean_barcode>4211125105150</ean_barcode>
     <characteristics>
       <characteristic>
@@ -9233,13 +9302,13 @@
     <model>Beurer SC 50 peppermint Electric Sonic Toothbrush, up to 80,000 mov/min, 5 cleaning programs: Clean, Sensitive, Polish, Gum Care, Whiten, Pressure sensor , 2-min. timer, Incl. 2 toothbrush heads and magnetic charging plate, 22 days of battery life</model>
     <name>Електрическа четка за зъби</name>
     <picture_name>0006307141324</picture_name>
-    <price>28.99</price>
-    <price_dds>34.788</price_dds>
-    <realPrice_BGL>28.99</realPrice_BGL>
-    <realPrice_BGL_dds>34.788</realPrice_BGL_dds>
+    <price>41.17353</price>
+    <price_dds>49.408236</price_dds>
+    <realPrice_BGL>37.056177</realPrice_BGL>
+    <realPrice_BGL_dds>44.4674124</realPrice_BGL_dds>
     <kkprice_BGL>51.65833</kkprice_BGL>
     <kkprice_BGL_dds>61.989996</kkprice_BGL_dds>
-    <realPrice>28.99</realPrice>
+    <realPrice>37.056177</realPrice>
     <small_picture>/poly/image/0006307141324</small_picture>
     <stokaType>1</stokaType>
     <taxCode>96032100</taxCode>
@@ -9259,9 +9328,7 @@
     <articlekindUid>0006306101776</articlekindUid>
     <available>oграничено количество</available>
     <catalog_num>10516_BEU</catalog_num>
-    <code>PRM</code>
     <currency>EUR</currency>
-    <description>Специална цена, валидна само на 14.12.2026 г. и до изчерпване на наличните количества.</description>
     <ean_barcode>4211125105167</ean_barcode>
     <characteristics>
       <characteristic>
@@ -9310,13 +9377,13 @@
     <model>Beurer SC 50 ocean breeze Electric Sonic Toothbrush, up to 80,000 mov/min, 5 cleaning programs: Clean, Sensitive, Polish, Gum Care, Whiten, Pressure sensor , 2-min. timer, Incl. 2 toothbrush heads and magnetic charging plate, 22 days of battery life</model>
     <name>Електрическа четка за зъби</name>
     <picture_name>0006307141327</picture_name>
-    <price>28.99</price>
-    <price_dds>34.788</price_dds>
-    <realPrice_BGL>28.99</realPrice_BGL>
-    <realPrice_BGL_dds>34.788</realPrice_BGL_dds>
+    <price>41.17353</price>
+    <price_dds>49.408236</price_dds>
+    <realPrice_BGL>37.056177</realPrice_BGL>
+    <realPrice_BGL_dds>44.4674124</realPrice_BGL_dds>
     <kkprice_BGL>51.65833</kkprice_BGL>
     <kkprice_BGL_dds>61.989996</kkprice_BGL_dds>
-    <realPrice>28.99</realPrice>
+    <realPrice>37.056177</realPrice>
     <small_picture>/poly/image/0006307141327</small_picture>
     <stokaType>1</stokaType>
     <taxCode>96032100</taxCode>
@@ -9334,11 +9401,9 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Електрически четки за зъби</articlekind>
     <articlekindUid>0006306101776</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>10517_BEU</catalog_num>
-    <code>PRM</code>
     <currency>EUR</currency>
-    <description>Специална цена, валидна само на 14.12.2026 г. и до изчерпване на наличните количества.</description>
     <ean_barcode>4211125105174</ean_barcode>
     <characteristics>
       <characteristic>
@@ -9387,13 +9452,13 @@
     <model>Beurer SC 50 splashy lemon Electric Sonic Toothbrush, up to 80,000 mov/min, 5 cleaning programs: Clean, Sensitive, Polish, Gum Care, Whiten, Pressure sensor , 2-min. timer, Incl. 2 toothbrush heads and magnetic charging plate, 22 days of battery life</model>
     <name>Електрическа четка за зъби</name>
     <picture_name>0006307141330</picture_name>
-    <price>28.99</price>
-    <price_dds>34.788</price_dds>
-    <realPrice_BGL>28.99</realPrice_BGL>
-    <realPrice_BGL_dds>34.788</realPrice_BGL_dds>
+    <price>41.17353</price>
+    <price_dds>49.408236</price_dds>
+    <realPrice_BGL>37.056177</realPrice_BGL>
+    <realPrice_BGL_dds>44.4674124</realPrice_BGL_dds>
     <kkprice_BGL>51.65833</kkprice_BGL>
     <kkprice_BGL_dds>61.989996</kkprice_BGL_dds>
-    <realPrice>28.99</realPrice>
+    <realPrice>37.056177</realPrice>
     <small_picture>/poly/image/0006307141330</small_picture>
     <stokaType>1</stokaType>
     <taxCode>96032100</taxCode>
@@ -9569,9 +9634,7 @@
     <articlekindUid>0006302441038</articlekindUid>
     <available>на склад</available>
     <catalog_num>10505_BEU</catalog_num>
-    <code>PRM</code>
     <currency>EUR</currency>
-    <description>Специална цена, валидна само на 14.12.2026 г. и до изчерпване на наличните количества.</description>
     <ean_barcode>4211125105051</ean_barcode>
     <characteristics>
       <characteristic>
@@ -9612,13 +9675,13 @@
     <model>Beurer MN3X mini trimer; For trimming and shaping eyebrow, nose and ear hairs; 2 attachments and extra comb attachment 3/6 mm; Splash-proof (IPX4)</model>
     <name>Тример</name>
     <picture_name>0006307157151</picture_name>
-    <price>9.49</price>
-    <price_dds>11.388</price_dds>
-    <realPrice_BGL>9.49</realPrice_BGL>
-    <realPrice_BGL_dds>11.388</realPrice_BGL_dds>
+    <price>13.84743</price>
+    <price_dds>16.616916</price_dds>
+    <realPrice_BGL>12.462687</realPrice_BGL>
+    <realPrice_BGL_dds>14.9552244</realPrice_BGL_dds>
     <kkprice_BGL>17.49167</kkprice_BGL>
     <kkprice_BGL_dds>20.990004</kkprice_BGL_dds>
-    <realPrice>9.49</realPrice>
+    <realPrice>12.462687</realPrice>
     <small_picture>/poly/image/0006307157151</small_picture>
     <stokaType>1</stokaType>
     <taxCode>85102000</taxCode>
@@ -9638,9 +9701,8 @@
     <articlekindUid>0006303542328</articlekindUid>
     <available>на склад</available>
     <catalog_num>10254_BEU</catalog_num>
-    <code>PRM</code>
+    <code>PRS</code>
     <currency>EUR</currency>
-    <description>Специална цена, валидна само на 14.12.2026 г. и до изчерпване на наличните количества.</description>
     <ean_barcode>4211125102548</ean_barcode>
     <characteristics>
       <characteristic>
@@ -9689,13 +9751,13 @@
     <model>Beurer MN8X rotary shaver, 360° flexible shaver head, Magnetic fixation, LED display, Waterproof (IPX7), Quick-charge function  (10 min OT; 5 min CT), Incl. charger and storage station, protective cap and cleaning brush</model>
     <name>Машинка за бръснене</name>
     <picture_name>0006306179837</picture_name>
-    <price>29.99</price>
-    <price_dds>35.988</price_dds>
-    <realPrice_BGL>29.99</realPrice_BGL>
-    <realPrice_BGL_dds>35.988</realPrice_BGL_dds>
+    <price>51</price>
+    <price_dds>61.2</price_dds>
+    <realPrice_BGL>45.9</realPrice_BGL>
+    <realPrice_BGL_dds>55.08</realPrice_BGL_dds>
     <kkprice_BGL>64.15833</kkprice_BGL>
     <kkprice_BGL_dds>76.989996</kkprice_BGL_dds>
-    <realPrice>29.99</realPrice>
+    <realPrice>45.9</realPrice>
     <small_picture>/poly/image/0006306179837</small_picture>
     <stokaType>1</stokaType>
     <taxCode>85102000</taxCode>
@@ -10682,9 +10744,7 @@
     <articlekindUid>0006303338359</articlekindUid>
     <available>на склад</available>
     <catalog_num>10443_BEU</catalog_num>
-    <code>PRM</code>
     <currency>EUR</currency>
-    <description>Специална цена, валидна само на 14.12.2026 г. и до изчерпване на наличните количества.</description>
     <ean_barcode>4211125104436</ean_barcode>
     <characteristics>
       <characteristic>
@@ -10729,13 +10789,13 @@
     <model>Beurer CM 51 Cellulite massage, Effective massage of the connective tissue, 2 level massage intensity, Ergonomic design, Individually adjustable hand strap</model>
     <name>Масажор</name>
     <picture_name>0006307094347</picture_name>
-    <price>20.99</price>
-    <price_dds>25.188</price_dds>
-    <realPrice_BGL>20.99</realPrice_BGL>
-    <realPrice_BGL_dds>25.188</realPrice_BGL_dds>
+    <price>31.95592</price>
+    <price_dds>38.347104</price_dds>
+    <realPrice_BGL>28.760328</realPrice_BGL>
+    <realPrice_BGL_dds>34.5123936</realPrice_BGL_dds>
     <kkprice_BGL>39.99167</kkprice_BGL>
     <kkprice_BGL_dds>47.990004</kkprice_BGL_dds>
-    <realPrice>20.99</realPrice>
+    <realPrice>28.760328</realPrice>
     <small_picture>/poly/image/0006307094347</small_picture>
     <stokaType>1</stokaType>
     <taxCode>90191010</taxCode>
@@ -10755,9 +10815,8 @@
     <articlekindUid>0006302420817</articlekindUid>
     <available>на склад</available>
     <catalog_num>10194_BEU</catalog_num>
-    <code>PRM</code>
+    <code>PRS</code>
     <currency>EUR</currency>
-    <description>Специална цена, валидна само на 14.12.2026 г. и до изчерпване на наличните количества.</description>
     <ean_barcode>4211125101947</ean_barcode>
     <characteristics>
       <characteristic>
@@ -10810,13 +10869,13 @@
     <model>Beurer HT 75 Automatic Hair Curler, 4-way ion outlet, 3 temperature settings: 170, 190, 210°C, Ceramic and tourmaline-coated, Smart timer</model>
     <name>Маша</name>
     <picture_name>0006306101391</picture_name>
-    <price>29.99</price>
-    <price_dds>35.988</price_dds>
-    <realPrice_BGL>29.99</realPrice_BGL>
-    <realPrice_BGL_dds>35.988</realPrice_BGL_dds>
+    <price>52.25</price>
+    <price_dds>62.7</price_dds>
+    <realPrice_BGL>47.025</realPrice_BGL>
+    <realPrice_BGL_dds>56.43</realPrice_BGL_dds>
     <kkprice_BGL>65.825</kkprice_BGL>
     <kkprice_BGL_dds>78.99</kkprice_BGL_dds>
-    <realPrice>29.99</realPrice>
+    <realPrice>47.025</realPrice>
     <small_picture>/poly/image/0006306101391</small_picture>
     <stokaType>1</stokaType>
     <taxCode>L85163200</taxCode>
@@ -10922,6 +10981,7 @@
     <catalog_num>10074_BEU</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>4211125100742</ean_barcode>
+    <expectedDelivery>16.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>220 °C</description>
@@ -11730,9 +11790,7 @@
     <articlekindUid>0006302417788</articlekindUid>
     <available>oграничено количество</available>
     <catalog_num>59115_BEU</catalog_num>
-    <code>PRM</code>
     <currency>EUR</currency>
-    <description>Специална цена, валидна само на 14.12.2026 г. и до изчерпване на наличните количества.</description>
     <ean_barcode>4211125591151</ean_barcode>
     <characteristics>
       <characteristic>
@@ -11777,13 +11835,13 @@
     <model>Beurer HC 80 Hair dryer, 2 200 W, triple ionic function, professional AC motor, 2 attachments, 3 heat settings,2 blower settings, cold air, overheating protection </model>
     <name>Сешоар</name>
     <picture_name>0006303339411</picture_name>
-    <price>28</price>
-    <price_dds>33.6</price_dds>
-    <realPrice_BGL>28</realPrice_BGL>
-    <realPrice_BGL_dds>33.6</realPrice_BGL_dds>
+    <price>41.98398</price>
+    <price_dds>50.380776</price_dds>
+    <realPrice_BGL>37.785582</realPrice_BGL>
+    <realPrice_BGL_dds>45.3426984</realPrice_BGL_dds>
     <kkprice_BGL>52.49167</kkprice_BGL>
     <kkprice_BGL_dds>62.990004</kkprice_BGL_dds>
-    <realPrice>28</realPrice>
+    <realPrice>37.785582</realPrice>
     <small_picture>/poly/image/0006303339411</small_picture>
     <stokaType>1</stokaType>
     <taxCode>85163100</taxCode>
@@ -11803,9 +11861,8 @@
     <articlekindUid>0006302417788</articlekindUid>
     <available>на склад</available>
     <catalog_num>10083_BEU</catalog_num>
-    <code>PRM</code>
+    <code>PRS</code>
     <currency>EUR</currency>
-    <description>Специална цена, валидна само на 14.12.2026 г. и до изчерпване на наличните количества.</description>
     <ean_barcode>4211125100834</ean_barcode>
     <characteristics>
       <characteristic>
@@ -11854,13 +11911,13 @@
     <model>Beurer HC 100 Excellence Hair dryer, ECO technology, lightweight and ergonomic, Slim, magnetic nozzle and diffuser, Ion function, 4 temperature and blower settings, Integrated memory function</model>
     <name>Сешоар</name>
     <picture_name>0006306084911</picture_name>
-    <price>84.99</price>
-    <price_dds>101.988</price_dds>
-    <realPrice_BGL>84.99</realPrice_BGL>
-    <realPrice_BGL_dds>101.988</realPrice_BGL_dds>
+    <price>127.22</price>
+    <price_dds>152.664</price_dds>
+    <realPrice_BGL>114.498</realPrice_BGL>
+    <realPrice_BGL_dds>137.3976</realPrice_BGL_dds>
     <kkprice_BGL>158.325</kkprice_BGL>
     <kkprice_BGL_dds>189.99</kkprice_BGL_dds>
-    <realPrice>84.99</realPrice>
+    <realPrice>114.498</realPrice>
     <small_picture>/poly/image/0006306084911</small_picture>
     <stokaType>1</stokaType>
     <taxCode>85163100</taxCode>
@@ -11956,9 +12013,7 @@
     <articlekindUid>0006303338370</articlekindUid>
     <available>на склад</available>
     <catalog_num>58417_BEU</catalog_num>
-    <code>PRM</code>
     <currency>EUR</currency>
-    <description>Специална цена, валидна само на 14.12.2026 г. и до изчерпване на наличните количества.</description>
     <ean_barcode>4211125584177</ean_barcode>
     <characteristics>
       <characteristic>
@@ -12007,13 +12062,13 @@
     <model>Beurer FC 41 Deep pore cleanser, vacuum technology, LCD display, 3 attachments, 5 speed levels, for all skin types</model>
     <name>Уред за лице</name>
     <picture_name>0006303683056</picture_name>
-    <price>14.99</price>
-    <price_dds>17.988</price_dds>
-    <realPrice_BGL>14.99</realPrice_BGL>
-    <realPrice_BGL_dds>17.988</realPrice_BGL_dds>
+    <price>23.50525</price>
+    <price_dds>28.2063</price_dds>
+    <realPrice_BGL>21.154725</realPrice_BGL>
+    <realPrice_BGL_dds>25.38567</realPrice_BGL_dds>
     <kkprice_BGL>29.575</kkprice_BGL>
     <kkprice_BGL_dds>35.49</kkprice_BGL_dds>
-    <realPrice>14.99</realPrice>
+    <realPrice>21.154725</realPrice>
     <small_picture>/poly/image/0006303683056</small_picture>
     <stokaType>1</stokaType>
     <taxCode>85098000</taxCode>
@@ -12187,6 +12242,7 @@
     <catalog_num>10485_BEU</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>4211125104856</ean_barcode>
+    <expectedDelivery>16.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>Deep-pore cleansing for nourished facial skin as the brush heads rotate in opposite directions</description>
@@ -12331,9 +12387,7 @@
     <articlekindUid>0006303338370</articlekindUid>
     <available>на склад</available>
     <catalog_num>60503_BEU</catalog_num>
-    <code>PRM</code>
     <currency>EUR</currency>
-    <description>Специална цена, валидна само на 14.12.2026 г. и до изчерпване на наличните количества.</description>
     <ean_barcode>4211125605032</ean_barcode>
     <characteristics>
       <characteristic>
@@ -12370,13 +12424,13 @@
     <model>Beurer FS 60 Facial Sauna and Steam Inhaler, 3-in-1: facial cleansing, aromatherapy and inhalation, 2 output levels, measuring cup</model>
     <name>Сауна</name>
     <picture_name>0006303861068</picture_name>
-    <price>23.99</price>
-    <price_dds>28.788</price_dds>
-    <realPrice_BGL>23.99</realPrice_BGL>
-    <realPrice_BGL_dds>28.788</realPrice_BGL_dds>
+    <price>34.03206</price>
+    <price_dds>40.838472</price_dds>
+    <realPrice_BGL>30.628854</realPrice_BGL>
+    <realPrice_BGL_dds>36.7546248</realPrice_BGL_dds>
     <kkprice_BGL>43.325</kkprice_BGL>
     <kkprice_BGL_dds>51.99</kkprice_BGL_dds>
-    <realPrice>23.99</realPrice>
+    <realPrice>30.628854</realPrice>
     <small_picture>/poly/image/0006303861068</small_picture>
     <stokaType>1</stokaType>
     <taxCode>85098000</taxCode>
@@ -12463,9 +12517,7 @@
     <articlekindUid>0006303338370</articlekindUid>
     <available>oграничено количество</available>
     <catalog_num>60512_BEU</catalog_num>
-    <code>PRM</code>
     <currency>EUR</currency>
-    <description>Специална цена, валидна само на 14.12.2026 г. и до изчерпване на наличните количества.</description>
     <ean_barcode>4211125605124</ean_barcode>
     <characteristics>
       <characteristic>
@@ -12522,13 +12574,13 @@
     <model>Beurer FC 55 Powered body brush,2 attachments, 2 speeds,water-resistant,Lithium-ion battery,removable handle</model>
     <name>Четка за тяло</name>
     <picture_name>0006303339369</picture_name>
-    <price>27.99</price>
-    <price_dds>33.588</price_dds>
-    <realPrice_BGL>27.99</realPrice_BGL>
-    <realPrice_BGL_dds>33.588</realPrice_BGL_dds>
+    <price>45.71839</price>
+    <price_dds>54.862068</price_dds>
+    <realPrice_BGL>41.146551</realPrice_BGL>
+    <realPrice_BGL_dds>49.3758612</realPrice_BGL_dds>
     <kkprice_BGL>57.49167</kkprice_BGL>
     <kkprice_BGL_dds>68.990004</kkprice_BGL_dds>
-    <realPrice>27.99</realPrice>
+    <realPrice>41.146551</realPrice>
     <small_picture>/poly/image/0006303339369</small_picture>
     <stokaType>1</stokaType>
     <taxCode>85098000</taxCode>
@@ -12718,7 +12770,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Кафемашини</articlekind>
     <articlekindUid>0006302209440</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>EA829810</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>0010942218371</ean_barcode>
@@ -17310,7 +17362,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Кафемелачки</articlekind>
     <articlekindUid>0006302561099</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>GVX242</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3045388132308</ean_barcode>
@@ -17820,7 +17872,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Електрически четки за коса</articlekind>
     <articlekindUid>0006302441140</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>CF9540F0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040062739</ean_barcode>
@@ -19724,7 +19776,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Маши за коса</articlekind>
     <articlekindUid>0006302420817</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>CF3460F0</catalog_num>
     <code>PRS</code>
     <currency>EUR</currency>
@@ -21264,7 +21316,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Преси за коса</articlekind>
     <articlekindUid>0006302420567</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>SF323LF0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040084939</ean_barcode>
@@ -22820,7 +22872,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Сешоари</articlekind>
     <articlekindUid>0006302417788</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>CV1814E0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040099728</ean_barcode>
@@ -24026,7 +24078,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Тримери</articlekind>
     <articlekindUid>0006302441038</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>TN3651F0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040082133</ean_barcode>
@@ -24263,7 +24315,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Парочистачки</articlekind>
     <articlekindUid>0006302920330</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>RY6555WH</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3221614001963</ean_barcode>
@@ -26818,7 +26870,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Прахосмукачки</articlekind>
     <articlekindUid>0006302021254</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>RH2038WO</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3221616048027</ean_barcode>
@@ -29718,7 +29770,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Прахосмукачки</articlekind>
     <articlekindUid>0006302021254</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>RO7C89E0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3221616196216</ean_barcode>
@@ -30677,7 +30729,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Прахосмукачки</articlekind>
     <articlekindUid>0006302021254</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>RO3786EA</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3221610134603</ean_barcode>
@@ -31292,7 +31344,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Прахосмукачки</articlekind>
     <articlekindUid>0006302021254</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>RO2910EA</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3221614007255</ean_barcode>
@@ -33287,7 +33339,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Вентилаторни печки</articlekind>
     <articlekindUid>0006302561932</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>CO3035F1</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040038451</ean_barcode>
@@ -44925,7 +44977,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Кани</articlekind>
     <articlekindUid>0006302419867</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>KI772D38</catalog_num>
     <code>PRS</code>
     <currency>EUR</currency>
@@ -45707,7 +45759,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Месомелачки</articlekind>
     <articlekindUid>0006302560982</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>NE463138</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3045380023239</ean_barcode>
@@ -48381,7 +48433,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Парогенератори</articlekind>
     <articlekindUid>0006302421151</articlekindUid>
-    <available>oграничено количество</available>
+    <available>очаква се</available>
     <catalog_num>SV8111E0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040086216</ean_barcode>
@@ -51797,7 +51849,7 @@
         <name>Пулверизатор</name>
       </characteristic>
       <characteristic>
-        <description>Ceramic</description>
+        <description>MicroSteam 200</description>
         <name>Покритие на плочaта</name>
       </characteristic>
       <characteristic>
@@ -52143,7 +52195,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Ютии</articlekind>
     <articlekindUid>0006302419835</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>FV9848E0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040071526</ean_barcode>
@@ -57286,7 +57338,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Уреди за здравословно готвене</articlekind>
     <articlekindUid>0006303765245</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>EY922DE0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3045380028753</ean_barcode>
@@ -58344,7 +58396,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Хлебопекарни</articlekind>
     <articlekindUid>0006302419748</articlekindUid>
-    <available>на склад</available>
+    <available>с поръчка</available>
     <catalog_num>PF220838</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3045385783404, 3045385783404</ean_barcode>
@@ -59443,7 +59495,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Електронни кантари</articlekind>
     <articlekindUid>0006302560952</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>PP1330V0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040081532</ean_barcode>
