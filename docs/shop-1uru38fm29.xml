@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<products generated_at="2026-12-19T07:18:14Z" count="757" duplicates_skipped="0">
+<products generated_at="2026-12-20T07:28:15Z" count="757" duplicates_skipped="0">
   <product>
     <source_vendor_id>0006303338471</source_vendor_id>
     <source_group_id>0006303337959</source_group_id>
@@ -15196,6 +15196,7 @@
     <catalog_num>XP350AE0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>-</ean_barcode>
+    <expectedDelivery>23.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>Espresso</description>
@@ -17755,6 +17756,7 @@
     <catalog_num>CF9520F0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040062722</ean_barcode>
+    <expectedDelivery>23.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>1000 W</description>
@@ -26983,6 +26985,7 @@
     <catalog_num>RH5A32E0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3221616176539</ean_barcode>
+    <expectedDelivery>23.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>Handheld</description>
@@ -48686,6 +48689,7 @@
     <catalog_num>SV4111E0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040090114</ean_barcode>
+    <expectedDelivery>23.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>2200 W</description>
@@ -49527,6 +49531,7 @@
     <catalog_num>DT9920F0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040097885</ean_barcode>
+    <expectedDelivery>23.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>1400 W</description>
@@ -50457,6 +50462,7 @@
     <catalog_num>FV5735E0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040074534</ean_barcode>
+    <expectedDelivery>23.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>2500 W</description>
@@ -51490,6 +51496,7 @@
     <catalog_num>FV6675E0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040094143</ean_barcode>
+    <expectedDelivery>23.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>2600 W</description>
@@ -52611,6 +52618,7 @@
     <catalog_num>FV6820E0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040078105</ean_barcode>
+    <expectedDelivery>23.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>2800 W</description>
@@ -52706,6 +52714,7 @@
     <catalog_num>FV8066E0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040086490</ean_barcode>
+    <expectedDelivery>23.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>3000 W</description>
@@ -57111,6 +57120,7 @@
     <catalog_num>EY9478E0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3045380407893</ean_barcode>
+    <expectedDelivery>23.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>2700 W</description>
@@ -57706,6 +57716,7 @@
     <catalog_num>FF203130</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3045386381890</ean_barcode>
+    <expectedDelivery>23.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>1600 W</description>
@@ -59258,6 +59269,7 @@
     <catalog_num>PP1900V0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040095423</ean_barcode>
+    <expectedDelivery>23.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>Personal</description>
@@ -59329,6 +59341,7 @@
     <catalog_num>PP1600V0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040082355</ean_barcode>
+    <expectedDelivery>23.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>Personal</description>
