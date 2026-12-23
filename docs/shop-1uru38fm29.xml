@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<products generated_at="2026-12-22T08:19:39Z" count="757" duplicates_skipped="0">
+<products generated_at="2026-12-23T08:09:52Z" count="757" duplicates_skipped="0">
   <product>
     <source_vendor_id>0006303338471</source_vendor_id>
     <source_group_id>0006303337959</source_group_id>
@@ -293,77 +293,6 @@
     <articlekind>Електронни кантари</articlekind>
     <articlekindUid>0006302560952</articlekindUid>
     <available>на склад</available>
-    <catalog_num>74909_BEU</catalog_num>
-    <currency>EUR</currency>
-    <ean_barcode>4211125749095</ean_barcode>
-    <characteristics>
-      <characteristic>
-        <description>Diagnostic</description>
-        <name>Вид</name>
-      </characteristic>
-      <characteristic>
-        <description>180.0 kg</description>
-        <name>Капацитет, kg</name>
-      </characteristic>
-      <characteristic>
-        <description>100 g</description>
-        <name>Точност, g</name>
-      </characteristic>
-      <characteristic>
-        <description>Blue illuminated LCD display</description>
-        <name>LCD дисплей</name>
-      </characteristic>
-      <characteristic>
-        <description>Quick Start, Automatic switch-off, overload indicator</description>
-        <name>Автоматично включване/изключване</name>
-      </characteristic>
-      <characteristic>
-        <description>Weight, body fat, body water, muscle percentage, bone mass and BMR calorie display</description>
-        <name>Други функции</name>
-      </characteristic>
-      <characteristic>
-        <description>Glass</description>
-        <name>Материал</name>
-      </characteristic>
-      <characteristic>
-        <description>Black</description>
-        <name>Цвят</name>
-      </characteristic>
-      <characteristic>
-        <description>Digit size: 34 mm; 5 activity levels; User memory spaces: 10; 2 x 3 V CR2032 batteries</description>
-        <name>Други</name>
-      </characteristic>
-    </characteristics>
-    <id>0006303934415</id>
-    <kkprice>24.99167</kkprice>
-    <model>Beurer BF 180 diagnostic bathroom scale; Blue illuminated LCD display; Digit size: 34 mm; Weight, body fat, body water, muscle percentage, bone mass and BMR calorie display, With BMI calculation; 180 kg</model>
-    <name>Везна</name>
-    <picture_name>0006303934415</picture_name>
-    <price>20.22</price>
-    <price_dds>24.264</price_dds>
-    <realPrice_BGL>18.198</realPrice_BGL>
-    <realPrice_BGL_dds>21.8376</realPrice_BGL_dds>
-    <kkprice_BGL>24.99167</kkprice_BGL>
-    <kkprice_BGL_dds>29.990004</kkprice_BGL_dds>
-    <realPrice>18.198</realPrice>
-    <small_picture>/poly/image/0006303934415</small_picture>
-    <stokaType>1</stokaType>
-    <taxCode>84231090</taxCode>
-    <vendorName>BEURER</vendorName>
-    <picture_url>https://polycomp.bg/poly/image/0006303934415?scale=false</picture_url>
-    <document_url>https://polycomp.bg/poly/document/0006303934415</document_url>
-  </product>
-  <product>
-    <source_vendor_id>0006303338471</source_vendor_id>
-    <source_group_id>0006303337959</source_group_id>
-    <source_group_name>BEURER уреди за здраве и красота</source_group_name>
-    <source_subgroup_id>0006303337965</source_subgroup_id>
-    <source_subgroup_name>Уреди за дома</source_subgroup_name>
-    <articleMainkind>Уреди за здраве и красота</articleMainkind>
-    <articleMainkindUid>H_B</articleMainkindUid>
-    <articlekind>Електронни кантари</articlekind>
-    <articlekindUid>0006302560952</articlekindUid>
-    <available>на склад</available>
     <catalog_num>10054_BEU</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>4211125100544</ean_barcode>
@@ -423,6 +352,77 @@
     <vendorName>BEURER</vendorName>
     <picture_url>https://polycomp.bg/poly/image/0006306101456?scale=false</picture_url>
     <document_url>https://polycomp.bg/poly/document/0006306101456</document_url>
+  </product>
+  <product>
+    <source_vendor_id>0006303338471</source_vendor_id>
+    <source_group_id>0006303337959</source_group_id>
+    <source_group_name>BEURER уреди за здраве и красота</source_group_name>
+    <source_subgroup_id>0006303337965</source_subgroup_id>
+    <source_subgroup_name>Уреди за дома</source_subgroup_name>
+    <articleMainkind>Уреди за здраве и красота</articleMainkind>
+    <articleMainkindUid>H_B</articleMainkindUid>
+    <articlekind>Електронни кантари</articlekind>
+    <articlekindUid>0006302560952</articlekindUid>
+    <available>на склад</available>
+    <catalog_num>74909_BEU</catalog_num>
+    <currency>EUR</currency>
+    <ean_barcode>4211125749095</ean_barcode>
+    <characteristics>
+      <characteristic>
+        <description>Diagnostic</description>
+        <name>Вид</name>
+      </characteristic>
+      <characteristic>
+        <description>180.0 kg</description>
+        <name>Капацитет, kg</name>
+      </characteristic>
+      <characteristic>
+        <description>100 g</description>
+        <name>Точност, g</name>
+      </characteristic>
+      <characteristic>
+        <description>Blue illuminated LCD display</description>
+        <name>LCD дисплей</name>
+      </characteristic>
+      <characteristic>
+        <description>Quick Start, Automatic switch-off, overload indicator</description>
+        <name>Автоматично включване/изключване</name>
+      </characteristic>
+      <characteristic>
+        <description>Weight, body fat, body water, muscle percentage, bone mass and BMR calorie display</description>
+        <name>Други функции</name>
+      </characteristic>
+      <characteristic>
+        <description>Glass</description>
+        <name>Материал</name>
+      </characteristic>
+      <characteristic>
+        <description>Black</description>
+        <name>Цвят</name>
+      </characteristic>
+      <characteristic>
+        <description>Digit size: 34 mm; 5 activity levels; User memory spaces: 10; 2 x 3 V CR2032 batteries</description>
+        <name>Други</name>
+      </characteristic>
+    </characteristics>
+    <id>0006303934415</id>
+    <kkprice>24.99167</kkprice>
+    <model>Beurer BF 180 diagnostic bathroom scale; Blue illuminated LCD display; Digit size: 34 mm; Weight, body fat, body water, muscle percentage, bone mass and BMR calorie display, With BMI calculation; 180 kg</model>
+    <name>Везна</name>
+    <picture_name>0006303934415</picture_name>
+    <price>20.22</price>
+    <price_dds>24.264</price_dds>
+    <realPrice_BGL>18.198</realPrice_BGL>
+    <realPrice_BGL_dds>21.8376</realPrice_BGL_dds>
+    <kkprice_BGL>24.99167</kkprice_BGL>
+    <kkprice_BGL_dds>29.990004</kkprice_BGL_dds>
+    <realPrice>18.198</realPrice>
+    <small_picture>/poly/image/0006303934415</small_picture>
+    <stokaType>1</stokaType>
+    <taxCode>84231090</taxCode>
+    <vendorName>BEURER</vendorName>
+    <picture_url>https://polycomp.bg/poly/image/0006303934415?scale=false</picture_url>
+    <document_url>https://polycomp.bg/poly/document/0006303934415</document_url>
   </product>
   <product>
     <source_vendor_id>0006303338471</source_vendor_id>
@@ -6030,75 +6030,6 @@
     <articlekind>Термоподложки</articlekind>
     <articlekindUid>0006303338355</articlekindUid>
     <available>с поръчка</available>
-    <catalog_num>42400_BEU</catalog_num>
-    <code>PRM</code>
-    <currency>EUR</currency>
-    <description>Специална цена. Валидност до 31.12.2026г. или до изчерпване на складовите наличности.</description>
-    <ean_barcode>4211125424008</ean_barcode>
-    <characteristics>
-      <characteristic>
-        <description>Heated overblanket</description>
-        <name>Тип</name>
-      </characteristic>
-      <characteristic>
-        <description>6 temperature settings, Electronic temperature regulation</description>
-        <name>Настройки на температура</name>
-      </characteristic>
-      <characteristic>
-        <description>-</description>
-        <name>Функция бързо загряване</name>
-      </characteristic>
-      <characteristic>
-        <description>-</description>
-        <name>Функция масаж</name>
-      </characteristic>
-      <characteristic>
-        <description>After approx. 3 hours</description>
-        <name>Автоматично изключване</name>
-      </characteristic>
-      <characteristic>
-        <description>Fleece</description>
-        <name>Материал</name>
-      </characteristic>
-      <characteristic>
-        <description>Taupe</description>
-        <name>Цвят</name>
-      </characteristic>
-      <characteristic>
-        <description>Cover: machine-washable at 30°C, Illuminated function display, Beurer safety system (BSS), Product dimensions: 180 x 130 cm</description>
-        <name>Други</name>
-      </characteristic>
-    </characteristics>
-    <id>0006303440357</id>
-    <kkprice>75.825</kkprice>
-    <model>Beurer HD 75 Cosy Taupe Heated Overblanket; 6 temperature;auto switch-off 3 hours; removable switch; washable at 30°, Oko-Tex 100; 180(L)x130(W)cm</model>
-    <name>Термоподложка</name>
-    <picture_name>0006303440357</picture_name>
-    <price>48.45</price>
-    <price_dds>58.14</price_dds>
-    <realPrice_BGL>48.45</realPrice_BGL>
-    <realPrice_BGL_dds>58.14</realPrice_BGL_dds>
-    <kkprice_BGL>75.825</kkprice_BGL>
-    <kkprice_BGL_dds>90.99</kkprice_BGL_dds>
-    <realPrice>48.45</realPrice>
-    <small_picture>/poly/image/0006303440357</small_picture>
-    <stokaType>1</stokaType>
-    <taxCode>94049090</taxCode>
-    <vendorName>BEURER</vendorName>
-    <picture_url>https://polycomp.bg/poly/image/0006303440357?scale=false</picture_url>
-    <document_url>https://polycomp.bg/poly/document/0006303440357</document_url>
-  </product>
-  <product>
-    <source_vendor_id>0006303338471</source_vendor_id>
-    <source_group_id>0006303337959</source_group_id>
-    <source_group_name>BEURER уреди за здраве и красота</source_group_name>
-    <source_subgroup_id>0006303337965</source_subgroup_id>
-    <source_subgroup_name>Уреди за дома</source_subgroup_name>
-    <articleMainkind>Уреди за здраве и красота</articleMainkind>
-    <articleMainkindUid>H_B</articleMainkindUid>
-    <articlekind>Термоподложки</articlekind>
-    <articlekindUid>0006303338355</articlekindUid>
-    <available>с поръчка</available>
     <catalog_num>40069_BEU</catalog_num>
     <code>PRM</code>
     <currency>EUR</currency>
@@ -6156,6 +6087,75 @@
     <vendorName>BEURER</vendorName>
     <picture_url>https://polycomp.bg/poly/image/0006307323717?scale=false</picture_url>
     <document_url>https://polycomp.bg/poly/document/0006307323717</document_url>
+  </product>
+  <product>
+    <source_vendor_id>0006303338471</source_vendor_id>
+    <source_group_id>0006303337959</source_group_id>
+    <source_group_name>BEURER уреди за здраве и красота</source_group_name>
+    <source_subgroup_id>0006303337965</source_subgroup_id>
+    <source_subgroup_name>Уреди за дома</source_subgroup_name>
+    <articleMainkind>Уреди за здраве и красота</articleMainkind>
+    <articleMainkindUid>H_B</articleMainkindUid>
+    <articlekind>Термоподложки</articlekind>
+    <articlekindUid>0006303338355</articlekindUid>
+    <available>с поръчка</available>
+    <catalog_num>42400_BEU</catalog_num>
+    <code>PRM</code>
+    <currency>EUR</currency>
+    <description>Специална цена. Валидност до 31.12.2026г. или до изчерпване на складовите наличности.</description>
+    <ean_barcode>4211125424008</ean_barcode>
+    <characteristics>
+      <characteristic>
+        <description>Heated overblanket</description>
+        <name>Тип</name>
+      </characteristic>
+      <characteristic>
+        <description>6 temperature settings, Electronic temperature regulation</description>
+        <name>Настройки на температура</name>
+      </characteristic>
+      <characteristic>
+        <description>-</description>
+        <name>Функция бързо загряване</name>
+      </characteristic>
+      <characteristic>
+        <description>-</description>
+        <name>Функция масаж</name>
+      </characteristic>
+      <characteristic>
+        <description>After approx. 3 hours</description>
+        <name>Автоматично изключване</name>
+      </characteristic>
+      <characteristic>
+        <description>Fleece</description>
+        <name>Материал</name>
+      </characteristic>
+      <characteristic>
+        <description>Taupe</description>
+        <name>Цвят</name>
+      </characteristic>
+      <characteristic>
+        <description>Cover: machine-washable at 30°C, Illuminated function display, Beurer safety system (BSS), Product dimensions: 180 x 130 cm</description>
+        <name>Други</name>
+      </characteristic>
+    </characteristics>
+    <id>0006303440357</id>
+    <kkprice>75.825</kkprice>
+    <model>Beurer HD 75 Cosy Taupe Heated Overblanket; 6 temperature;auto switch-off 3 hours; removable switch; washable at 30°, Oko-Tex 100; 180(L)x130(W)cm</model>
+    <name>Термоподложка</name>
+    <picture_name>0006303440357</picture_name>
+    <price>48.45</price>
+    <price_dds>58.14</price_dds>
+    <realPrice_BGL>48.45</realPrice_BGL>
+    <realPrice_BGL_dds>58.14</realPrice_BGL_dds>
+    <kkprice_BGL>75.825</kkprice_BGL>
+    <kkprice_BGL_dds>90.99</kkprice_BGL_dds>
+    <realPrice>48.45</realPrice>
+    <small_picture>/poly/image/0006303440357</small_picture>
+    <stokaType>1</stokaType>
+    <taxCode>94049090</taxCode>
+    <vendorName>BEURER</vendorName>
+    <picture_url>https://polycomp.bg/poly/image/0006303440357?scale=false</picture_url>
+    <document_url>https://polycomp.bg/poly/document/0006303440357</document_url>
   </product>
   <product>
     <source_vendor_id>0006303338471</source_vendor_id>
@@ -6264,7 +6264,7 @@
         <name>Автоматично изключване</name>
       </characteristic>
       <characteristic>
-        <description>Fleece; Breathable</description>
+        <description>Breathable, snuggly and skin-friendly, Top side: fleece / underside: fleece</description>
         <name>Материал</name>
       </characteristic>
       <characteristic>
@@ -17753,7 +17753,7 @@
     <catalog_num>CF9520F0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040062722</ean_barcode>
-    <expectedDelivery>23.12.2026</expectedDelivery>
+    <expectedDelivery>24.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>1000 W</description>
@@ -18183,7 +18183,6 @@
     <articlekindUid>0006302441140</articlekindUid>
     <available>с поръчка</available>
     <catalog_num>CF6320F0</catalog_num>
-    <code>PRS</code>
     <currency>EUR</currency>
     <ean_barcode>3121040087121</ean_barcode>
     <characteristics>
@@ -18871,7 +18870,6 @@
     <articlekindUid>0006302441140</articlekindUid>
     <available>с поръчка</available>
     <catalog_num>UB9820E0</catalog_num>
-    <code>PRS</code>
     <currency>EUR</currency>
     <ean_barcode>3121040094679</ean_barcode>
     <characteristics>
@@ -19119,7 +19117,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Епилатори</articlekind>
     <articlekindUid>0006302420553</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>EP1110F1</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040068229</ean_barcode>
@@ -19743,7 +19741,6 @@
     <articlekindUid>0006302420817</articlekindUid>
     <available>с поръчка</available>
     <catalog_num>CF3460F0</catalog_num>
-    <code>PRS</code>
     <currency>EUR</currency>
     <ean_barcode>3121040060155</ean_barcode>
     <characteristics>
@@ -20050,6 +20047,7 @@
     <catalog_num>CF2133F0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040084649</ean_barcode>
+    <expectedDelivery>24.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>180° C</description>
@@ -22991,6 +22989,7 @@
     <catalog_num>CV5940F0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040080641</ean_barcode>
+    <expectedDelivery>24.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>2400 W</description>
@@ -23289,7 +23288,6 @@
     <articlekindUid>0006302417788</articlekindUid>
     <available>с поръчка</available>
     <catalog_num>HY8530E0</catalog_num>
-    <code>PRS</code>
     <currency>EUR</currency>
     <ean_barcode>3121040095379</ean_barcode>
     <characteristics>
@@ -23363,7 +23361,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Сешоари</articlekind>
     <articlekindUid>0006302417788</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>HY9430E0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3045380402782</ean_barcode>
@@ -33059,6 +33057,7 @@
     <catalog_num>IN7021F0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040098240</ean_barcode>
+    <expectedDelivery>24.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>Handheld</description>
@@ -33438,7 +33437,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Влагоабсорбатори</articlekind>
     <articlekindUid>0006303332239</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>DH5250F0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040093603</ean_barcode>
@@ -38413,7 +38412,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Кухненски прибори</articlekind>
     <articlekindUid>0006302418414</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>2745312</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3168430081291</ean_barcode>
@@ -39717,7 +39716,7 @@
         <name>Х-ка 2</name>
       </characteristic>
       <characteristic>
-        <description>Health &amp;amp; safety: Non-stick coating free from PFOA, lead, and cadmium</description>
+        <description>Health &amp;amp; safety: Non-stick coating, lead, and cadmium</description>
         <name>Х-ка 3</name>
       </characteristic>
       <characteristic>
@@ -41751,7 +41750,7 @@
         <name>Х-ка 1</name>
       </characteristic>
       <characteristic>
-        <description>Titanium non-stick coating, PFOA free</description>
+        <description>Titanium non-stick coating</description>
         <name>Х-ка 2</name>
       </characteristic>
       <characteristic>
@@ -41810,7 +41809,7 @@
         <name>Х-ка 1</name>
       </characteristic>
       <characteristic>
-        <description>Titanium non-stick coating, PFOA free</description>
+        <description>Titanium non-stick coating</description>
         <name>Х-ка 2</name>
       </characteristic>
       <characteristic>
@@ -41866,7 +41865,7 @@
         <name>Х-ка 1</name>
       </characteristic>
       <characteristic>
-        <description>Titanium non-stick coating, PFOA free</description>
+        <description>Titanium non-stick coating</description>
         <name>Х-ка 2</name>
       </characteristic>
       <characteristic>
@@ -46461,7 +46460,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Пасатори</articlekind>
     <articlekindUid>0006302420639</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>HB533138</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3016667242728</ean_barcode>
@@ -48543,7 +48542,7 @@
     </characteristics>
     <id>0006306039175</id>
     <kkprice>163.83333</kkprice>
-    <model>Tefal SV8111E0 EXPRESS POWER, non boiler, blue, 2800W, 2min heat up - manual setting - pump pressure 6.2 bars - 120g/min - steam boost 430g/min - DAC soleplate - removable water tank 1,8L - auto off - eco - lock system - removable anti calc</model>
+    <model>Tefal SV8111E0 EXPRESS POWER, non boiler, blue, 2800W, 2min heat up - manual setting - pump pressure 6.2 bars - 120g/min - steam boost 430g/min - DAC soleplate - removable water tank 1,8L - auto off - lock system - removable anti calc</model>
     <name>Парогенератор</name>
     <picture_name>0006306039175</picture_name>
     <price>151.40207</price>
@@ -50456,7 +50455,7 @@
     <catalog_num>FV5735E0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040074534</ean_barcode>
-    <expectedDelivery>23.12.2026</expectedDelivery>
+    <expectedDelivery>24.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>2500 W</description>
@@ -53766,7 +53765,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Барбекюта - електрически</articlekind>
     <articlekindUid>0006302560974</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>GC750D30</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3168430296053</ean_barcode>
@@ -54633,7 +54632,7 @@
     </characteristics>
     <id>0006307060998</id>
     <kkprice>110</kkprice>
-    <model>Tefal CY505EE0 Epc Fast Mc Eco Pack Eu</model>
+    <model>Tefal CY505EE0 Epc Fast Mc</model>
     <name>Мултикукър</name>
     <picture_name>0006307060998</picture_name>
     <price>104.62137</price>
