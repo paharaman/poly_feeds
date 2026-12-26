@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<products generated_at="2026-12-25T08:26:15Z" count="757" duplicates_skipped="0">
+<products generated_at="2026-12-26T08:00:58Z" count="757" duplicates_skipped="0">
   <product>
     <source_vendor_id>0006303338471</source_vendor_id>
     <source_group_id>0006303337959</source_group_id>
@@ -17753,7 +17753,6 @@
     <catalog_num>CF9520F0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040062722</ean_barcode>
-    <expectedDelivery>25.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>1000 W</description>
@@ -50455,7 +50454,7 @@
     <catalog_num>FV5735E0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040074534</ean_barcode>
-    <expectedDelivery>25.12.2026</expectedDelivery>
+    <expectedDelivery>31.12.2026</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>2500 W</description>
