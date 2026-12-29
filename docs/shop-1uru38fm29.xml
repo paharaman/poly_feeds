@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<products generated_at="2026-12-28T09:09:57Z" count="757" duplicates_skipped="0">
+<products generated_at="2026-12-29T08:59:44Z" count="757" duplicates_skipped="0">
   <product>
     <source_vendor_id>0006303338471</source_vendor_id>
     <source_group_id>0006303337959</source_group_id>
@@ -3089,7 +3089,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Масажори</articlekind>
     <articlekindUid>0006303338359</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>10420_BEU</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>4211125104207</ean_barcode>
@@ -4225,7 +4225,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Масажори</articlekind>
     <articlekindUid>0006303338359</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>63705_BEU</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>4211125637057</ean_barcode>
@@ -6236,7 +6236,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Термоподложки</articlekind>
     <articlekindUid>0006303338355</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>30083_BEU</catalog_num>
     <code>PRM</code>
     <currency>EUR</currency>
@@ -22457,7 +22457,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Сешоари</articlekind>
     <articlekindUid>0006302417788</articlekindUid>
-    <available>на склад</available>
+    <available>с поръчка</available>
     <catalog_num>CV1801F0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040087633</ean_barcode>
@@ -34509,7 +34509,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Кухненски прибори</articlekind>
     <articlekindUid>0006302418414</articlekindUid>
-    <available>на склад</available>
+    <available>с поръчка</available>
     <catalog_num>K2219255</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3168430323223</ean_barcode>
@@ -42197,7 +42197,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Съдове за готвене</articlekind>
     <articlekindUid>0006302418156</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>B5690653</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3168430316485</ean_barcode>
@@ -47102,7 +47102,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Чопъри</articlekind>
     <articlekindUid>0006302561106</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>MQ740HF0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3045380403536</ean_barcode>
@@ -53142,7 +53142,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Барбекюта - електрически</articlekind>
     <articlekindUid>0006302560974</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>GC5108E0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3045380028326</ean_barcode>
