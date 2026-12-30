@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<products generated_at="2026-12-29T08:59:44Z" count="757" duplicates_skipped="0">
+<products generated_at="2026-12-30T08:53:37Z" count="757" duplicates_skipped="0">
   <product>
     <source_vendor_id>0006303338471</source_vendor_id>
     <source_group_id>0006303337959</source_group_id>
@@ -789,7 +789,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Електронни кантари</articlekind>
     <articlekindUid>0006302560952</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>74860_BEU</catalog_num>
     <code>PRM</code>
     <currency>EUR</currency>
@@ -1075,7 +1075,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Електронни кантари</articlekind>
     <articlekindUid>0006302560952</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>74400_BEU</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>4211125744007</ean_barcode>
@@ -3089,7 +3089,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Масажори</articlekind>
     <articlekindUid>0006303338359</articlekindUid>
-    <available>с поръчка</available>
+    <available>oграничено количество</available>
     <catalog_num>10420_BEU</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>4211125104207</ean_barcode>
@@ -3653,7 +3653,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Масажори</articlekind>
     <articlekindUid>0006303338359</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>10695_BEU</catalog_num>
     <code>PRM</code>
     <currency>EUR</currency>
@@ -7158,16 +7158,16 @@
     <model>Beurer PP 220 Sammy Large heating mat for dogs and cats; Proven safety; Integrated bite protection on the power cable&amp;protected heating element; Machine-washable cover and waterproof heating element</model>
     <name>Термоподложка</name>
     <picture_name>0006307185859</picture_name>
-    <price>48.03051</price>
-    <price_dds>57.636612</price_dds>
-    <realPrice_BGL>43.227459</realPrice_BGL>
-    <realPrice_BGL_dds>51.8729508</realPrice_BGL_dds>
+    <price>49.84087</price>
+    <price_dds>59.809044</price_dds>
+    <realPrice_BGL>44.856783</realPrice_BGL>
+    <realPrice_BGL_dds>53.8281396</realPrice_BGL_dds>
     <kkprice_BGL>60.825</kkprice_BGL>
     <kkprice_BGL_dds>72.99</kkprice_BGL_dds>
-    <realPrice>43.227459</realPrice>
+    <realPrice>44.856783</realPrice>
     <small_picture>/poly/image/0006307185859</small_picture>
     <stokaType>1</stokaType>
-    <taxCode>63079010</taxCode>
+    <taxCode>94049090</taxCode>
     <vendorName>BEURER</vendorName>
     <picture_url>https://polycomp.bg/poly/image/0006307185859?scale=false</picture_url>
     <document_url>https://polycomp.bg/poly/document/0006307185859</document_url>
@@ -8660,16 +8660,16 @@
     <model>Beurer HT 10 Ionic detangling brush,operating display</model>
     <name>Електрическа четка за коса</name>
     <picture_name>0006303339423</picture_name>
-    <price>13.68228</price>
-    <price_dds>16.418736</price_dds>
-    <realPrice_BGL>12.314052</realPrice_BGL>
-    <realPrice_BGL_dds>14.7768624</realPrice_BGL_dds>
+    <price>13.68229</price>
+    <price_dds>16.418748</price_dds>
+    <realPrice_BGL>12.314061</realPrice_BGL>
+    <realPrice_BGL_dds>14.7768732</realPrice_BGL_dds>
     <kkprice_BGL>17.15833</kkprice_BGL>
     <kkprice_BGL_dds>20.589996</kkprice_BGL_dds>
-    <realPrice>12.314052</realPrice>
+    <realPrice>12.314061</realPrice>
     <small_picture>/poly/image/0006303339423</small_picture>
     <stokaType>1</stokaType>
-    <taxCode>96032100</taxCode>
+    <taxCode>96032930</taxCode>
     <vendorName>BEURER</vendorName>
     <picture_url>https://polycomp.bg/poly/image/0006303339423?scale=false</picture_url>
     <document_url>https://polycomp.bg/poly/document/0006303339423</document_url>
@@ -8905,16 +8905,16 @@
     <model>Beurer HT 100 Multistyler, Airstyler 5-in-1, Ceramic-tourmaline coating; Quiet up to 75 dB ; x 3 blower &amp; temperature settings; storage bag &amp; heat protection glove</model>
     <name>Електрическа четка за коса</name>
     <picture_name>0006307276139</picture_name>
-    <price>110.6139</price>
-    <price_dds>132.73668</price_dds>
-    <realPrice_BGL>99.55251</realPrice_BGL>
-    <realPrice_BGL_dds>119.463012</realPrice_BGL_dds>
+    <price>110.61573</price>
+    <price_dds>132.738876</price_dds>
+    <realPrice_BGL>99.554157</realPrice_BGL>
+    <realPrice_BGL_dds>119.4649884</realPrice_BGL_dds>
     <kkprice_BGL>141.65833</kkprice_BGL>
     <kkprice_BGL_dds>169.989996</kkprice_BGL_dds>
-    <realPrice>99.55251</realPrice>
+    <realPrice>99.554157</realPrice>
     <small_picture>/poly/image/0006307276139</small_picture>
     <stokaType>1</stokaType>
-    <taxCode>85163100</taxCode>
+    <taxCode>85163200</taxCode>
     <vendorName>BEURER</vendorName>
     <picture_url>https://polycomp.bg/poly/image/0006307276139?scale=false</picture_url>
     <document_url>https://polycomp.bg/poly/document/0006307276139</document_url>
@@ -22248,7 +22248,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Сешоари</articlekind>
     <articlekindUid>0006302417788</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>CV888LF0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040085332</ean_barcode>
@@ -34458,7 +34458,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Кухненски прибори</articlekind>
     <articlekindUid>0006302418414</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>K1994034</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>-</ean_barcode>
@@ -38761,7 +38761,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Съдове за готвене</articlekind>
     <articlekindUid>0006302418156</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>L897S374</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3168430338524</ean_barcode>
@@ -42374,7 +42374,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Съдове за готвене</articlekind>
     <articlekindUid>0006302418156</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>G3208232</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3168430376328</ean_barcode>
@@ -42663,7 +42663,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Съдове за готвене</articlekind>
     <articlekindUid>0006302418156</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>J5549702</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3168430254282</ean_barcode>
@@ -46459,7 +46459,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Пасатори</articlekind>
     <articlekindUid>0006302420639</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>HB533138</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3016667242728</ean_barcode>
@@ -50914,7 +50914,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Ютии</articlekind>
     <articlekindUid>0006302419835</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>FV2837E0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>-</ean_barcode>
@@ -53083,7 +53083,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Барбекюта - електрически</articlekind>
     <articlekindUid>0006302560974</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>CB503813</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3016661148774, 3016661148774</ean_barcode>
@@ -57685,7 +57685,7 @@
     <realPrice>190.639593</realPrice>
     <small_picture>/poly/image/0006307346947</small_picture>
     <stokaType>1</stokaType>
-    <taxCode>85167920</taxCode>
+    <taxCode>85167970</taxCode>
     <vendorName>TEFAL</vendorName>
     <picture_url>https://polycomp.bg/poly/image/0006307346947?scale=false</picture_url>
     <document_url>https://polycomp.bg/poly/document/0006307346947</document_url>
