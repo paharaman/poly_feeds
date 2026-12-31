@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<products generated_at="2026-12-30T08:53:37Z" count="757" duplicates_skipped="0">
+<products generated_at="2026-12-31T08:52:14Z" count="757" duplicates_skipped="0">
   <product>
     <source_vendor_id>0006303338471</source_vendor_id>
     <source_group_id>0006303337959</source_group_id>
@@ -3870,7 +3870,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Масажори</articlekind>
     <articlekindUid>0006303338359</articlekindUid>
-    <available>с поръчка</available>
+    <available>oграничено количество</available>
     <catalog_num>64506_BEU</catalog_num>
     <code>PRM</code>
     <currency>EUR</currency>
@@ -4803,7 +4803,7 @@
     <realPrice>63.2</realPrice>
     <small_picture>/poly/image/0006307344877</small_picture>
     <stokaType>1</stokaType>
-    <taxCode>#85098000</taxCode>
+    <taxCode>85098000</taxCode>
     <vendorName>BEURER</vendorName>
     <picture_url>https://polycomp.bg/poly/image/0006307344877?scale=false</picture_url>
     <document_url>https://polycomp.bg/poly/document/0006307344877</document_url>
@@ -12843,7 +12843,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Кафемашини</articlekind>
     <articlekindUid>0006302209440</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>EA910E10</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3016661173523</ean_barcode>
@@ -15622,7 +15622,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Кафемашини</articlekind>
     <articlekindUid>0006302209440</articlekindUid>
-    <available>на склад</available>
+    <available>с поръчка</available>
     <catalog_num>KP340B10</catalog_num>
     <code>PRS</code>
     <currency>EUR</currency>
@@ -17753,6 +17753,7 @@
     <catalog_num>CF9520F0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040062722</ean_barcode>
+    <expectedDelivery>01.01.2027</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>1000 W</description>
@@ -19195,7 +19196,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Епилатори</articlekind>
     <articlekindUid>0006302420553</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>EP4930F0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040076224, 3121040076224</ean_barcode>
@@ -20046,7 +20047,7 @@
     <catalog_num>CF2133F0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040084649</ean_barcode>
-    <expectedDelivery>31.12.2026</expectedDelivery>
+    <expectedDelivery>01.01.2027</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>180° C</description>
@@ -20276,7 +20277,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Машинки за подстригване</articlekind>
     <articlekindUid>0006302420782</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>TN1404F0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040090985</ean_barcode>
@@ -22988,7 +22989,7 @@
     <catalog_num>CV5940F0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040080641</ean_barcode>
-    <expectedDelivery>31.12.2026</expectedDelivery>
+    <expectedDelivery>01.01.2027</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>2400 W</description>
@@ -25377,7 +25378,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Прахосмукачки</articlekind>
     <articlekindUid>0006302021254</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>RH9A73WO</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3221616111622</ean_barcode>
@@ -26105,7 +26106,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Прахосмукачки</articlekind>
     <articlekindUid>0006302021254</articlekindUid>
-    <available>на склад</available>
+    <available>с поръчка</available>
     <catalog_num>RH20C7WO</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3221616093959</ean_barcode>
@@ -28433,7 +28434,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Прахосмукачки</articlekind>
     <articlekindUid>0006302021254</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>GZ7136E0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3221616197374</ean_barcode>
@@ -30149,7 +30150,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Прахосмукачки</articlekind>
     <articlekindUid>0006302021254</articlekindUid>
-    <available>на склад</available>
+    <available>с поръчка</available>
     <catalog_num>RH6543WH</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3221614002106, 3221614002106</ean_barcode>
@@ -30284,7 +30285,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Прахосмукачки</articlekind>
     <articlekindUid>0006302021254</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>RH6545WH</catalog_num>
     <code>PRS</code>
     <currency>EUR</currency>
@@ -31060,7 +31061,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Прахосмукачки</articlekind>
     <articlekindUid>0006302021254</articlekindUid>
-    <available>oграничено количество</available>
+    <available>очаква се</available>
     <catalog_num>RO3726EA</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3221616129702</ean_barcode>
@@ -32295,7 +32296,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Прахосмукачки</articlekind>
     <articlekindUid>0006302021254</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>RO4B25EA</catalog_num>
     <code>PRS</code>
     <currency>EUR</currency>
@@ -33056,7 +33057,7 @@
     <catalog_num>IN7021F0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040098240</ean_barcode>
-    <expectedDelivery>31.12.2026</expectedDelivery>
+    <expectedDelivery>01.01.2027</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>Handheld</description>
@@ -44594,7 +44595,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Кани</articlekind>
     <articlekindUid>0006302419867</articlekindUid>
-    <available>на склад</available>
+    <available>с поръчка</available>
     <catalog_num>KO120130</catalog_num>
     <code>PRS</code>
     <currency>EUR</currency>
@@ -45005,7 +45006,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Кани</articlekind>
     <articlekindUid>0006302419867</articlekindUid>
-    <available>с поръчка</available>
+    <available>oграничено количество</available>
     <catalog_num>KI772D38</catalog_num>
     <code>PRS</code>
     <currency>EUR</currency>
@@ -45065,7 +45066,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Кани</articlekind>
     <articlekindUid>0006302419867</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>KI605830</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3045387293529</ean_barcode>
@@ -45625,7 +45626,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Месомелачки</articlekind>
     <articlekindUid>0006302560982</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>NE553838</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3016661173585</ean_barcode>
@@ -50454,7 +50455,7 @@
     <catalog_num>FV5735E0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040074534</ean_barcode>
-    <expectedDelivery>31.12.2026</expectedDelivery>
+    <expectedDelivery>01.01.2027</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>2500 W</description>
@@ -52129,7 +52130,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Ютии</articlekind>
     <articlekindUid>0006302419835</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>FV9865E0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040071458</ean_barcode>
@@ -53083,7 +53084,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Барбекюта - електрически</articlekind>
     <articlekindUid>0006302560974</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>CB503813</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3016661148774, 3016661148774</ean_barcode>
@@ -54032,7 +54033,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Кухненски роботи</articlekind>
     <articlekindUid>0006302419919</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>DO8318E0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3016667257012</ean_barcode>
@@ -54111,7 +54112,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Мултикукъри</articlekind>
     <articlekindUid>0006302497169</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>FR495070</catalog_num>
     <code>PRS</code>
     <currency>EUR</currency>
@@ -54658,7 +54659,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Мултикукъри</articlekind>
     <articlekindUid>0006302497169</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>CY9441F2</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3045387297015</ean_barcode>
@@ -54840,7 +54841,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Мултикукъри</articlekind>
     <articlekindUid>0006302497169</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>LF101810</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3045387291501</ean_barcode>
@@ -56106,7 +56107,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Уреди за здравословно готвене</articlekind>
     <articlekindUid>0006303765245</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>EY5728E1</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3045386159604</ean_barcode>
@@ -57188,7 +57189,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Мини фурни</articlekind>
     <articlekindUid>0006302798966</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>FW556DE0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3045380027862</ean_barcode>
@@ -57367,7 +57368,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Уреди за здравословно готвене</articlekind>
     <articlekindUid>0006303765245</articlekindUid>
-    <available>oграничено количество</available>
+    <available>на склад</available>
     <catalog_num>EY922DE0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3045380028753</ean_barcode>
@@ -57617,7 +57618,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Уреди за здравословно готвене</articlekind>
     <articlekindUid>0006303765245</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>EY968FE0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3045380408975</ean_barcode>
@@ -58584,7 +58585,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Хлебопекарни</articlekind>
     <articlekindUid>0006302419748</articlekindUid>
-    <available>на склад</available>
+    <available>с поръчка</available>
     <catalog_num>PF240E38</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3045385783428</ean_barcode>
@@ -58821,7 +58822,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Хлебопекарни</articlekind>
     <articlekindUid>0006302419748</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>PF251835</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3045386379156</ean_barcode>
