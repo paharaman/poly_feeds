@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<products generated_at="2026-12-31T08:52:14Z" count="757" duplicates_skipped="0">
+<products generated_at="2027-01-01T09:07:58Z" count="756" duplicates_skipped="0">
   <product>
     <source_vendor_id>0006303338471</source_vendor_id>
     <source_group_id>0006303337959</source_group_id>
@@ -5824,7 +5824,7 @@
     <articleMainkindUid>H_B</articleMainkindUid>
     <articlekind>Термоподложки</articlekind>
     <articlekindUid>0006303338355</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>20113_BEU</catalog_num>
     <code>PRM</code>
     <currency>EUR</currency>
@@ -15624,7 +15624,6 @@
     <articlekindUid>0006302209440</articlekindUid>
     <available>с поръчка</available>
     <catalog_num>KP340B10</catalog_num>
-    <code>PRS</code>
     <currency>EUR</currency>
     <ean_barcode>3045380022690</ean_barcode>
     <characteristics>
@@ -17753,7 +17752,7 @@
     <catalog_num>CF9520F0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040062722</ean_barcode>
-    <expectedDelivery>01.01.2027</expectedDelivery>
+    <expectedDelivery>06.01.2027</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>1000 W</description>
@@ -20047,7 +20046,7 @@
     <catalog_num>CF2133F0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040084649</ean_barcode>
-    <expectedDelivery>01.01.2027</expectedDelivery>
+    <expectedDelivery>06.01.2027</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>180° C</description>
@@ -22989,7 +22988,7 @@
     <catalog_num>CV5940F0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040080641</ean_barcode>
-    <expectedDelivery>01.01.2027</expectedDelivery>
+    <expectedDelivery>06.01.2027</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>2400 W</description>
@@ -31065,6 +31064,7 @@
     <catalog_num>RO3726EA</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3221616129702</ean_barcode>
+    <expectedDelivery>06.01.2027</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>Standard</description>
@@ -32674,7 +32674,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Прахосмукачки</articlekind>
     <articlekindUid>0006302021254</articlekindUid>
-    <available>на склад</available>
+    <available>oграничено количество</available>
     <catalog_num>RH6735WH</catalog_num>
     <code>PRS</code>
     <currency>EUR</currency>
@@ -33057,7 +33057,7 @@
     <catalog_num>IN7021F0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040098240</ean_barcode>
-    <expectedDelivery>01.01.2027</expectedDelivery>
+    <expectedDelivery>06.01.2027</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>Handheld</description>
@@ -38412,7 +38412,7 @@
     <articleMainkindUid>SDA</articleMainkindUid>
     <articlekind>Кухненски прибори</articlekind>
     <articlekindUid>0006302418414</articlekindUid>
-    <available>oграничено количество</available>
+    <available>с поръчка</available>
     <catalog_num>2745312</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3168430081291</ean_barcode>
@@ -38882,7 +38882,6 @@
     <articlekindUid>0006302418156</articlekindUid>
     <available>с поръчка</available>
     <catalog_num>G713SB45</catalog_num>
-    <code>PRS</code>
     <currency>EUR</currency>
     <ean_barcode>3168430280755</ean_barcode>
     <characteristics>
@@ -44584,67 +44583,6 @@
     <vendorName>TEFAL</vendorName>
     <picture_url>https://polycomp.bg/poly/image/0006307254872?scale=false</picture_url>
     <document_url>https://polycomp.bg/poly/document/0006307254872</document_url>
-  </product>
-  <product>
-    <source_vendor_id>0006302412449</source_vendor_id>
-    <source_group_id>0006302412410</source_group_id>
-    <source_group_name>TEFAL дребна електродомакинска техника</source_group_name>
-    <source_subgroup_id>0006302412412</source_subgroup_id>
-    <source_subgroup_name>Кухненски уреди</source_subgroup_name>
-    <articleMainkind>Уреди за дома</articleMainkind>
-    <articleMainkindUid>SDA</articleMainkindUid>
-    <articlekind>Кани</articlekind>
-    <articlekindUid>0006302419867</articlekindUid>
-    <available>с поръчка</available>
-    <catalog_num>KO120130</catalog_num>
-    <code>PRS</code>
-    <currency>EUR</currency>
-    <description>Специална цена. Валидност до изчерпване на складовите наличности.</description>
-    <ean_barcode>3045386368266</ean_barcode>
-    <characteristics>
-      <characteristic>
-        <description>1200 W</description>
-        <name>Мощност, W</name>
-      </characteristic>
-      <characteristic>
-        <description>0.5 l</description>
-        <name>Вместимост, l</name>
-      </characteristic>
-      <characteristic>
-        <description>Limescale Filter</description>
-        <name>Филтър</name>
-      </characteristic>
-      <characteristic>
-        <description>yes</description>
-        <name>Автоматично изключване</name>
-      </characteristic>
-      <characteristic>
-        <description>White &amp;amp; Grey</description>
-        <name>Цвят</name>
-      </characteristic>
-      <characteristic>
-        <description>Indicator light; Water level indicator</description>
-        <name>Други</name>
-      </characteristic>
-    </characteristics>
-    <id>0006303353014</id>
-    <kkprice>30.3</kkprice>
-    <model>Tefal KO120130 TRAVEL CITY2 0.5L white &amp; grey, 2 cups, travel bag, spoon</model>
-    <name>Електрическа кана</name>
-    <picture_name>0006303353014</picture_name>
-    <price>20.83</price>
-    <price_dds>24.996</price_dds>
-    <realPrice_BGL>20.83</realPrice_BGL>
-    <realPrice_BGL_dds>24.996</realPrice_BGL_dds>
-    <kkprice_BGL>30.3</kkprice_BGL>
-    <kkprice_BGL_dds>36.36</kkprice_BGL_dds>
-    <realPrice>20.83</realPrice>
-    <small_picture>/poly/image/0006303353014</small_picture>
-    <stokaType>1</stokaType>
-    <taxCode>85167970</taxCode>
-    <vendorName>TEFAL</vendorName>
-    <picture_url>https://polycomp.bg/poly/image/0006303353014?scale=false</picture_url>
-    <document_url>https://polycomp.bg/poly/document/0006303353014</document_url>
   </product>
   <product>
     <source_vendor_id>0006302412449</source_vendor_id>
@@ -50455,7 +50393,7 @@
     <catalog_num>FV5735E0</catalog_num>
     <currency>EUR</currency>
     <ean_barcode>3121040074534</ean_barcode>
-    <expectedDelivery>01.01.2027</expectedDelivery>
+    <expectedDelivery>06.01.2027</expectedDelivery>
     <characteristics>
       <characteristic>
         <description>2500 W</description>
@@ -54114,7 +54052,6 @@
     <articlekindUid>0006302497169</articlekindUid>
     <available>с поръчка</available>
     <catalog_num>FR495070</catalog_num>
-    <code>PRS</code>
     <currency>EUR</currency>
     <ean_barcode>3045386363704</ean_barcode>
     <characteristics>
